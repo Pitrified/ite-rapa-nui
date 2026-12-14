@@ -1,0 +1,21 @@
+{"_source": "ABVD via lexibank/abvd CLDF (Rapanui (Easter Island), language id 264)", "_url": "https://github.com/lexibank/abvd/blob/master/cldf/forms.csv", "_license": "CC BY 4.0", "_retrieved": "2026-12-14"}
+{"concept": "hand", "concepticon_gloss": "HAND", "form": "rima", "comment": "", "cognacy": "1, 64", "loan": "false", "source_id": "132", "id": "264-1_hand-1"}
+{"concept": "liver", "concepticon_gloss": "LIVER", "form": "àte", "comment": "Higado (Bxn 1ŋ72)", "cognacy": "1", "loan": "false", "source_id": "132", "id": "264-17_liver-1"}
+{"concept": "tongue", "concepticon_gloss": "TONGUE", "form": "àrero", "comment": "Lengua (organo e idioma) (Bxn 1ŋ72)", "cognacy": "15", "loan": "false", "source_id": "132", "id": "264-32_tongue-1"}
+{"concept": "to cry", "concepticon_gloss": "CRY", "form": "tagi", "comment": "To cry, bark, mew (Chl)", "cognacy": "1", "loan": "false", "source_id": "132", "id": "264-34_tocry-1"}
+{"concept": "person/human being", "concepticon_gloss": "PERSON", "form": "taŋata", "comment": "Man", "cognacy": "1,66, 97", "loan": "false", "source_id": "132", "id": "264-53_personhumanbeing-1"}
+{"concept": "name", "concepticon_gloss": "NAME", "form": "iŋoa", "comment": "Name", "cognacy": "6", "loan": "false", "source_id": "132", "id": "264-63_name-1"}
+{"concept": "to walk", "concepticon_gloss": "WALK", "form": "haere", "comment": "L from Tahitian", "cognacy": "6", "loan": "true", "source_id": "132", "id": "264-5_towalk-1"}
+{"concept": "rat", "concepticon_gloss": "RAT", "form": "kiore", "comment": "Rat (Chl)", "cognacy": "12", "loan": "false", "source_id": "132", "id": "264-102_rat-1"}
+{"concept": "short", "concepticon_gloss": "SHORT", "form": "poto", "comment": "Short; concise (Chl)", "cognacy": "", "loan": "false", "source_id": "132", "id": "264-154_short-1"}
+{"concept": "sharp", "concepticon_gloss": "SHARP", "form": "kaìkaì", "comment": "Sharp", "cognacy": "14", "loan": "false", "source_id": "132", "id": "264-81_sharp-1"}
+{"concept": "dust", "concepticon_gloss": "DUST", "form": "huŋa", "comment": "Fine dust (Fts) [PPN *funga 'small pieces, crumbs, scraps -MW]", "cognacy": "90", "loan": "false", "source_id": "132", "id": "264-11_dust-1"}
+{"concept": "to tie up, fasten", "concepticon_gloss": "FASTEN", "form": "haha'u", "comment": "", "cognacy": "11", "loan": "false", "source_id": "132", "id": "264-66_totieupfasten-2"}
+{"concept": "heavy", "concepticon_gloss": "HEAVY", "form": "taimaha", "comment": "", "cognacy": "46,66", "loan": "false", "source_id": "132", "id": "264-142_heavy-4"}
+{"concept": "wind", "concepticon_gloss": "WIND", "form": "hahau", "comment": "breeze", "cognacy": "10", "loan": "false", "source_id": "132", "id": "264-136_wind-4"}
+{"concept": "mouth", "concepticon_gloss": "MOUTH", "form": "gutu", "comment": "", "cognacy": "2", "loan": "false", "source_id": "132", "id": "264-30_mouth-3"}
+{"concept": "to fall", "concepticon_gloss": "FALL", "form": "topa", "comment": "Fall, descend, dismount", "cognacy": "124", "loan": "false", "source_id": "132", "id": "264-95_tofall-2"}
+{"concept": "smoke", "concepticon_gloss": "SMOKE (EXHAUST)", "form": "auahi", "comment": "Chimney (Fts)", "cognacy": "2", "loan": "false", "source_id": "132", "id": "264-145_smoke-3"}
+{"concept": "to flow", "concepticon_gloss": "FLOW", "form": "tahe", "comment": "", "cognacy": "10", "loan": "false", "source_id": "132", "id": "264-123_toflow-2"}
+{"concept": "white", "concepticon_gloss": "WHITE", "form": "teatea", "comment": "", "cognacy": "8", "loan": "false", "source_id": "132", "id": "264-148_white-2"}
+{"concept": "wet", "concepticon_gloss": "WET", "form": "rari", "comment": "", "cognacy": "9", "loan": "false", "source_id": "132", "id": "264-141_wet-3"}

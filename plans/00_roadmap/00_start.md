@@ -42,7 +42,7 @@ The data model is ours to extend.
 - First version: JSONL data in the repo, a uv Python tool that validates it and builds one JSON, a static HTML/JS site.
 - Content is curated by hand with Opus, high quality agents, from cited sources.
   The agents run in the Claude Code harness; the repo's code makes no LLM calls (Q8).
-- One standard spelling: glottal stop ʻ (U+02BB) and macrons; each source's spelling is kept as a variant (Q5).
+- One standard spelling: glottal stop ʻ (U+02BB), macrons, and ŋ for ng; each source's spelling is kept as a variant (Q5, Q11).
 - Glosses in English and Spanish (Q6).
 - The FastAPI webapp from the template stays, without the Google login, for when the site stops being static (Q8).
 - Language data is CC BY-SA 4.0 (needed if Wiktionary content is used), in `LICENSE-DATA`; the code is MIT, in `LICENSE` (Q9).
@@ -50,7 +50,8 @@ The data model is ours to extend.
 
 ## Sources found so far
 
-From a web search on 2026-12-14; not yet checked by hand.
+From a web search on 2026-12-14.
+Checked on the same day by [`02_source_survey`](../02_source_survey/04.1_summary.md), which supersedes this table: it adds IDS, Spanish Wiktionary and Thompson 1891, and records the gaps.
 A public repo builds its content from the openly licensed sources, with attribution;
 the others serve only to cross-check.
 
@@ -104,7 +105,9 @@ To be spun off from this roadmap; order to be assessed.
 - Data model and checker: the JSONL schemas as pydantic models, a `make check` that validates the data.
 - Orthography: the standard spelling (ʻ and macrons, Q5) as code, and how source variants map to it.
 - Source survey: open each source by hand, confirm content and license, find the ~300 word site.
+  Spun off as [`02_source_survey`](../02_source_survey/00_start.md).
 - Seed vocabulary: the first few hundred words from the openly licensed sources, curated by agents.
+  The survey ranks English Wiktionary first, IDS second (to confirm forms and fill gaps), Spanish Wiktionary for Spanish glosses.
 - Sentences and conversations: sourced where possible, AI generated and marked otherwise.
 - Build and static site: the JSON build, the drills, GitHub Pages deploy.
 - Template cleanup: remove the Render config, the LLM extras and the Google login; keep the FastAPI webapp (Q8).
@@ -136,6 +139,7 @@ To be spun off from this roadmap; order to be assessed.
   - c. A thin slice: a tiny model, 20 words, and one drill end to end, then widen each layer.
   - Recommended: c, because it tests the model against a real drill before hundreds of rows depend on it.
   - ANS: to be assessed in the repo session, when the 01 folder is spun off.
+    Then: template cleanup first (01), the source survey second (02, close to b).
 - Q8: Template cleanup: the template brings a FastAPI webapp, Render config and LLM extras. Remove them now, or when a folder needs to touch them?
   - a. Now, as the first small folder.
   - b. Leave them until they get in the way.
@@ -148,3 +152,19 @@ To be spun off from this roadmap; order to be assessed.
   - c. Another code license (Apache-2.0, GPL).
   - Recommended: a, because CC licenses are not meant for software, and MIT puts no extra terms on the code.
   - ANS: a. Both files sit at the repo root (`LICENSE`, `LICENSE-DATA`), since the data folder is not chosen yet; the README says which covers what.
+- Q10: The ~300 word site was not found (`02_source_survey/04.1_summary.md`). English Wiktionary's Rapa Nui category, 366 pages, is the closest. Is that the one remembered?
+  - a. Yes, or close enough: stop looking.
+  - b. No: describe what else you remember (language of the site, layout, audio) and the search goes on.
+  - Recommended: a, unless something specific is remembered, because the seed vocabulary does not depend on it.
+  - ANS: no, it is not the remembered site, but that does not matter: stop looking.
+- Q11: Q5 set ʻ and macrons but not ng or ŋ; the sources use both (IDS and ABVD ŋ, English Wiktionary both, Thompson ng).
+  - a. ng, as in most learner and community writing seen.
+  - b. ŋ, as in the academic sources.
+  - c. Leave it to the orthography folder, which checks the Academia de la Lengua Rapa Nui and current school material first.
+  - Recommended: c, because the survey could not read the school material, which is the best evidence for current use.
+  - ANS: b, ŋ.
+- Q12: Three gaps could be read with other means: the Chilean school material (the site timed out from this box), Forvo and the Wikitravel phrasebook (403 to automated requests).
+  - a. Leave them as gaps for now.
+  - b. You open them in a browser and report the license.
+  - Recommended: a for Forvo and Wikitravel (cross-check value only); b for the Chilean material, since it may hold Spanish glosses and the current spelling.
+  - ANS: a: leave all three as gaps, the Chilean material included.

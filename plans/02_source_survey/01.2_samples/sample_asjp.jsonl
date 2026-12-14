@@ -1,0 +1,21 @@
+{"_source": "ASJP v21 via lexibank/asjp CLDF (RAPA_NUI)", "_url": "https://github.com/lexibank/asjp/blob/master/cldf/forms.csv", "_license": "CC BY 4.0", "_retrieved": "2026-12-14"}
+{"concept": "*two", "concepticon_gloss": "TWO", "form": "erua", "segments": "e r u ɐ", "graphemes": "^ e r u a $", "gloss_in_source": "two", "source_id": "8932", "id": "RAPA_NUI-12-1"}
+{"concept": "*stone", "concepticon_gloss": "STONE", "form": "poro", "segments": "p o r o", "graphemes": "^ p o r o $", "gloss_in_source": "stone", "source_id": "8932", "id": "RAPA_NUI-77-2"}
+{"concept": "*you", "concepticon_gloss": "THOU", "form": "koe", "segments": "k o e", "graphemes": "^ k o e $", "gloss_in_source": "you", "source_id": "8932", "id": "RAPA_NUI-2-1"}
+{"concept": "*hear", "concepticon_gloss": "HEAR", "form": "Naroa", "segments": "ŋ ɐ r o ɐ", "graphemes": "^ N a r o a $", "gloss_in_source": "hear", "source_id": "8932", "id": "RAPA_NUI-58-1"}
+{"concept": "*ear", "concepticon_gloss": "EAR", "form": "epe", "segments": "e p e", "graphemes": "^ e p e $", "gloss_in_source": "ear", "source_id": "8932", "id": "RAPA_NUI-39-1"}
+{"concept": "*star", "concepticon_gloss": "STAR", "form": "hetu7u", "segments": "h e t u ʔ u", "graphemes": "^ h e t u 7 u $", "gloss_in_source": "star", "source_id": "8932", "id": "RAPA_NUI-74-1"}
+{"concept": "*bone", "concepticon_gloss": "BONE", "form": "ibi", "segments": "i b i", "graphemes": "^ i b i $", "gloss_in_source": "bone", "source_id": "8932", "id": "RAPA_NUI-31-1"}
+{"concept": "*skin", "concepticon_gloss": "SKIN", "form": "kiri", "segments": "k i r i", "graphemes": "^ k i r i $", "gloss_in_source": "skin", "source_id": "8932", "id": "RAPA_NUI-28-1"}
+{"concept": "*full", "concepticon_gloss": "FULL", "form": "ha7ai", "segments": "h ɐ ʔ ɐ i", "graphemes": "^ h a 7 a i $", "gloss_in_source": "full", "source_id": "8932", "id": "RAPA_NUI-95-1"}
+{"concept": "*sun", "concepticon_gloss": "SUN", "form": "ra", "segments": "r ɐ", "graphemes": "^ r a $", "gloss_in_source": "sun", "source_id": "8932", "id": "RAPA_NUI-72-1"}
+{"concept": "*mountain", "concepticon_gloss": "MOUNTAIN", "form": "mauNa", "segments": "m ɐ u ŋ ɐ", "graphemes": "^ m a u N a $", "gloss_in_source": "mountain", "source_id": "8932", "id": "RAPA_NUI-86-1"}
+{"concept": "*fire", "concepticon_gloss": "FIRE", "form": "bera", "segments": "b e r ɐ", "graphemes": "^ b e r a $", "gloss_in_source": "fire", "source_id": "8932", "id": "RAPA_NUI-82-2"}
+{"concept": "*breasts", "concepticon_gloss": "BREAST", "form": "hatunono", "segments": "h ɐ t u n o n o", "graphemes": "^ h a t u n o n o $", "gloss_in_source": "breast", "source_id": "8932", "id": "RAPA_NUI-51-1"}
+{"concept": "*tree", "concepticon_gloss": "TREE", "form": "miro", "segments": "m i r o", "graphemes": "^ m i r o $", "gloss_in_source": "tree", "source_id": "8932", "id": "RAPA_NUI-23-1"}
+{"concept": "*path", "concepticon_gloss": "PATH", "form": "rao", "segments": "r ɐ o", "graphemes": "^ r a o $", "gloss_in_source": "path", "source_id": "8932", "id": "RAPA_NUI-85-2"}
+{"concept": "*new", "concepticon_gloss": "NEW", "form": "ho7ou", "segments": "h o ʔ o u", "graphemes": "^ h o 7 o u $", "gloss_in_source": "new", "source_id": "8932", "id": "RAPA_NUI-96-2"}
+{"concept": "*hand", "concepticon_gloss": "HAND", "form": "rima", "segments": "r i m ɐ", "graphemes": "^ r i m a $", "gloss_in_source": "hand", "source_id": "8932", "id": "RAPA_NUI-48-1"}
+{"concept": "*new", "concepticon_gloss": "NEW", "form": "api", "segments": "ɐ p i", "graphemes": "^ a p i $", "gloss_in_source": "new", "source_id": "8932", "id": "RAPA_NUI-96-1"}
+{"concept": "*tooth", "concepticon_gloss": "TOOTH", "form": "niho", "segments": "n i h o", "graphemes": "^ n i h o $", "gloss_in_source": "tooth", "source_id": "8932", "id": "RAPA_NUI-43-1"}
+{"concept": "*come", "concepticon_gloss": "COME", "form": "ohomai", "segments": "o h o m ɐ i", "graphemes": "^ o h o m a i $", "gloss_in_source": "come", "source_id": "8932", "id": "RAPA_NUI-66-1"}
