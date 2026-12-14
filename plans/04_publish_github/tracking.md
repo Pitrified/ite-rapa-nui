@@ -1,0 +1,26 @@
+# implementation tracking
+
+Publish the repo on GitHub: clean what should not be public, add CI and a Pages deploy of `web/`, then the user pushes. Analysis and decisions in [`00_start.md`](00_start.md).
+
+## Key decisions
+
+- No history rewrite; personal email and session links stay (`00_start.md` Q1, Q2).
+- Only `main` is pushed (Q4); Pages through an Actions workflow (Q5); CI runs `make check`, `make data-check` and the pre-commit hooks (Q6).
+- The box has no GitHub credentials: every push, and the repo settings, are the user's.
+
+## Phases
+
+| #  | Phase                       | Plan                                           | Status  |
+| -- | --------------------------- | ---------------------------------------------- | ------- |
+| 1  | Public cleanup              | [`01_public_cleanup.md`](01_public_cleanup.md) | planned |
+| 2  | CI workflow                 | [`02_ci.md`](02_ci.md)                         | planned |
+| 3  | Pages workflow              | [`03_pages.md`](03_pages.md)                   | planned |
+| 4  | First push and checks       | [`04_push.md`](04_push.md)                     | planned |
+
+Status values: draft / planned / in progress / done / superseded / discarded.
+
+## Log
+
+Append-only. Newest at the bottom.
+
+- 2026-12-14 : drafted the folder, Q1-Q7 raised and answered (keep the email, reword the trip, main only, Pages by Actions, full CI); `origin` set to the new empty GitHub repo over SSH, identity set in the repo config.
