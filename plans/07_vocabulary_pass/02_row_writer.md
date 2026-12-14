@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 2 - Row writer
@@ -22,3 +22,9 @@ Context: [`00_start.md`](00_start.md).
 ## Done when
 
 - `make check` green; a dry run of the seed proposal against the current data changes nothing.
+
+## What the implementation found
+
+- `ite_rapa_nui.lexicon.merge` holds the work, `scripts/add_rows.py` is the thin entry point.
+- The seed proposal is not a no-op any more (its rows say `proposed`, with no topics, where the data now has `accepted` and topics), and the writer refuses it as a conflict, as it should; a batch made from the current data is the no-op check: every row already there.
+- Tests: 236 to 243.

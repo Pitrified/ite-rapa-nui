@@ -119,6 +119,20 @@ The same check runs as a test over the real `data/`, so `make check` fails on a 
 Errors are `DataRowError` (a row wrong on its own) and `DataReferenceError` (a row wrong against others).
 Both carry `path`, `line` and `row_id`.
 
+## Adding rows
+
+Curated rows arrive as a batch file and go into `data/` through `scripts/add_rows.py <batch.json>` (`--dry-run` checks and writes nothing).
+A batch holds new rows for `concepts`, `lemmas`, `senses` and `glosses`:
+
+```json
+{"batch": "<name>", "rows": {"concepts": [], "lemmas": [], "senses": [], "glosses": []}, "notes": []}
+```
+
+Every row is validated through its model.
+A row whose id is already in its table is skipped when it is the same row and refused when it differs, so a batch never overwrites earlier rows.
+New rows are appended; the merged tables pass the data checker in a scratch folder before `data/` is written, so a failing batch changes nothing.
+The code is `ite_rapa_nui.lexicon.merge`.
+
 ## Compatibility with lang-tools
 
 The `lemmas`, `concepts` and `senses` tables use the table names, field names and id functions of lang-tools, so a row can be read by its models unchanged.
