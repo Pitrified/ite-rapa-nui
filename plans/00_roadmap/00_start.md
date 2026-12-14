@@ -106,6 +106,8 @@ To be spun off from this roadmap; order to be assessed.
 - Orthography: the standard spelling (ʻ and macrons, Q5) as code, and how source variants map to it.
 - Source survey: open each source by hand, confirm content and license, find the ~300 word site.
   Spun off as [`02_source_survey`](../02_source_survey/00_start.md).
+- Thin slice (Q7 c): a tiny model, about 20 words and one drill end to end.
+  Spun off as [`03_thin_slice`](../03_thin_slice/00_start.md).
 - Seed vocabulary: the first few hundred words from the openly licensed sources, curated by agents.
   The survey ranks English Wiktionary first, IDS second (to confirm forms and fill gaps), Spanish Wiktionary for Spanish glosses.
 - Sentences and conversations: sourced where possible, AI generated and marked otherwise.

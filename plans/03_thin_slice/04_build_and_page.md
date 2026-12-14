@@ -1,0 +1,40 @@
+---
+status: planned
+---
+
+# Phase 4 - Build and flashcard page
+
+## Overview
+
+Turn the rows into one JSON and drill them on a static page.
+Context: [`00_start.md`](00_start.md); after [`03_seed_words.md`](03_seed_words.md).
+
+## Goals
+
+1. `make build` writes `web/data/lexicon.json` from the accepted rows only.
+2. A static page `web/index.html` with flashcards Rapa Nui to English and back (Spanish shown too), progress in `localStorage`.
+3. A conversation view: step through the turns one at a time, the Rapa Nui first and the translation on tap, each word linked to its card.
+4. An attribution section on the page: each source with its license, the AI-generated mark on rows that carry it, and the data license.
+
+## Plan
+
+- Build module `src/ite_rapa_nui/lexicon/build.py` and a `make build` target; the JSON holds the cards (word, form, pos, glosses, origin, sources), the conversation with its sentences, and a sources list; a test checks its shape and that non-accepted rows are left out.
+  Whether the built JSON is committed: yes for now, so the page works from a plain checkout and later from GitHub Pages without a build step.
+- `web/index.html`, `web/app.js`, `web/style.css`: one card at a time, flip on tap, "knew it" / "again", direction toggle, a count of cards seen; progress keyed by word id in `localStorage` (it may be lost, nothing important lives there).
+  Fonts must render ʻ, ŋ and the macrons: check on the page.
+- Serve locally with `python3 -m http.server -d web`; a `make web` target.
+- Accessibility basics: buttons are buttons, keyboard works (space to flip, arrows to answer), text contrast.
+- Document the build and the page in the README and `docs/`.
+
+## Out of scope
+
+- GitHub Pages deploy (no remote yet).
+- Other drills (pair matching, sentence reconstruction of the conversation turns).
+- Serving the page from the FastAPI webapp.
+
+## Done when
+
+- `make check` green including the build test.
+- The page works on the user's phone or desktop browser: the user checks it, so the phase stays in progress until they have.
+
+## What the implementation found

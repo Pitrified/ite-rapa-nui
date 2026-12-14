@@ -1,0 +1,82 @@
+---
+status: draft
+priority: 1
+description: |
+  One thin slice end to end: a minimal JSONL data model with a checker, the standard spelling as code,
+  about 20 Rapa Nui words curated from the open sources, one four-turn conversation, a JSON build, a flashcard drill and a conversation view on a static page.
+  It tests the model against a real drill before hundreds of rows depend on it; later folders widen each layer.
+comment: |
+  Chosen from the roadmap's Q7 (option c) after the source survey, plans/02_source_survey/04.1_summary.md.
+---
+
+# Thin slice
+
+## The idea
+
+Roadmap Q7 recommended a thin slice, and the user chose it once the source survey was done:
+a tiny model, about 20 words, and one drill, end to end, then widen each layer.
+The point is to find out what the data model gets wrong while it is still cheap to change.
+
+## Inputs
+
+- Roadmap (`00_roadmap/00_start.md`): data model ideas (source, concept, word, sense, sentence, conversation, provenance on every row), site ideas, decisions:
+  standard spelling ʻ (U+02BB), macrons and ŋ (Q5, Q11), glosses in English and Spanish (Q6), AI-generated content allowed and marked (Q3), language data CC BY-SA 4.0 (Q2, Q9).
+- Source survey (`02_source_survey/04.1_summary.md`): English Wiktionary first (CC BY-SA 4.0, English glosses, POS, some IPA), IDS second to confirm forms (CC BY 4.0, phonemic ʔ, combining macron, ŋ), Spanish Wiktionary for Spanish glosses (85 lemmas, ʻ).
+  Wiktionary spells the glottal stop as ꞌ, ' or not at all, and ng as ng or ŋ.
+- `lang-tools` as inspiration, not a format to copy: pydantic models per row type (`Lemma`, `Concept`, `Sense`), curated JSONL rows with `status` (proposed / accepted / rejected), `model`, `batch`; every row validated through its model on read.
+- `convo_craft` and `acerta-word-drills` show the later drills (sentence reconstruction, pair matching); `acerta-word-drills` is a Flutter app, not a web page, so the static page here starts from nothing.
+
+## Current state
+
+- `data/` is tracked and empty except `.gitkeep`.
+- The package has the template's params, config and the login-free webapp; no language code yet.
+- `pydantic` is imported by `data_models/basemodel_kwargs.py` and `config/sample_config.py` but is not a declared dependency: it arrives only through the `webapp` extra (`fastapi-tools`).
+  The data model needs it in the core dependencies.
+- A git-ignored `site/` folder (old MkDocs output) is on disk, so the static page cannot use that name.
+
+## Approach
+
+Four phases, each ending with `make check` green:
+
+1. Data model and checker: pydantic models for the row types the slice needs, a loader for `data/*.jsonl`, cross-row checks (ids unique, references resolve, sources exist), run by `make check` through a test.
+2. Spelling: a `normalize` function that maps the source spellings to the standard (ʻ, ŋ; macrons kept, not invented), tested on the survey samples.
+3. The 20 words: curated by an agent from English Wiktionary, cross-checked with IDS, Spanish glosses from Spanish Wiktionary or AI generated and marked; written as rows, validated by phase 1.
+4. Build and drill: `make build` writes one JSON for the page; a static page under `web/` with flashcards both ways, progress in `localStorage`, and the attribution the licenses need.
+
+## Decisions
+
+- Language code `rap` (ISO 639-3) wherever a language is named.
+- The slice holds words and one short conversation of four turns, added at the user's request with the Q1-Q5 answers:
+  a greeting and "how are you?", "all is well, and you?", "fine, thanks", "goodbye".
+  So the model gets `Sentence` and `Conversation` rows from the start: a sentence has its Rapa Nui text, English and Spanish translations and the ids of the words it uses; a conversation is an ordered list of turns, each a speaker and a sentence id.
+  No open source holds dialogues (survey summary), so the conversation is AI generated and marked, using phrases from the sources where they exist (for example a greeting entry on Wiktionary).
+- The static page is plain HTML, CSS and JavaScript with no build tool, until a need for one appears.
+- Publishing the page (GitHub Pages) is out of scope: the repo has no remote yet.
+
+## Open questions
+
+- Q1: Which row types does the slice model?
+  - a. The roadmap's layers: `sources`, `concepts`, `words`, `senses` (a sense links a word to a concept and carries the sources that attest it), each a JSONL file.
+  - b. Flat: one `words` file with glosses inline, split into layers later.
+  - Recommended: a, because the slice exists to test the layered model, and a homonym like `hā` ("four", "breathe") already needs two senses.
+  - ANS: a, as recommended.
+- Q2: Provenance on every row, as the roadmap asks. Which fields?
+  - a. `origin`: `sourced` (with `source_ids`, and a `ref` such as the page or entry) or `ai_generated` (with `model` and `batch`); `status`: `proposed` / `accepted` / `rejected`, as in `lang-tools`; only `accepted` rows are built.
+  - b. The same without `status`: everything written is accepted.
+  - Recommended: a, because "AI generated until a source or a speaker confirms it" needs a review state, and `lang-tools` already uses this one.
+  - ANS: a, as recommended.
+- Q3: Which 20 words?
+  - a. An agent picks them from English Wiktionary: a spread of everyday nouns, a few verbs, pronouns, numerals 1-5 and a greeting, each with an IDS match where one exists.
+  - b. You give the list.
+  - Recommended: a, with the list shown in the sub-plan before rows are written.
+  - ANS: a, expanded: the list also covers every word of the slice's conversation (see the decision on the conversation), and the rest is the spread described.
+- Q4: Spanish glosses for words Spanish Wiktionary does not cover.
+  - a. AI generated, marked `ai_generated`, status `proposed`.
+  - b. Left empty in the slice.
+  - Recommended: a, because the drill then shows both gloss languages and the slice tests the AI-generated path.
+  - ANS: a, as recommended.
+- Q5: How does the checker run?
+  - a. As a pytest test over `data/`, so `make check` and the pre-commit hook cover it, plus a `make data-check` target that prints a readable report.
+  - b. Only as a separate command.
+  - Recommended: a, because a broken data row should fail the same gate as broken code.
+  - ANS: a, as recommended.
