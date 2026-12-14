@@ -28,6 +28,33 @@
    ]
   },
   {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "you (plural)",
+     "others": [
+      "you all"
+     ]
+    },
+    "es": {
+     "lead": "ustedes",
+     "others": [
+      "vosotros"
+     ]
+    }
+   },
+   "id": "01ef58f2a40fbac4",
+   "ipa": null,
+   "lemma_id": "2233ae676ca5b896",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "korua",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -76,6 +103,31 @@
    "text": "poki tamahahine",
    "topics": [
     "people"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "year",
+     "others": []
+    },
+    "es": {
+     "lead": "año",
+     "others": []
+    }
+   },
+   "id": "067619516c228f75",
+   "ipa": "/ˈta.ʔu/",
+   "lemma_id": "dbcc20b4bd69eb5d",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "taʻu",
+   "topics": [
+    "time"
    ]
   },
   {
@@ -234,6 +286,59 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "five",
+     "others": []
+    },
+    "es": {
+     "lead": "cinco",
+     "others": []
+    }
+   },
+   "id": "186834d73734c9a1",
+   "ipa": null,
+   "lemma_id": "5a1048b163665850",
+   "origin": "sourced",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "pae",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "two",
+     "others": []
+    },
+    "es": {
+     "lead": "dos",
+     "others": []
+    }
+   },
+   "id": "18ef0d278d8aa1af",
+   "ipa": "/ˈpi.ti/",
+   "lemma_id": "ff139b9779603ca0",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "piti",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -312,6 +417,30 @@
    "topics": [
     "animals"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "on the right",
+     "others": []
+    },
+    "es": {
+     "lead": "a la derecha",
+     "others": []
+    }
+   },
+   "id": "257a2e1a2d2120d1",
+   "ipa": null,
+   "lemma_id": "cd2403d9aeffcb95",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mataʻu",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -419,6 +548,59 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "next",
+     "others": [
+      "following"
+     ]
+    },
+    "es": {
+     "lead": "próximo",
+     "others": [
+      "siguiente"
+     ]
+    }
+   },
+   "id": "31f681c74de9c4bf",
+   "ipa": "/ˈe.na/",
+   "lemma_id": "b609528769e6d6ce",
+   "origin": "ai_generated",
+   "part_of_speech": "determiner",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ena",
+   "topics": [
+    "time"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "correct",
+     "others": []
+    },
+    "es": {
+     "lead": "correcto",
+     "others": []
+    }
+   },
+   "id": "32885daaf765a44b",
+   "ipa": null,
+   "lemma_id": "cc5ea8eccecc1956",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "titika",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -494,6 +676,30 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "we two (you and I)",
+     "others": []
+    },
+    "es": {
+     "lead": "tú y yo",
+     "others": []
+    }
+   },
+   "id": "37f0d6b49a90dcce",
+   "ipa": null,
+   "lemma_id": "6e3b8d58caf72976",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tāua",
+   "topics": []
   },
   {
    "cefr_level": "A1",
@@ -579,6 +785,30 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "far",
+     "others": []
+    },
+    "es": {
+     "lead": "lejos",
+     "others": []
+    }
+   },
+   "id": "3fd495b62a94b9e1",
+   "ipa": null,
+   "lemma_id": "bbc9023a37fea288",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "roa",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "stomach",
      "others": []
     },
@@ -629,6 +859,29 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "of",
+     "others": []
+    },
+    "es": {
+     "lead": "de",
+     "others": []
+    }
+   },
+   "id": "436746275e3d10b6",
+   "ipa": "/o/",
+   "lemma_id": "e6ef3c345ba9f6a0",
+   "origin": "ai_generated",
+   "part_of_speech": "particle",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "o",
+   "topics": []
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -653,6 +906,32 @@
    "text": "kokoma",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "night",
+     "others": []
+    },
+    "es": {
+     "lead": "noche",
+     "others": []
+    }
+   },
+   "id": "4689b438eaf57a93",
+   "ipa": null,
+   "lemma_id": "1531e3b7ff3f6ff0",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "pō",
+   "topics": [
+    "time"
    ]
   },
   {
@@ -707,6 +986,78 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "six",
+     "others": []
+    },
+    "es": {
+     "lead": "seis",
+     "others": []
+    }
+   },
+   "id": "4aba56ffa02e5e2c",
+   "ipa": "/ˈo.no/",
+   "lemma_id": "5c7616a9eb3f5cb0",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ono",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "what",
+     "others": []
+    },
+    "es": {
+     "lead": "qué",
+     "others": []
+    }
+   },
+   "id": "4dbff200e3f9e4be",
+   "ipa": "/ˈa.ha/",
+   "lemma_id": "59393c5c995f5ade",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "aha",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "they",
+     "others": []
+    },
+    "es": {
+     "lead": "ellos, ellas",
+     "others": []
+    }
+   },
+   "id": "4de5fa2508615024",
+   "ipa": null,
+   "lemma_id": "c8fb1b6d1d79dc8c",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "raua",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -790,6 +1141,30 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "near",
+     "others": []
+    },
+    "es": {
+     "lead": "cerca",
+     "others": []
+    }
+   },
+   "id": "5172210ff8460127",
+   "ipa": null,
+   "lemma_id": "800a61e5621738d5",
+   "origin": "ai_generated",
+   "part_of_speech": "preposition",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tupuʻaki",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -839,6 +1214,56 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "sun",
+     "others": []
+    },
+    "es": {
+     "lead": "sol",
+     "others": []
+    }
+   },
+   "id": "5afbde989b99670b",
+   "ipa": null,
+   "lemma_id": "002099e573bf667a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "raʻā",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "near",
+     "others": []
+    },
+    "es": {
+     "lead": "cerca",
+     "others": []
+    }
+   },
+   "id": "5b3ec8cc2f143680",
+   "ipa": "/ˈhaː.hi.ne/",
+   "lemma_id": "a9b5eb7e3425839e",
+   "origin": "ai_generated",
+   "part_of_speech": "preposition",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hāhine",
+   "topics": []
   },
   {
    "cefr_level": "C1",
@@ -971,6 +1396,34 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "below",
+     "others": [
+      "under"
+     ]
+    },
+    "es": {
+     "lead": "debajo",
+     "others": [
+      "abajo"
+     ]
+    }
+   },
+   "id": "65d57c26a5e24be4",
+   "ipa": null,
+   "lemma_id": "8e3a70c4fe664e78",
+   "origin": "ai_generated",
+   "part_of_speech": "preposition",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "raro",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1101,6 +1554,30 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "first",
+     "others": []
+    },
+    "es": {
+     "lead": "primero",
+     "others": []
+    }
+   },
+   "id": "6e9aec9bddf750cd",
+   "ipa": null,
+   "lemma_id": "1a732c8a21b9253a",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "raʻe",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -1156,6 +1633,30 @@
    "cefr_level": "A1",
    "glosses": {
     "en": {
+     "lead": "we (including you)",
+     "others": []
+    },
+    "es": {
+     "lead": "nosotros (contigo)",
+     "others": []
+    }
+   },
+   "id": "710d29a86ead7a85",
+   "ipa": null,
+   "lemma_id": "270aec00b402a04a",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tātou",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
      "lead": "parent",
      "others": []
     },
@@ -1177,6 +1678,82 @@
    "text": "matuʻa",
    "topics": [
     "people"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "this",
+     "others": []
+    },
+    "es": {
+     "lead": "este",
+     "others": []
+    }
+   },
+   "id": "748632bf520adaad",
+   "ipa": null,
+   "lemma_id": "cfb114b2eab8252f",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "nei",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "moon",
+     "others": []
+    },
+    "es": {
+     "lead": "luna",
+     "others": []
+    }
+   },
+   "id": "75b1a7865b94ec33",
+   "ipa": null,
+   "lemma_id": "e0b7a9186d201a3f",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "mahina",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "tomorrow",
+     "others": []
+    },
+    "es": {
+     "lead": "mañana",
+     "others": []
+    }
+   },
+   "id": "76889985d81759d4",
+   "ipa": "/ˌaː.ˈpoː/",
+   "lemma_id": "b8092d82422eaeed",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "āpō",
+   "topics": [
+    "time"
    ]
   },
   {
@@ -1239,6 +1816,32 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "day",
+     "others": []
+    },
+    "es": {
+     "lead": "día",
+     "others": []
+    }
+   },
+   "id": "7b938db8e6105657",
+   "ipa": null,
+   "lemma_id": "002099e573bf667a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "raʻā",
+   "topics": [
+    "time"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "husband",
      "others": []
     },
@@ -1294,6 +1897,58 @@
    "cefr_level": "A1",
    "glosses": {
     "en": {
+     "lead": "nine",
+     "others": []
+    },
+    "es": {
+     "lead": "nueve",
+     "others": []
+    }
+   },
+   "id": "88c4c76a960496d6",
+   "ipa": "/ˈi.va/",
+   "lemma_id": "9e1a70f91b3aa72b",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "iva",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "yes",
+     "others": []
+    },
+    "es": {
+     "lead": "sí",
+     "others": []
+    }
+   },
+   "id": "88eb2d56efe6ddd7",
+   "ipa": "/ˌʔeː.ˈeː/",
+   "lemma_id": "adb8ea498fbadad4",
+   "origin": "ai_generated",
+   "part_of_speech": "particle",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻēē",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
      "lead": "father",
      "others": []
     },
@@ -1314,6 +1969,33 @@
    "topics": [
     "people"
    ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "only",
+     "others": [
+      "just"
+     ]
+    },
+    "es": {
+     "lead": "solo",
+     "others": [
+      "nada más"
+     ]
+    }
+   },
+   "id": "8a993c104111710f",
+   "ipa": "/ˈnoː/",
+   "lemma_id": "a857fb8443f08d81",
+   "origin": "ai_generated",
+   "part_of_speech": "particle",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "nō",
+   "topics": []
   },
   {
    "cefr_level": "B2",
@@ -1449,6 +2131,32 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "bottom",
+     "others": []
+    },
+    "es": {
+     "lead": "fondo",
+     "others": []
+    }
+   },
+   "id": "965c05ef9d978b22",
+   "ipa": null,
+   "lemma_id": "8e3a70c4fe664e78",
+   "origin": "ai_generated",
+   "part_of_speech": "preposition",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "raro",
+   "topics": [
+    "places"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "tail",
      "others": []
     },
@@ -1498,6 +2206,30 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "we two (not you)",
+     "others": []
+    },
+    "es": {
+     "lead": "nosotros dos (sin ti)",
+     "others": []
+    }
+   },
+   "id": "9878cc95847ab55d",
+   "ipa": null,
+   "lemma_id": "99b6ae42375b8498",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "māua",
+   "topics": []
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -1527,6 +2259,30 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "long",
+     "others": []
+    },
+    "es": {
+     "lead": "largo",
+     "others": []
+    }
+   },
+   "id": "9ad29b80a8faf1e4",
+   "ipa": null,
+   "lemma_id": "bbc9023a37fea288",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "roa",
+   "topics": []
   },
   {
    "cefr_level": "A1",
@@ -1635,6 +2391,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "ten",
+     "others": []
+    },
+    "es": {
+     "lead": "diez",
+     "others": []
+    }
+   },
+   "id": "a369d52217c9f71f",
+   "ipa": "/ʔa.ˈhu.ɾu/",
+   "lemma_id": "ab5d986ad0e10f2f",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻahuru",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -1685,6 +2467,56 @@
     "wiktionary-es"
    ],
    "text": "au",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "seven",
+     "others": []
+    },
+    "es": {
+     "lead": "siete",
+     "others": []
+    }
+   },
+   "id": "aa7559e39f09e1ac",
+   "ipa": "/ˈhi.tu/",
+   "lemma_id": "c125fe658629e36f",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hitu",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "straight",
+     "others": []
+    },
+    "es": {
+     "lead": "recto",
+     "others": []
+    }
+   },
+   "id": "ada401b2a64e7897",
+   "ipa": null,
+   "lemma_id": "cc5ea8eccecc1956",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "titika",
    "topics": []
   },
   {
@@ -1768,6 +2600,59 @@
    ]
   },
   {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "eight",
+     "others": []
+    },
+    "es": {
+     "lead": "ocho",
+     "others": []
+    }
+   },
+   "id": "b8b14a576abbb27d",
+   "ipa": "/ˈva.ʔu/",
+   "lemma_id": "a4e28ba50cacc731",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "vaʻu",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "hundred",
+     "others": []
+    },
+    "es": {
+     "lead": "cien",
+     "others": [
+      "ciento"
+     ]
+    }
+   },
+   "id": "bcba152bc5844a19",
+   "ipa": null,
+   "lemma_id": "4ea9ddbdc29cfe43",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rau",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -1793,6 +2678,29 @@
    "topics": [
     "people"
    ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "who",
+     "others": []
+    },
+    "es": {
+     "lead": "quién",
+     "others": []
+    }
+   },
+   "id": "bff754558d766644",
+   "ipa": "/ˈa.i/",
+   "lemma_id": "2d26c4015d0432b3",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ai",
+   "topics": []
   },
   {
    "cefr_level": "A1",
@@ -1894,6 +2802,53 @@
     "ids"
    ],
    "text": "ʻe",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "on the left",
+     "others": []
+    },
+    "es": {
+     "lead": "a la izquierda",
+     "others": []
+    }
+   },
+   "id": "c61234dcfbc198b6",
+   "ipa": null,
+   "lemma_id": "ada555017ace0c8c",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maui",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "that (near you)",
+     "others": []
+    },
+    "es": {
+     "lead": "ese",
+     "others": []
+    }
+   },
+   "id": "c6350827d105b748",
+   "ipa": "/ˈe.na/",
+   "lemma_id": "b609528769e6d6ce",
+   "origin": "ai_generated",
+   "part_of_speech": "determiner",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ena",
    "topics": []
   },
   {
@@ -2005,6 +2960,31 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "leaf",
+     "others": []
+    },
+    "es": {
+     "lead": "hoja",
+     "others": []
+    }
+   },
+   "id": "d312f13bb89f1a39",
+   "ipa": null,
+   "lemma_id": "4ea9ddbdc29cfe43",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rau",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2057,6 +3037,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "year",
+     "others": []
+    },
+    "es": {
+     "lead": "año",
+     "others": []
+    }
+   },
+   "id": "d6ca46d6a19f80a2",
+   "ipa": null,
+   "lemma_id": "10820a8abf307079",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "matahiti",
+   "topics": [
+    "time"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2080,6 +3086,58 @@
    "text": "ʻiorana",
    "topics": [
     "communication"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "that (over there)",
+     "others": []
+    },
+    "es": {
+     "lead": "aquel",
+     "others": []
+    }
+   },
+   "id": "dcec02ea2223a91c",
+   "ipa": "/ˈe.ɾa/",
+   "lemma_id": "2f3c15dd980ed97e",
+   "origin": "ai_generated",
+   "part_of_speech": "determiner",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "era",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "time",
+     "others": [
+      "period"
+     ]
+    },
+    "es": {
+     "lead": "tiempo",
+     "others": [
+      "período"
+     ]
+    }
+   },
+   "id": "e03bf258e5ba719e",
+   "ipa": "/ˈta.ʔu/",
+   "lemma_id": "dbcc20b4bd69eb5d",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "taʻu",
+   "topics": [
+    "time"
    ]
   },
   {
@@ -2133,6 +3191,86 @@
     "wiktionary-en"
    ],
    "text": "hā",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "very big",
+     "others": [
+      "immense"
+     ]
+    },
+    "es": {
+     "lead": "enorme",
+     "others": [
+      "inmenso"
+     ]
+    }
+   },
+   "id": "e38db632de1e6485",
+   "ipa": null,
+   "lemma_id": "409ff982a09b1c48",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "nui nui",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "one",
+     "others": []
+    },
+    "es": {
+     "lead": "uno",
+     "others": []
+    }
+   },
+   "id": "e741fe9c4d55a429",
+   "ipa": "/ˈho.ʔe/",
+   "lemma_id": "10808d9e9e5f965f",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hoʻe",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "four",
+     "others": []
+    },
+    "es": {
+     "lead": "cuatro",
+     "others": []
+    }
+   },
+   "id": "e8c7f22068434bc9",
+   "ipa": "/ˈma.ha/",
+   "lemma_id": "40415864e82f7e45",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maha",
    "topics": [
     "numbers"
    ]
@@ -2192,6 +3330,29 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "but",
+     "others": []
+    },
+    "es": {
+     "lead": "pero",
+     "others": []
+    }
+   },
+   "id": "ef378368cd03b778",
+   "ipa": null,
+   "lemma_id": "ce7fca844a41bc3a",
+   "origin": "ai_generated",
+   "part_of_speech": "conjunction",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pero",
+   "topics": []
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -2214,6 +3375,78 @@
    "text": "koro",
    "topics": [
     "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "we (not you)",
+     "others": []
+    },
+    "es": {
+     "lead": "nosotros (sin ti)",
+     "others": []
+    }
+   },
+   "id": "f1d9a1a455110b0d",
+   "ipa": null,
+   "lemma_id": "248f9e9c4708033f",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mātou",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "the",
+     "others": []
+    },
+    "es": {
+     "lead": "el, la",
+     "others": []
+    }
+   },
+   "id": "f2db49daabcffd8d",
+   "ipa": null,
+   "lemma_id": "5e5a558e46c5cd38",
+   "origin": "ai_generated",
+   "part_of_speech": "determiner",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "te",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "ten",
+     "others": []
+    },
+    "es": {
+     "lead": "diez",
+     "others": []
+    }
+   },
+   "id": "f4988b700dbac6ce",
+   "ipa": "/ˈho.ʔe ʔa.ˈhu.ɾu/",
+   "lemma_id": "2a18ea857c3e06f8",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hoʻe ʻahuru",
+   "topics": [
+    "numbers"
    ]
   },
   {
@@ -2271,6 +3504,29 @@
    "topics": [
     "places"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "here",
+     "others": []
+    },
+    "es": {
+     "lead": "aquí",
+     "others": []
+    }
+   },
+   "id": "fd547579a342dcea",
+   "ipa": null,
+   "lemma_id": "cfb114b2eab8252f",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "nei",
+   "topics": []
   },
   {
    "cefr_level": "A2",
