@@ -17,7 +17,7 @@ repos:
       - id: uv-lock
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Same version as the ruff pin in pyproject.toml; bump both together.
-    rev: v0.15.6
+    rev: v0.17.7
     hooks:
       # Run the linter.
       - id: ruff-check
@@ -28,12 +28,12 @@ repos:
         types_or: [python, pyi]
   - repo: https://github.com/RobertCraigie/pyright-python
     # Same version as the pyright pin in pyproject.toml; bump both together.
-    rev: v1.1.408
+    rev: v1.1.414
     hooks:
       - id: pyright
   - repo: https://github.com/kynan/nbstripout
     # Same version as the nbstripout pin in pyproject.toml; bump both together.
-    rev: 0.9.1
+    rev: 0.9.2
     hooks:
       - id: nbstripout
         name: Check for Jupyter notebook output
