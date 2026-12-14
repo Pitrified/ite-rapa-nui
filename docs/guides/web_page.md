@@ -49,6 +49,8 @@ The page fetches its data, so it does not work when `index.html` is opened from 
   Space flips the card, the left arrow answers "again" and the right arrow answers "knew it".
 - Conversation: one line at a time, the Rapa Nui first.
   Tapping a line shows its translation, tapping a word opens its card.
+  A card opened from a word shows a "Back to the conversation" link; the browser back button, Escape and the Conversation tab also return there, at the line reached.
+  The link goes away once you answer the card or switch to another tab.
 - Sources: each source with its license and link, the count of rows carrying the "AI generated" mark, the data license (CC BY-SA 4.0) and the code license (MIT).
   The mark is also shown on the cards and lines it applies to.
 

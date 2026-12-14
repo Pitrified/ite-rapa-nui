@@ -21,6 +21,7 @@ const state = {
   conversationId: null,
   shown: 1, // lines of the conversation shown so far
   translated: new Set(), // sentence ids whose translation is open
+  fromConversation: false, // a card opened from a word of the conversation
 };
 
 function el(tag, attrs = {}, ...children) {
@@ -104,6 +105,7 @@ function answer(knew) {
     entry.known += 1;
   }
   entry.last = knew ? "knew" : "again";
+  setFromConversation(false); // the drill moves on: the next card is not from the conversation
   state.progress[state.currentId] = entry;
   saveProgress();
   showCard(pickNext(), false);
@@ -216,9 +218,34 @@ function selectConversation(id) {
   renderConversation();
 }
 
+// A card opened from a word adds a browser history entry,
+// so the browser back button and the "Back" link return to the conversation.
 function openCard(id) {
+  history.replaceState({ view: "conversation" }, ""); // the entry to come back to
+  history.pushState({ view: "cards", fromConversation: true }, "");
+  setFromConversation(true);
   setView("cards");
   showCard(id, true);
+}
+
+function setFromConversation(value) {
+  state.fromConversation = value;
+  $("back-row").hidden = !value;
+}
+
+function backToConversation() {
+  if (history.state?.fromConversation) {
+    history.back(); // popstate shows the conversation
+  } else {
+    setFromConversation(false);
+    setView("conversation");
+  }
+}
+
+function onPopState(event) {
+  const fromConversation = Boolean(event.state?.fromConversation);
+  setFromConversation(fromConversation);
+  setView(event.state?.view ?? "conversation");
 }
 
 function wordButtons(sentence) {
@@ -368,7 +395,10 @@ function onKeydown(event) {
   }
   const onButton = tag === "BUTTON" || tag === "A";
   if (state.view === "cards") {
-    if (event.key === " " && !onButton) {
+    if (event.key === "Escape" && state.fromConversation) {
+      event.preventDefault();
+      backToConversation();
+    } else if (event.key === " " && !onButton) {
       event.preventDefault();
       flip();
     } else if (event.key === "ArrowLeft") {
@@ -388,8 +418,17 @@ function onKeydown(event) {
 
 function wire() {
   for (const tab of document.querySelectorAll(".tab")) {
-    tab.addEventListener("click", () => setView(tab.dataset.view));
+    tab.addEventListener("click", () => {
+      if (state.fromConversation && tab.dataset.view === "conversation") {
+        backToConversation();
+        return;
+      }
+      setFromConversation(false);
+      setView(tab.dataset.view);
+    });
   }
+  $("back-to-conv").addEventListener("click", backToConversation);
+  window.addEventListener("popstate", onPopState);
   $("flip").addEventListener("click", flip);
   $("again").addEventListener("click", () => answer(false));
   $("knew").addEventListener("click", () => answer(true));
@@ -442,6 +481,7 @@ async function start() {
   }
   renderConversation();
   renderAbout();
+  history.replaceState({ view: "cards" }, "");
   setView("cards");
 }
 
