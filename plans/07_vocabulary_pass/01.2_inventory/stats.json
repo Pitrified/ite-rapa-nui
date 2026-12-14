@@ -1,0 +1,49 @@
+{
+ "en_members": 366,
+ "es_members": 85,
+ "en_pages": 366,
+ "es_pages": 85,
+ "unreadable_en": [],
+ "unreadable_es": [],
+ "ids_forms": 1319,
+ "ids_core_concepts": 940,
+ "ids_matched_concepts": 263,
+ "ids_nonstd_concepts": [
+  [
+   "5-310",
+   [
+    "tafate"
+   ]
+  ],
+  [
+   "5-930",
+   [
+    "ʔava cerveza"
+   ]
+  ],
+  [
+   "6-250",
+   [
+    "sea"
+   ]
+  ]
+ ],
+ "ids_nonstd_forms_all": [
+  [
+   "5-310",
+   "tafate"
+  ],
+  [
+   "5-930",
+   "ʔava cerveza"
+  ],
+  [
+   "6-250",
+   "sea"
+  ],
+  [
+   "22-140",
+   "fata"
+  ]
+ ]
+}

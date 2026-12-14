@@ -44,8 +44,8 @@ repos:
     hooks:
       - id: detect-secrets
         args: ["--baseline", ".secrets.baseline"]
-        # data/*.jsonl and the web/data/lexicon.json built from it hold public language data whose ids are sha1 hex, which the hex entropy check flags.
-        exclude: ^(uv\.lock|data/.*\.jsonl|web/data/lexicon\.json)$
+        # data/*.jsonl, the web/data/lexicon.json built from it and the plans side data (proposals, batches) hold public language data whose ids are sha1 hex, which the hex entropy check flags.
+        exclude: ^(uv\.lock|data/.*\.jsonl|web/data/lexicon\.json|plans/.*\.jsonl?)$
   - repo: local
     hooks:
       - id: tool-pins

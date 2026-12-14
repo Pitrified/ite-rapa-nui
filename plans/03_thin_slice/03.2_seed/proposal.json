@@ -1,0 +1,3654 @@
+{
+ "_note": "Proposal only: AI-curated (model claude-opus-5-5, batch 03_thin_slice/03), status proposed; nothing written to data/.",
+ "sources": [
+  {
+   "id": "wiktionary-en",
+   "title": "English Wiktionary, Rapa Nui entries",
+   "url": "https://en.wiktionary.org/wiki/Category:Rapa_Nui_lemmas",
+   "license": "CC BY-SA 4.0",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "wiktionary-es",
+   "title": "Spanish Wiktionary, Rapa Nui lemmas (Categoría:RAP:Lemas)",
+   "url": "https://es.wiktionary.org/wiki/Categor%C3%ADa:RAP:Lemas",
+   "license": "CC BY-SA 4.0",
+   "retrieved": "2026-12-14"
+  },
+  {
+   "id": "ids",
+   "title": "IDS, Rapa Nui dictionary (Key, Weber & Weber 2007), lexibank/ids",
+   "url": "https://ids.clld.org/contributions/238",
+   "license": "CC BY 4.0",
+   "retrieved": "2026-12-14"
+  }
+ ],
+ "lemmas": [
+  {
+   "standard": "ʻiorana",
+   "lemma": {
+    "id": "b8dad07629f1503e",
+    "text": "ʻiorana",
+    "language": "rap",
+    "part_of_speech": "interjection",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "'iorana",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "iorana",
+      "source": "wiktionary-es"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'hello'; Spanish Wiktionary 'iorana'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "'iorana",
+   "source_form_from": "English Wiktionary translation table of 'hello' (sense: greeting)",
+   "to_standard_of_source": "ʻiorana",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": null,
+    "url": null,
+    "summary": null,
+    "references": [],
+    "other_pages": [
+     {
+      "title": "hello",
+      "url": "https://en.wiktionary.org/wiki/hello#Rapa_Nui",
+      "note": "translation table, greeting: {{tt|rap|'iorana}}"
+     }
+    ]
+   },
+   "spanish_wiktionary": {
+    "title": "iorana",
+    "url": "https://es.wiktionary.org/wiki/iorana",
+    "summary": "interjección: 'Expresión de saludo y de despedida.'; etymology from Tahitian ia ora na, 'que vivas'; no reference cited"
+   },
+   "ids": [],
+   "in_conversation": true,
+   "senses": [
+    {
+     "sense": {
+      "id": "3beca916b870861e",
+      "lemma_id": "b8dad07629f1503e",
+      "concept_id": "c__hello__800f337e6172",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'hello'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__hello__800f337e6172",
+      "source_key": null,
+      "concepticon_id": null,
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "an expression of greeting",
+     "concepticon_id": null,
+     "glosses": [
+      {
+       "row": {
+        "id": "8e701372b99b60ea",
+        "concept_id": "c__hello__800f337e6172",
+        "language": "en",
+        "text": "hello",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'hello', translation table (greeting)",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "b9e01e51d1090245",
+        "concept_id": "c__hello__800f337e6172",
+        "language": "en",
+        "text": "hi",
+        "is_lead": false,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": "synonym on the same lang-tools concept",
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      },
+      {
+       "row": {
+        "id": "2532ec2c16b873ce",
+        "concept_id": "c__hello__800f337e6172",
+        "language": "es",
+        "text": "hola",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'iorana': 'Expresión de saludo', shortened to the usual Spanish greeting",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    },
+    {
+     "sense": {
+      "id": "d789585f623d1895",
+      "lemma_id": "b8dad07629f1503e",
+      "concept_id": "c__adieu__f6f8e7802569",
+      "is_best": false,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'hello'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__adieu__f6f8e7802569",
+      "source_key": null,
+      "concepticon_id": null,
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "a farewell remark",
+     "concepticon_id": null,
+     "glosses": [
+      {
+       "row": {
+        "id": "bc91becdc53f084e",
+        "concept_id": "c__adieu__f6f8e7802569",
+        "language": "en",
+        "text": "goodbye",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": "Spanish Wiktionary 'iorana': 'Expresión ... de despedida', put in English",
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      },
+      {
+       "row": {
+        "id": "f42022a7e2016d06",
+        "concept_id": "c__adieu__f6f8e7802569",
+        "language": "es",
+        "text": "adiós",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'iorana': 'Expresión ... de despedida', shortened",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "English Wiktionary has no Rapa Nui entry 'iorana' in any spelling (ʻiorana, ꞌiorana, 'iorana, iorana: all missing); the form rests on the 'hello' translation table and on Spanish Wiktionary.",
+    "The glottal stop comes from the English Wiktionary translation ('iorana); Spanish Wiktionary writes iorana; IDS has no entry for a greeting.",
+    "Two senses: greeting and farewell (Spanish Wiktionary); no entry gives a reference for either.",
+    "Spanish Wiktionary gives IPA i.oˈɾa.na, with no initial glottal stop; it is left out because it contradicts the glottal stop of the standard form."
+   ]
+  },
+  {
+   "standard": "pe hē",
+   "lemma": {
+    "id": "63023f6856d7e7fd",
+    "text": "pe hē",
+    "language": "rap",
+    "part_of_speech": "adverb",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "pe hē",
+      "source": "ids"
+     },
+     {
+      "form": "pehe",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'how are you'; IDS 238-17-610-1; IDS 238-12-920-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "pe hē",
+   "source_form_from": "IDS 17-610 'how?'",
+   "to_standard_of_source": "pe hē",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": null,
+    "url": null,
+    "summary": null,
+    "references": [],
+    "other_pages": [
+     {
+      "title": "how are you",
+      "url": "https://en.wiktionary.org/wiki/how_are_you#Rapa_Nui",
+      "note": "translation table, greeting: {{t|rap|pehe koe?}}"
+     },
+     {
+      "title": "pehea",
+      "url": "https://en.wiktionary.org/wiki/pehea#Rapa_Nui",
+      "note": "Rapa Nui adverb 'how', no references, etymology requested ({{rfe}}); a different form, not used"
+     }
+    ]
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-17-610-1",
+     "parameter_id": "17-610",
+     "concept": "how?",
+     "concepticon_id": "1239",
+     "concepticon_gloss": "HOW",
+     "form": "pe hē",
+     "form_has_combining_macron": true,
+     "value": "pe hē",
+     "comment": "pe hē; M pehé; JF pa, pe, péhe"
+    },
+    {
+     "form_id": "238-12-920-1",
+     "parameter_id": "12-920",
+     "concept": "like, similar",
+     "concepticon_id": "1558",
+     "concepticon_gloss": "SIMILAR",
+     "form": "pe",
+     "form_has_combining_macron": false,
+     "value": "pe",
+     "comment": "pe; Rouss etahi haka-rite; JF hakaáu, húru"
+    }
+   ],
+   "in_conversation": true,
+   "senses": [
+    {
+     "sense": {
+      "id": "4ed6357f2c52d8f7",
+      "lemma_id": "63023f6856d7e7fd",
+      "concept_id": "c__interrogative-how__44caf929f5ef",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'how are you'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__interrogative-how__44caf929f5ef",
+      "source_key": null,
+      "concepticon_id": "1239",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "in what way or manner",
+     "concepticon_id": "1239",
+     "glosses": [
+      {
+       "row": {
+        "id": "067de1a97e43bb4c",
+        "concept_id": "c__interrogative-how__44caf929f5ef",
+        "language": "en",
+        "text": "how",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "ids"
+        ],
+        "ref": "IDS 17-610 'how?'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "IDS"
+      },
+      {
+       "row": {
+        "id": "fb55d9c41f9efa16",
+        "concept_id": "c__interrogative-how__44caf929f5ef",
+        "language": "es",
+        "text": "cómo",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "IDS writes two words, pe hē; IDS 12-920 gives pe 'like, similar', so the form is pe 'like' + hē.",
+    "English Wiktionary's 'how are you' table writes pehe koe? (one word, no macron); its entry pehea 'how' has no references and looks like a different form (compare Hawaiian pehea), so it is not used.",
+    "Kieviet 2017 (open access, CC BY 4.0, not read here) may write pē hē with a long first vowel; a reviewer could check it."
+   ]
+  },
+  {
+   "standard": "koe",
+   "lemma": {
+    "id": "c9d69d00e4730f5f",
+    "text": "koe",
+    "language": "rap",
+    "part_of_speech": "pronoun",
+    "ipa": "ˈko.e",
+    "variants": [
+     {
+      "form": "koe",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "koe",
+      "source": "wiktionary-es"
+     },
+     {
+      "form": "koe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'koe'; Spanish Wiktionary 'koe'; IDS 238-2-920-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "koe",
+   "source_form_from": "English Wiktionary 'koe'",
+   "to_standard_of_source": "koe",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "Spanish Wiktionary 'koe'",
+   "english_wiktionary": {
+    "title": "koe",
+    "url": "https://en.wiktionary.org/wiki/koe#Rapa_Nui",
+    "summary": "Pronoun: second person singular; you. No references, no IPA.",
+    "references": [],
+    "other_pages": []
+   },
+   "spanish_wiktionary": {
+    "title": "koe",
+    "url": "https://es.wiktionary.org/wiki/koe",
+    "summary": "pronombre: tú, vos, usted; pronombre personal de segunda persona singular (Oliveros 2000)"
+   },
+   "ids": [
+    {
+     "form_id": "238-2-920-1",
+     "parameter_id": "2-920",
+     "concept": "you (singular)",
+     "concepticon_id": "1215",
+     "concepticon_gloss": "THOU",
+     "form": "koe",
+     "form_has_combining_macron": false,
+     "value": "koe",
+     "comment": "koe; Rouss koe, tou, to koe, korua; M kóe, kokóe, to óu, to, maaguá; JF kóe, kokóe; Thom koe"
+    }
+   ],
+   "in_conversation": true,
+   "senses": [
+    {
+     "sense": {
+      "id": "78ac55b22881c402",
+      "lemma_id": "c9d69d00e4730f5f",
+      "concept_id": "c__pronoun-you__fd39b612b88b",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'koe'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__pronoun-you__fd39b612b88b",
+      "source_key": null,
+      "concepticon_id": "1215",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the person or people spoken to",
+     "concepticon_id": "1215",
+     "glosses": [
+      {
+       "row": {
+        "id": "3080e14903d75e5d",
+        "concept_id": "c__pronoun-you__fd39b612b88b",
+        "language": "en",
+        "text": "you",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'koe'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "bad7129b915a3e61",
+        "concept_id": "c__pronoun-you__fd39b612b88b",
+        "language": "en",
+        "text": "you (one person)",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'koe': second person singular",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "9e8247cddf5643a7",
+        "concept_id": "c__pronoun-you__fd39b612b88b",
+        "language": "es",
+        "text": "tú",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'koe'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      },
+      {
+       "row": {
+        "id": "f28717f4aa306adf",
+        "concept_id": "c__pronoun-you__fd39b612b88b",
+        "language": "es",
+        "text": "usted",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'koe'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      },
+      {
+       "row": {
+        "id": "352a33049449ee88",
+        "concept_id": "c__pronoun-you__fd39b612b88b",
+        "language": "es",
+        "text": "vos",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'koe'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "koe is singular only (dual and plural kōrua); lang-tools' concept 'you' covers both numbers.",
+    "The English Wiktionary entry has no references; Spanish Wiktionary cites Oliveros 2000 and IDS agrees."
+   ]
+  },
+  {
+   "standard": "riva",
+   "lemma": {
+    "id": "13dba8e95657156b",
+    "text": "riva",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "riva",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "riva-riva",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'riva'; English Wiktionary 'good'; IDS 238-16-710-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "riva",
+   "source_form_from": "English Wiktionary 'riva'",
+   "to_standard_of_source": "riva",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": "riva",
+    "url": "https://en.wiktionary.org/wiki/riva#Rapa_Nui",
+    "summary": "Adjective: good. No references, no IPA.",
+    "references": [],
+    "other_pages": [
+     {
+      "title": "good",
+      "url": "https://en.wiktionary.org/wiki/good#Rapa_Nui",
+      "note": "translation table, 'useful for a particular purpose': {{t|rap|riva}}"
+     }
+    ]
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-16-710-1",
+     "parameter_id": "16-710",
+     "concept": "good",
+     "concepticon_id": "1035",
+     "concepticon_gloss": "GOOD",
+     "form": "riva-riva",
+     "form_has_combining_macron": false,
+     "value": "riva-riva",
+     "comment": "riva-riva; Englert riva, riva-riva; meitaki, rivariva; M riva riva; JF ríba-ríba; Thom riva-riva-maitai"
+    }
+   ],
+   "in_conversation": true,
+   "senses": [
+    {
+     "sense": {
+      "id": "e9d65df78d904cf1",
+      "lemma_id": "13dba8e95657156b",
+      "concept_id": "c__good-desirable-qualities__c6936c05c9bd",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'riva'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__good-desirable-qualities__c6936c05c9bd",
+      "source_key": null,
+      "concepticon_id": "1035",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "having desirable or positive qualities especially those suitable for a thing specified",
+     "concepticon_id": "1035",
+     "glosses": [
+      {
+       "row": {
+        "id": "66e1ef086e135120",
+        "concept_id": "c__good-desirable-qualities__c6936c05c9bd",
+        "language": "en",
+        "text": "good",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'riva'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "5c00775dd1d30870",
+        "concept_id": "c__good-desirable-qualities__c6936c05c9bd",
+        "language": "en",
+        "text": "fine",
+        "is_lead": false,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": "the sense riva riva has as a reply to 'how are you?'",
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      },
+      {
+       "row": {
+        "id": "0c518250e0c8f8d5",
+        "concept_id": "c__good-desirable-qualities__c6936c05c9bd",
+        "language": "es",
+        "text": "bueno",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      },
+      {
+       "row": {
+        "id": "76bbb7aa5f170cc4",
+        "concept_id": "c__good-desirable-qualities__c6936c05c9bd",
+        "language": "es",
+        "text": "bien",
+        "is_lead": false,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "IDS has the reduplicated riva-riva (with Englert's riva and riva-riva in the comment); English Wiktionary the simple riva.",
+    "The conversation uses the reduplicated riva riva; it is written with a space as English Wiktionary writes reduplications (nui nui, tea tea), IDS writes a hyphen.",
+    "No reference on the English Wiktionary entry; IDS is the referenced source."
+   ]
+  },
+  {
+   "standard": "ʻe",
+   "lemma": {
+    "id": "808dd794f7a8f6f6",
+    "text": "ʻe",
+    "language": "rap",
+    "part_of_speech": "conjunction",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ʔe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-17-510-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "ʔe",
+   "source_form_from": "IDS 17-510 'and'",
+   "to_standard_of_source": "ʻe",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": null,
+    "url": null,
+    "summary": null,
+    "references": [],
+    "other_pages": [
+     {
+      "title": "ꞌe",
+      "url": "https://en.wiktionary.org/wiki/%EA%9E%8Ce#Rapa_Nui",
+      "note": "missing"
+     },
+     {
+      "title": "ʻe",
+      "url": "https://en.wiktionary.org/wiki/%CA%BBe#Rapa_Nui",
+      "note": "no Rapa Nui section"
+     },
+     {
+      "title": "e",
+      "url": "https://en.wiktionary.org/wiki/e#Rapa_Nui",
+      "note": "Rapa Nui particle (agent marker; imperfective; before numerals): a different word"
+     }
+    ]
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-17-510-1",
+     "parameter_id": "17-510",
+     "concept": "and",
+     "concepticon_id": "1577",
+     "concepticon_gloss": "AND",
+     "form": "ʔe",
+     "form_has_combining_macron": false,
+     "value": "ʔe",
+     "comment": "ʔe; Thom e Also juxtaposition of phrases or clauses."
+    }
+   ],
+   "in_conversation": true,
+   "senses": [
+    {
+     "sense": {
+      "id": "c477555fc08a7a10",
+      "lemma_id": "808dd794f7a8f6f6",
+      "concept_id": "c__conjunction-and__503576e2301e",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids"
+      ],
+      "ref": "IDS 238-17-510-1",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__conjunction-and__503576e2301e",
+      "source_key": null,
+      "concepticon_id": "1577",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "joins words or clauses: also, in addition",
+     "concepticon_id": "1577",
+     "glosses": [
+      {
+       "row": {
+        "id": "49f274a6f53814f2",
+        "concept_id": "c__conjunction-and__503576e2301e",
+        "language": "en",
+        "text": "and",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "ids"
+        ],
+        "ref": "IDS 17-510 'and'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "IDS"
+      },
+      {
+       "row": {
+        "id": "adb7d6eefe199957",
+        "concept_id": "c__conjunction-and__503576e2301e",
+        "language": "es",
+        "text": "y",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Only IDS attests it; English Wiktionary's e is the particle, without the glottal stop, and must not be confused with ʻe 'and'.",
+    "The use in 'ʻe koe?' ('and you?') is not attested in an open source as a phrase; it is a composition from ʻe + koe."
+   ]
+  },
+  {
+   "standard": "māuru-uru",
+   "lemma": {
+    "id": "aa67cd85bdfc5bbb",
+    "text": "māuru-uru",
+    "language": "rap",
+    "part_of_speech": "interjection",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "māuru-uru",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'thank you'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "māuru-uru",
+   "source_form_from": "English Wiktionary translation table of 'thank you'",
+   "to_standard_of_source": "māuru-uru",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": null,
+    "url": null,
+    "summary": null,
+    "references": [],
+    "other_pages": [
+     {
+      "title": "thank you",
+      "url": "https://en.wiktionary.org/wiki/thank_you#Rapa_Nui",
+      "note": "translation table, 'an expression of gratitude': {{t|rap|māuru-uru}}"
+     },
+     {
+      "title": "māuruuru / mauruuru / maururu",
+      "url": null,
+      "note": "no Rapa Nui entry"
+     }
+    ]
+   },
+   "spanish_wiktionary": null,
+   "ids": [],
+   "in_conversation": true,
+   "senses": [
+    {
+     "sense": {
+      "id": "d2a86396bd1cc4c7",
+      "lemma_id": "aa67cd85bdfc5bbb",
+      "concept_id": "c__thank-you__98d5d6721b19",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'thank you'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__thank-you__98d5d6721b19",
+      "source_key": null,
+      "concepticon_id": null,
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "a conversational expression of gratitude",
+     "concepticon_id": null,
+     "glosses": [
+      {
+       "row": {
+        "id": "09745957bdc3b368",
+        "concept_id": "c__thank-you__98d5d6721b19",
+        "language": "en",
+        "text": "thank you",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'thank you', translation table",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "b586e013a29c0213",
+        "concept_id": "c__thank-you__98d5d6721b19",
+        "language": "en",
+        "text": "thanks",
+        "is_lead": false,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": "synonym",
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      },
+      {
+       "row": {
+        "id": "17df86ff849f5111",
+        "concept_id": "c__thank-you__98d5d6721b19",
+        "language": "es",
+        "text": "gracias",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The weakest attested form of the list: one translation-table line, no entry, no reference; IDS and Spanish Wiktionary have no word for 'thanks'.",
+    "A loan from Tahitian māuruuru; other spellings seen in use (maururu, mauruuru) could not be checked in an open source.",
+    "The hyphen and the long ā are as the translation table writes them; not confirmed by IDS."
+   ]
+  },
+  {
+   "standard": "au",
+   "lemma": {
+    "id": "31c5de80c9c7a7e6",
+    "text": "au",
+    "language": "rap",
+    "part_of_speech": "pronoun",
+    "ipa": "/ˈau/",
+    "variants": [
+     {
+      "form": "au",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "āu",
+      "source": "wiktionary-es"
+     },
+     {
+      "form": "au",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'au'; Spanish Wiktionary 'āu'; IDS 238-2-910-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "au",
+   "source_form_from": "English Wiktionary 'au'",
+   "to_standard_of_source": "au",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'au' ({{rap-pr}}, expanded through the API)",
+   "english_wiktionary": {
+    "title": "au",
+    "url": "https://en.wiktionary.org/wiki/au#Rapa_Nui",
+    "summary": "Pronoun: I, me; quotation Du Feu 1995 p.153 'Ko tikea 'a e au te moai nui nui ...' 'I have seen a big statue.'",
+    "references": [
+     "Diccionario etimológico Rapanui-Español (2000), entry au",
+     "Du Feu 1996, Rapanui, p. 140",
+     "Kieviet 2017, A grammar of Rapa Nui, p. 140"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": {
+    "title": "āu",
+    "url": "https://es.wiktionary.org/wiki/%C4%81u",
+    "summary": "pronombre personal: yo (Oliveros 2000); IPA aːu"
+   },
+   "ids": [
+    {
+     "form_id": "238-2-910-1",
+     "parameter_id": "2-910",
+     "concept": "I",
+     "concepticon_id": "1209",
+     "concepticon_gloss": "I",
+     "form": "au",
+     "form_has_combining_macron": false,
+     "value": "au",
+     "comment": "au; Englert au; Rouss au; M au, ko áu; JF áu, koáu; Thom kovau"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "a7684a1b6f9b3d01",
+      "lemma_id": "31c5de80c9c7a7e6",
+      "concept_id": "c__pronoun-i__d05652d4d1f5",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'au'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__pronoun-i__d05652d4d1f5",
+      "source_key": null,
+      "concepticon_id": "1209",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the speaker or writer, as the subject",
+     "concepticon_id": "1209",
+     "glosses": [
+      {
+       "row": {
+        "id": "35eb1c66db32996e",
+        "concept_id": "c__pronoun-i__d05652d4d1f5",
+        "language": "en",
+        "text": "I",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'au'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "923e4d1128806db2",
+        "concept_id": "c__pronoun-i__d05652d4d1f5",
+        "language": "en",
+        "text": "me",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'au'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "788c5110a406a903",
+        "concept_id": "c__pronoun-i__d05652d4d1f5",
+        "language": "es",
+        "text": "yo",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'āu'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Spanish Wiktionary writes āu with a long a (IPA aːu); English Wiktionary (IPA /ˈau/) and IDS write au. The standard keeps au; āu is a variant.",
+    "lang-tools has a separate concept for 'me' (c__pronoun-me__eca50ef035a1); 'me' is kept here only as a second English gloss."
+   ]
+  },
+  {
+   "standard": "ia",
+   "lemma": {
+    "id": "9dc82ec0516b9f34",
+    "text": "ia",
+    "language": "rap",
+    "part_of_speech": "pronoun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ia",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ia",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ia'; IDS 238-2-930-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "ia",
+   "source_form_from": "English Wiktionary 'ia'",
+   "to_standard_of_source": "ia",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": "ia",
+    "url": "https://en.wiktionary.org/wiki/ia#Rapa_Nui",
+    "summary": "Pronoun: he, she. No references, no IPA.",
+    "references": [],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-2-930-1",
+     "parameter_id": "2-930",
+     "concept": "he/she/it",
+     "concepticon_id": "262",
+     "concepticon_gloss": "HE OR SHE OR IT",
+     "form": "ia",
+     "form_has_combining_macron": false,
+     "value": "ia",
+     "comment": "ia; Englert îa; Rouss ia; M ia, koía; JF ía, koía; Thom koia"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "372b984e92e89a1f",
+      "lemma_id": "9dc82ec0516b9f34",
+      "concept_id": "c__pronoun-he-she__7a6f18f39ed2",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'ia'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__pronoun-he-she__7a6f18f39ed2",
+      "source_key": "manual:pronoun-he-she",
+      "concepticon_id": "262",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids"
+      ],
+      "ref": "IDS 2-930 'he/she/it'; lang-tools has no he-or-she concept",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": "manual:pronoun-he-she",
+     "lang_tools_definition_en": null,
+     "concepticon_id": "262",
+     "glosses": [
+      {
+       "row": {
+        "id": "bc510b17e83e21ed",
+        "concept_id": "c__pronoun-he-she__7a6f18f39ed2",
+        "language": "en",
+        "text": "he, she",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'ia'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "79295c81cb75676f",
+        "concept_id": "c__pronoun-he-she__7a6f18f39ed2",
+        "language": "es",
+        "text": "él, ella",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "lang-tools splits he (c__pronoun-he__863407e8f94e) and she (c__pronoun-she__bfa806b163cd); ia covers both, so a manual concept is proposed (Concepticon 262 HE OR SHE OR IT, from IDS).",
+    "The alternative is two senses on the two lang-tools concepts."
+   ]
+  },
+  {
+   "standard": "hare",
+   "lemma": {
+    "id": "e42e5d21a26532fb",
+    "text": "hare",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈha.ɾe/",
+    "variants": [
+     {
+      "form": "hare",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "hare",
+      "source": "wiktionary-es"
+     },
+     {
+      "form": "hare",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'hare'; Spanish Wiktionary 'hare'; IDS 238-7-120-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "hare",
+   "source_form_from": "English Wiktionary 'hare'",
+   "to_standard_of_source": "hare",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'hare'",
+   "english_wiktionary": {
+    "title": "hare",
+    "url": "https://en.wiktionary.org/wiki/hare#Rapa_Nui",
+    "summary": "Noun: house, home; family.",
+    "references": [
+     "Du Feu 1996, p. 16",
+     "Diccionario etimológico Rapanui-Español (2000), entry hare",
+     "Kieviet 2017, p. 32"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": {
+    "title": "hare",
+    "url": "https://es.wiktionary.org/wiki/hare",
+    "summary": "sustantivo: casa (Diccionario Etimológico Rapanui-Español 2000)"
+   },
+   "ids": [
+    {
+     "form_id": "238-7-120-1",
+     "parameter_id": "7-120",
+     "concept": "house",
+     "concepticon_id": "1252",
+     "concepticon_gloss": "HOUSE",
+     "form": "hare",
+     "form_has_combining_macron": false,
+     "value": "hare",
+     "comment": "hare; Englert hare; Rouss hare; M háre; JF háre, háre-íti-íti; Thom hare"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "e25be6136f7c12e5",
+      "lemma_id": "e42e5d21a26532fb",
+      "concept_id": "c__house-living-quarters__e08dbea5a94f",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'hare'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__house-living-quarters__e08dbea5a94f",
+      "source_key": null,
+      "concepticon_id": "1252",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "a dwelling that serves as living quarters for one or more families",
+     "concepticon_id": "1252",
+     "glosses": [
+      {
+       "row": {
+        "id": "a0fa4d106a6f4925",
+        "concept_id": "c__house-living-quarters__e08dbea5a94f",
+        "language": "en",
+        "text": "house",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'hare'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "3f9baadd8a1cf84b",
+        "concept_id": "c__house-living-quarters__e08dbea5a94f",
+        "language": "en",
+        "text": "home",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'hare'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "e374a6b17d4de49f",
+        "concept_id": "c__house-living-quarters__e08dbea5a94f",
+        "language": "es",
+        "text": "casa",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'hare'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The sense 'family' is not proposed."
+   ]
+  },
+  {
+   "standard": "vai",
+   "lemma": {
+    "id": "a643e24a2e3109da",
+    "text": "vai",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "vai",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "vai",
+      "source": "wiktionary-es"
+     },
+     {
+      "form": "vai",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'vai'; Spanish Wiktionary 'vai'; IDS 238-1-310-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "vai",
+   "source_form_from": "English Wiktionary 'vai'",
+   "to_standard_of_source": "vai",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": "vai",
+    "url": "https://en.wiktionary.org/wiki/vai#Rapa_Nui",
+    "summary": "Noun: water (clear liquid H2O).",
+    "references": [
+     "William Churchill, The Polynesian Wanderings (1911)"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": {
+    "title": "vai",
+    "url": "https://es.wiktionary.org/wiki/vai",
+    "summary": "sustantivo: agua (Oliveros 2000); jugo de una fruta"
+   },
+   "ids": [
+    {
+     "form_id": "238-1-310-1",
+     "parameter_id": "1-310",
+     "concept": "water",
+     "concepticon_id": "948",
+     "concepticon_gloss": "WATER",
+     "form": "vai",
+     "form_has_combining_macron": false,
+     "value": "vai",
+     "comment": "vai; Englert vai; Rouss vai; M bái; Thom vai"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "d491e509530d0bf2",
+      "lemma_id": "a643e24a2e3109da",
+      "concept_id": "c__water-liquid-solvent__89cef0cc5466",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'vai'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__water-liquid-solvent__89cef0cc5466",
+      "source_key": null,
+      "concepticon_id": "948",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "binary compound that occurs at room temperature as a clear colorless odorless tasteless liquid; freezes into ice below 0 degrees centigrade and boils above 100 degrees centigrade; widely used as a solvent",
+     "concepticon_id": "948",
+     "glosses": [
+      {
+       "row": {
+        "id": "9bdc8aa5b64adb1a",
+        "concept_id": "c__water-liquid-solvent__89cef0cc5466",
+        "language": "en",
+        "text": "water",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'vai'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "08a16b7f610440a1",
+        "concept_id": "c__water-liquid-solvent__89cef0cc5466",
+        "language": "es",
+        "text": "agua",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'vai'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "English Wiktionary's only reference is Churchill 1911; Spanish Wiktionary cites Oliveros 2000 and IDS agrees.",
+    "lang-tools has two 'water' concepts; the one picked matches Wiktionary's 'clear liquid H2O'; the other is c__water-noun-food__a9ba7912466f ('a liquid necessary for the life of most animals and plants')."
+   ]
+  },
+  {
+   "standard": "ika",
+   "lemma": {
+    "id": "8f978090694fe416",
+    "text": "ika",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈi.ka/",
+    "variants": [
+     {
+      "form": "ika",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ika",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ika'; IDS 238-3-650-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "ika",
+   "source_form_from": "English Wiktionary 'ika'",
+   "to_standard_of_source": "ika",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'ika'",
+   "english_wiktionary": {
+    "title": "ika",
+    "url": "https://en.wiktionary.org/wiki/ika#Rapa_Nui",
+    "summary": "Noun: fish; war casualty.",
+    "references": [
+     "Du Feu 1996, p. 30",
+     "Kieviet 2017, p. 132"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-3-650-1",
+     "parameter_id": "3-650",
+     "concept": "fish",
+     "concepticon_id": "227",
+     "concepticon_gloss": "FISH",
+     "form": "ika",
+     "form_has_combining_macron": false,
+     "value": "ika",
+     "comment": "ika; Englert îka; Rouss ika, rava ika; JF íka; Thom ika"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "227f2cfd1842b71c",
+      "lemma_id": "8f978090694fe416",
+      "concept_id": "c__fish-noun-animal__b37f20cf9ab6",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'ika'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__fish-noun-animal__b37f20cf9ab6",
+      "source_key": null,
+      "concepticon_id": "227",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "any of various mostly cold-blooded aquatic vertebrates usually having scales and breathing through gills",
+     "concepticon_id": "227",
+     "glosses": [
+      {
+       "row": {
+        "id": "249f6473c5c13da0",
+        "concept_id": "c__fish-noun-animal__b37f20cf9ab6",
+        "language": "en",
+        "text": "fish",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'ika'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "0b94871a73fe82fc",
+        "concept_id": "c__fish-noun-animal__b37f20cf9ab6",
+        "language": "es",
+        "text": "pez",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      },
+      {
+       "row": {
+        "id": "7697fec4a8c253a1",
+        "concept_id": "c__fish-noun-animal__b37f20cf9ab6",
+        "language": "es",
+        "text": "pescado",
+        "is_lead": false,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The sense 'war casualty' is not proposed.",
+    "Spanish Wiktionary has no Rapa Nui ika."
+   ]
+  },
+  {
+   "standard": "taŋata",
+   "lemma": {
+    "id": "7abea5aaf7c175b6",
+    "text": "taŋata",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ta.ˈŋa.ta/",
+    "variants": [
+     {
+      "form": "taŋata",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "tangata",
+      "source": "wiktionary-es"
+     },
+     {
+      "form": "taŋata",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'taŋata'; Spanish Wiktionary 'tangata'; IDS 238-2-100-1; IDS 238-2-210-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "taŋata",
+   "source_form_from": "English Wiktionary 'taŋata'",
+   "to_standard_of_source": "taŋata",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'taŋata'",
+   "english_wiktionary": {
+    "title": "taŋata",
+    "url": "https://en.wiktionary.org/wiki/ta%C5%8Bata#Rapa_Nui",
+    "summary": "Noun (plural ŋāŋata): human being; man; person.",
+    "references": [
+     "Du Feu 1996, p. 205",
+     "Diccionario etimológico Rapanui-Español (2000), entry tangata",
+     "Kieviet 2017, p. 52"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": {
+    "title": "tangata",
+    "url": "https://es.wiktionary.org/wiki/tangata",
+    "summary": "sustantivo: hombre, ser humano de sexo masculino; persona, ser humano (Oliveros 2000); plural ngangata"
+   },
+   "ids": [
+    {
+     "form_id": "238-2-100-1",
+     "parameter_id": "2-100",
+     "concept": "person, human being",
+     "concepticon_id": "683",
+     "concepticon_gloss": "PERSON",
+     "form": "taŋata",
+     "form_has_combining_macron": false,
+     "value": "taŋata",
+     "comment": "taŋata; Englert taŋara; Rouss tagata; JF taŋata"
+    },
+    {
+     "form_id": "238-2-210-1",
+     "parameter_id": "2-210",
+     "concept": "man (vs. woman)",
+     "concepticon_id": "1554",
+     "concepticon_gloss": "MAN",
+     "form": "taŋata",
+     "form_has_combining_macron": false,
+     "value": "taŋata",
+     "comment": "taŋata; Rouss tagata; M tagnata, [tane]; JF taŋáta; Thom tangata"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "4f60f7ac1c060e6a",
+      "lemma_id": "7abea5aaf7c175b6",
+      "concept_id": "c__person-noun-tops__4e851f9f0a59",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'taŋata'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__person-noun-tops__4e851f9f0a59",
+      "source_key": null,
+      "concepticon_id": "683",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "a human being",
+     "concepticon_id": "683",
+     "glosses": [
+      {
+       "row": {
+        "id": "580753b210bf7677",
+        "concept_id": "c__person-noun-tops__4e851f9f0a59",
+        "language": "en",
+        "text": "person",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'taŋata'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "00f2e80888a386c3",
+        "concept_id": "c__person-noun-tops__4e851f9f0a59",
+        "language": "en",
+        "text": "human being",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'taŋata'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "98d68ec19c05d300",
+        "concept_id": "c__person-noun-tops__4e851f9f0a59",
+        "language": "es",
+        "text": "persona",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'tangata'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      },
+      {
+       "row": {
+        "id": "d4226d6aeabab374",
+        "concept_id": "c__person-noun-tops__4e851f9f0a59",
+        "language": "es",
+        "text": "ser humano",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'tangata'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The sense 'man' (IDS 2-210, lang-tools c__man-adult-male__02688886fcf8) is not proposed; it could be a second sense.",
+    "The plural ŋāŋata (Spanish Wiktionary ngangata) is not a row."
+   ]
+  },
+  {
+   "standard": "kai",
+   "lemma": {
+    "id": "ce4599457b30b828",
+    "text": "kai",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "kai",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "kai",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kai'; IDS 238-5-110-1; IDS 238-5-120-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "kai",
+   "source_form_from": "English Wiktionary 'kai'",
+   "to_standard_of_source": "kai",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": "kai",
+    "url": "https://en.wiktionary.org/wiki/kai#Rapa_Nui",
+    "summary": "Verb: to eat (consume); Noun: food; Adverb: not. No references, no IPA.",
+    "references": [],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-5-110-1",
+     "parameter_id": "5-110",
+     "concept": "eat",
+     "concepticon_id": "1336",
+     "concepticon_gloss": "EAT",
+     "form": "kai",
+     "form_has_combining_macron": false,
+     "value": "kai",
+     "comment": "kai; Englert kai; Rouss kai; M ka-kai; JF he ámu, he kái; Thom kai, kai-kai"
+    },
+    {
+     "form_id": "238-5-120-1",
+     "parameter_id": "5-120",
+     "concept": "food",
+     "concepticon_id": "256",
+     "concepticon_gloss": "FOOD",
+     "form": "kai",
+     "form_has_combining_macron": false,
+     "value": "kai",
+     "comment": "kai; Englert kai-ŋa, ka-tiŋa; Rouss kai, mau; M kiko oótu, kiko tumu bai, kiko máe; JF kái, kaíŋa; Thom kai"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "30daab3908ec154d",
+      "lemma_id": "ce4599457b30b828",
+      "concept_id": "c__eat-solid-food__d3d8e14b0d13",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'kai'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__eat-solid-food__d3d8e14b0d13",
+      "source_key": null,
+      "concepticon_id": "1336",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "take in solid food",
+     "concepticon_id": "1336",
+     "glosses": [
+      {
+       "row": {
+        "id": "ecc44ccffcc34c61",
+        "concept_id": "c__eat-solid-food__d3d8e14b0d13",
+        "language": "en",
+        "text": "eat",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'kai'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "ce029b0fe38e9e79",
+        "concept_id": "c__eat-solid-food__d3d8e14b0d13",
+        "language": "es",
+        "text": "comer",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The noun 'food' (IDS 5-120) and the negation 'not' (IDS 17-560 lists kai under 'no') are not proposed.",
+    "The English Wiktionary entry has no references; IDS attests 'eat' and 'food'."
+   ]
+  },
+  {
+   "standard": "oho",
+   "lemma": {
+    "id": "4fbd57c8ed6df7bb",
+    "text": "oho",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "oho",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "English Wiktionary 'ha'ere'; IDS 238-10-470-1; IDS 238-10-490-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "oho",
+   "source_form_from": "IDS 10-470 'go'",
+   "to_standard_of_source": "oho",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": null,
+    "url": null,
+    "summary": null,
+    "references": [],
+    "other_pages": [
+     {
+      "title": "oho",
+      "url": "https://en.wiktionary.org/wiki/oho#Rapa_Nui",
+      "note": "no Rapa Nui section"
+     },
+     {
+      "title": "ꞌoho",
+      "url": "https://en.wiktionary.org/wiki/%EA%9E%8Coho#Rapa_Nui",
+      "note": "missing"
+     },
+     {
+      "title": "ha'ere",
+      "url": "https://en.wiktionary.org/wiki/ha%27ere#Rapa_Nui",
+      "note": "Rapa Nui verb 'to walk' (Du Feu 1996 p. 207, Kieviet 2017 p. 62), IPA /ha.ˈʔe.ɾe/; IDS 10-450 'walk' haʔere"
+     }
+    ]
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-10-470-1",
+     "parameter_id": "10-470",
+     "concept": "go",
+     "concepticon_id": "695",
+     "concepticon_gloss": "GO",
+     "form": "oho",
+     "form_has_combining_macron": false,
+     "value": "oho; reva",
+     "comment": "oho; reva; Englert oho, paka; Rouss oho, tere-tere; M ka-ójo; JF he óho, he porotée, he tére; Thom kaho Latter means 'go (esp. when one goes by airplane or ship)'."
+    },
+    {
+     "form_id": "238-10-490-1",
+     "parameter_id": "10-490",
+     "concept": "go away, depart",
+     "concepticon_id": "1752",
+     "concepticon_gloss": "LEAVE",
+     "form": "oho",
+     "form_has_combining_macron": false,
+     "value": "oho",
+     "comment": "oho; Englert tata; Rouss oho; JF óho, ohóŋa, he hakaré; Thom rari kau"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "63ae0efe8cb8bbf2",
+      "lemma_id": "4fbd57c8ed6df7bb",
+      "concept_id": "c__travel-change-location__89fd7e88f5bf",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids"
+      ],
+      "ref": "English Wiktionary 'ha'ere'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__travel-change-location__89fd7e88f5bf",
+      "source_key": null,
+      "concepticon_id": "695",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "change location; move, travel, or proceed, also metaphorically",
+     "concepticon_id": "695",
+     "glosses": [
+      {
+       "row": {
+        "id": "7152da49b8983b55",
+        "concept_id": "c__travel-change-location__89fd7e88f5bf",
+        "language": "en",
+        "text": "go",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "ids"
+        ],
+        "ref": "IDS 10-470 'go'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "IDS"
+      },
+      {
+       "row": {
+        "id": "08e3f099b963eedb",
+        "concept_id": "c__travel-change-location__89fd7e88f5bf",
+        "language": "es",
+        "text": "ir",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Only IDS attests oho (also 10-490 'go away, depart'; its comment cites Englert and Roussel oho); no Wiktionary entry.",
+    "IDS gives reva as a second 'go', for going by plane or ship.",
+    "If a Wiktionary-backed verb is preferred, ha'ere 'walk' (standard haʻere) has an entry with references and IPA.",
+    "lang-tools' go.v.01 concept is picked; c__go-verb-motion__0fdbe8c22f48 ('move away from a place into another direction') matches 10-490 better."
+   ]
+  },
+  {
+   "standard": "tikeʻa",
+   "lemma": {
+    "id": "385e99ad13709a02",
+    "text": "tikeʻa",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "tikeꞌa",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "tikeʔa",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tikeꞌa'; English Wiktionary 'e'; IDS 238-15-510-3",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "tikeꞌa",
+   "source_form_from": "English Wiktionary 'tikeꞌa'",
+   "to_standard_of_source": "tikeʻa",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": null,
+   "english_wiktionary": {
+    "title": "tikeꞌa",
+    "url": "https://en.wiktionary.org/wiki/tike%EA%9E%8Ca#Rapa_Nui",
+    "summary": "Verb: to see; quotation Du Feu 1995 p. 153 'Ko tikea ꞌa e au te moai nui nui ...' 'I have seen a big statue.' No References section, no IPA.",
+    "references": [
+     "Du Feu 1995/1996, Rapanui: A Descriptive Grammar, p. 153 (quotation only)"
+    ],
+    "other_pages": [
+     {
+      "title": "e",
+      "url": "https://en.wiktionary.org/wiki/e#Rapa_Nui",
+      "note": "usage example: He tike'a koe e au. 'I see you.'"
+     }
+    ]
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-15-510-3",
+     "parameter_id": "15-510",
+     "concept": "see",
+     "concepticon_id": "1409",
+     "concepticon_gloss": "SEE",
+     "form": "tikeʔa",
+     "form_has_combining_macron": false,
+     "value": "takeʔa; uʔi; tikeʔa",
+     "comment": "takeʔa; uʔi; tikeʔa; Englert tikea/ tikera, tariga haka-rogo; M ka-úi; JF he takéa, he úʔi; Thom kui Respectively: (discovering); (observe; focusing on object); (contemplate)."
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "62d562f98c36ab72",
+      "lemma_id": "385e99ad13709a02",
+      "concept_id": "c__see-perceive-sight__0de91c8fc7ad",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'tikeꞌa'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__see-perceive-sight__0de91c8fc7ad",
+      "source_key": null,
+      "concepticon_id": "1409",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "perceive by sight or have the power to perceive by sight",
+     "concepticon_id": "1409",
+     "glosses": [
+      {
+       "row": {
+        "id": "ea2811515088099b",
+        "concept_id": "c__see-perceive-sight__0de91c8fc7ad",
+        "language": "en",
+        "text": "see",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'tikeꞌa'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "7adefec275df2def",
+        "concept_id": "c__see-perceive-sight__0de91c8fc7ad",
+        "language": "es",
+        "text": "ver",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "IDS lists three verbs for 'see': takeʔa (discovering), uʔi (observe, focusing on an object), tikeʔa (contemplate); a reviewer may prefer takeʔa or uʔi as the plain 'see'.",
+    "The usage example on English Wiktionary 'e' (He tike'a koe e au, 'I see you') uses tikeʻa for plain seeing."
+   ]
+  },
+  {
+   "standard": "tahi",
+   "lemma": {
+    "id": "5fa70bcc91217193",
+    "text": "tahi",
+    "language": "rap",
+    "part_of_speech": "numeral",
+    "ipa": "/ˈta.hi/",
+    "variants": [
+     {
+      "form": "tahi",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "tahi",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tahi'; IDS 238-13-10-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "tahi",
+   "source_form_from": "English Wiktionary 'tahi'",
+   "to_standard_of_source": "tahi",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'tahi'",
+   "english_wiktionary": {
+    "title": "tahi",
+    "url": "https://en.wiktionary.org/wiki/tahi#Rapa_Nui",
+    "summary": "Numeral: one (compound form ho'e); Adverb: all, entirely, fully.",
+    "references": [
+     "Du Feu 1996, pp. 203, 205",
+     "Kieviet 2017, pp. 147, 173"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-13-10-1",
+     "parameter_id": "13-10",
+     "concept": "one",
+     "concepticon_id": "1493",
+     "concepticon_gloss": "ONE",
+     "form": "tahi",
+     "form_has_combining_macron": false,
+     "value": "tahi; hoʔe",
+     "comment": "tahi; hoʔe; Rouss etahi; JF etáhi; Thom ka-tahi Latter occurs in numbers greater than one. See 'eleven' 13.101."
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "0111736aafbbe2be",
+      "lemma_id": "5fa70bcc91217193",
+      "concept_id": "c__one-noun-quantity__a8dea3f2f13c",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'tahi'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__one-noun-quantity__a8dea3f2f13c",
+      "source_key": null,
+      "concepticon_id": "1493",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the smallest whole number or a numeral representing this number",
+     "concepticon_id": "1493",
+     "glosses": [
+      {
+       "row": {
+        "id": "7e47ada45c9b3acd",
+        "concept_id": "c__one-noun-quantity__a8dea3f2f13c",
+        "language": "en",
+        "text": "one",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'tahi'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "a1059b20259d9343",
+        "concept_id": "c__one-noun-quantity__a8dea3f2f13c",
+        "language": "es",
+        "text": "uno",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "IDS also gives hoʔe, used in numbers greater than one; the adverb 'all, entirely' is not proposed."
+   ]
+  },
+  {
+   "standard": "rua",
+   "lemma": {
+    "id": "178346c5bcca71b8",
+    "text": "rua",
+    "language": "rap",
+    "part_of_speech": "numeral",
+    "ipa": "/ˈɾu.a/",
+    "variants": [
+     {
+      "form": "rua",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "rua",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rua'; IDS 238-13-20-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "rua",
+   "source_form_from": "English Wiktionary 'rua'",
+   "to_standard_of_source": "rua",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'rua'",
+   "english_wiktionary": {
+    "title": "rua",
+    "url": "https://en.wiktionary.org/wiki/rua#Rapa_Nui",
+    "summary": "Numeral: two (compound form piti); Verb: to vomit (separate etymology).",
+    "references": [
+     "Du Feu 1996, p. 207",
+     "Kieviet 2017, p. 147"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-13-20-1",
+     "parameter_id": "13-20",
+     "concept": "two",
+     "concepticon_id": "1498",
+     "concepticon_gloss": "TWO",
+     "form": "rua",
+     "form_has_combining_macron": false,
+     "value": "rua; piti",
+     "comment": "rua; piti; Englert rua; JF erúa, píti, rúa; Thom ka-rua Latter occurs in numbers greater than two."
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "c3aca31a699bae4c",
+      "lemma_id": "178346c5bcca71b8",
+      "concept_id": "c__two-noun-quantity__7bf64a521e4f",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'rua'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__two-noun-quantity__7bf64a521e4f",
+      "source_key": null,
+      "concepticon_id": "1498",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the cardinal number that is the sum of one and one or a numeral representing this number",
+     "concepticon_id": "1498",
+     "glosses": [
+      {
+       "row": {
+        "id": "f9856e087430b419",
+        "concept_id": "c__two-noun-quantity__7bf64a521e4f",
+        "language": "en",
+        "text": "two",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'rua'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "941b91962b05723f",
+        "concept_id": "c__two-noun-quantity__7bf64a521e4f",
+        "language": "es",
+        "text": "dos",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "rua 'to vomit' is a second homonym; not proposed."
+   ]
+  },
+  {
+   "standard": "toru",
+   "lemma": {
+    "id": "9805cb88fffa5882",
+    "text": "toru",
+    "language": "rap",
+    "part_of_speech": "numeral",
+    "ipa": "/ˈto.ɾu/",
+    "variants": [
+     {
+      "form": "toru",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "toru",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'toru'; IDS 238-13-30-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "toru",
+   "source_form_from": "English Wiktionary 'toru'",
+   "to_standard_of_source": "toru",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'toru'",
+   "english_wiktionary": {
+    "title": "toru",
+    "url": "https://en.wiktionary.org/wiki/toru#Rapa_Nui",
+    "summary": "Numeral: three.",
+    "references": [
+     "Du Feu 1996, p. 79",
+     "Kieviet 2017, p. 147"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-13-30-1",
+     "parameter_id": "13-30",
+     "concept": "three",
+     "concepticon_id": "492",
+     "concepticon_gloss": "THREE",
+     "form": "toru",
+     "form_has_combining_macron": false,
+     "value": "toru",
+     "comment": "toru; Rouss e toru; Thom ka-toru"
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "900474c226dcd1a1",
+      "lemma_id": "9805cb88fffa5882",
+      "concept_id": "c__three-noun-quantity__3da1c6a65207",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'toru'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__three-noun-quantity__3da1c6a65207",
+      "source_key": null,
+      "concepticon_id": "492",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the cardinal number that is the sum of one and one and one",
+     "concepticon_id": "492",
+     "glosses": [
+      {
+       "row": {
+        "id": "f35dfd10ff55dae8",
+        "concept_id": "c__three-noun-quantity__3da1c6a65207",
+        "language": "en",
+        "text": "three",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'toru'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "bd0de12fbbd4b8b1",
+        "concept_id": "c__three-noun-quantity__3da1c6a65207",
+        "language": "es",
+        "text": "tres",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": []
+  },
+  {
+   "standard": "hā",
+   "lemma": {
+    "id": "d2c5c4e1b7c62993",
+    "text": "hā",
+    "language": "rap",
+    "part_of_speech": "numeral",
+    "ipa": "/ˈhaː/",
+    "variants": [
+     {
+      "form": "hā",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "hā",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hā'; IDS 238-13-40-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "hā",
+   "source_form_from": "English Wiktionary 'hā'",
+   "to_standard_of_source": "hā",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'hā'",
+   "english_wiktionary": {
+    "title": "hā",
+    "url": "https://en.wiktionary.org/wiki/h%C4%81#Rapa_Nui",
+    "summary": "Etymology 1, Numeral: four (compound form maha). Etymology 2, Verb (intransitive): to breathe.",
+    "references": [
+     "Du Feu 1996, p. 79",
+     "Kieviet 2017, p. 147"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": null,
+   "ids": [
+    {
+     "form_id": "238-13-40-1",
+     "parameter_id": "13-40",
+     "concept": "four",
+     "concepticon_id": "1500",
+     "concepticon_gloss": "FOUR",
+     "form": "hā",
+     "form_has_combining_macron": true,
+     "value": "hā; maha",
+     "comment": "hā; maha; Englert ha; Rouss eha; JF ha; Thom ka-ha Latter occurs in numbers greater than four."
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "e35982bc55b1aa03",
+      "lemma_id": "d2c5c4e1b7c62993",
+      "concept_id": "c__four-noun-quantity__72a2e776a47d",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'hā'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__four-noun-quantity__72a2e776a47d",
+      "source_key": null,
+      "concepticon_id": "1500",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the cardinal number that is the sum of three and one",
+     "concepticon_id": "1500",
+     "glosses": [
+      {
+       "row": {
+        "id": "6cd094a28e602bdb",
+        "concept_id": "c__four-noun-quantity__72a2e776a47d",
+        "language": "en",
+        "text": "four",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'hā', etymology 1",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "75820d3e235f45d6",
+        "concept_id": "c__four-noun-quantity__72a2e776a47d",
+        "language": "es",
+        "text": "cuatro",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    },
+    {
+     "sense": {
+      "id": "952df97278735380",
+      "lemma_id": "d2c5c4e1b7c62993",
+      "concept_id": "c__breathe-verb-body__893f4200e0ef",
+      "is_best": false,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "English Wiktionary 'hā'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__breathe-verb-body__893f4200e0ef",
+      "source_key": null,
+      "concepticon_id": "3183",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "draw air into, and expel out of, the lungs",
+     "concepticon_id": "3183",
+     "glosses": [
+      {
+       "row": {
+        "id": "70a242611468bdb1",
+        "concept_id": "c__breathe-verb-body__893f4200e0ef",
+        "language": "en",
+        "text": "breathe",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'hā', etymology 2",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "e88e887f237f4857",
+        "concept_id": "c__breathe-verb-body__893f4200e0ef",
+        "language": "es",
+        "text": "respirar",
+        "is_lead": true,
+        "origin": "ai_generated",
+        "sources": [
+         "llm"
+        ],
+        "ref": null,
+        "model": "claude-opus-5-5",
+        "batch": "03_thin_slice/03",
+        "status": "proposed"
+       },
+       "origin_label": "AI"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "The homonym: two etymologies, numeral and verb; the lemma row has one part_of_speech, so 'numeral' is proposed and the verb lives only in the sense.",
+    "IDS confirms hā 'four' (with maha in larger numbers) but gives haŋu-haŋu for 'breathe, breath' (4-510), not hā; the breathe sense rests on English Wiktionary alone (its references are page-level, not per etymology)."
+   ]
+  },
+  {
+   "standard": "rima",
+   "lemma": {
+    "id": "57ff7bc14f4923b8",
+    "text": "rima",
+    "language": "rap",
+    "part_of_speech": "numeral",
+    "ipa": "/ˈɾi.ma/",
+    "variants": [
+     {
+      "form": "rima",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "rima",
+      "source": "wiktionary-es"
+     },
+     {
+      "form": "rima",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'rima'; Spanish Wiktionary 'rima'; IDS 238-13-50-1; IDS 238-4-330-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   "source_form": "rima",
+   "source_form_from": "English Wiktionary 'rima'",
+   "to_standard_of_source": "rima",
+   "marks_added_from_ids": null,
+   "is_standard": true,
+   "ipa_source": "English Wiktionary 'rima'",
+   "english_wiktionary": {
+    "title": "rima",
+    "url": "https://en.wiktionary.org/wiki/rima#Rapa_Nui",
+    "summary": "Etymology 1, Numeral: five (synonym pae). Etymology 2, Noun: hand, arm.",
+    "references": [
+     "Du Feu 1996, pp. 51, 79",
+     "Kieviet 2017, p. 147"
+    ],
+    "other_pages": []
+   },
+   "spanish_wiktionary": {
+    "title": "rima",
+    "url": "https://es.wiktionary.org/wiki/rima",
+    "summary": "adjetivo: cinco; sustantivo (anatomía): mano (Diccionario Etimológico Rapanui-Español 2000)"
+   },
+   "ids": [
+    {
+     "form_id": "238-13-50-1",
+     "parameter_id": "13-50",
+     "concept": "five",
+     "concepticon_id": "493",
+     "concepticon_gloss": "FIVE",
+     "form": "rima",
+     "form_has_combining_macron": false,
+     "value": "rima; pae",
+     "comment": "rima; pae; Englert rima; JF ríma; Thom ka-rima Respectively: also means 'hand' 04.330; occurs in numbers greater than five."
+    },
+    {
+     "form_id": "238-4-330-1",
+     "parameter_id": "4-330",
+     "concept": "hand",
+     "concepticon_id": "1277",
+     "concepticon_gloss": "HAND",
+     "form": "rima",
+     "form_has_combining_macron": false,
+     "value": "rima",
+     "comment": "rima; Englert rima; Rouss rima; M erima, púku púku erima; JF ríma; Thom rima Also means 'five' 13.050."
+    }
+   ],
+   "in_conversation": false,
+   "senses": [
+    {
+     "sense": {
+      "id": "62a6cd587fd840d9",
+      "lemma_id": "57ff7bc14f4923b8",
+      "concept_id": "c__five-noun-quantity__3c062f02a275",
+      "is_best": true,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'rima'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__five-noun-quantity__3c062f02a275",
+      "source_key": null,
+      "concepticon_id": "493",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the cardinal number that is the sum of four and one",
+     "concepticon_id": "493",
+     "glosses": [
+      {
+       "row": {
+        "id": "7f35752b78d2b976",
+        "concept_id": "c__five-noun-quantity__3c062f02a275",
+        "language": "en",
+        "text": "five",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'rima', etymology 1",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "3ad4b832165d6749",
+        "concept_id": "c__five-noun-quantity__3c062f02a275",
+        "language": "es",
+        "text": "cinco",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'rima'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    },
+    {
+     "sense": {
+      "id": "9d83fe74c41088d7",
+      "lemma_id": "57ff7bc14f4923b8",
+      "concept_id": "c__hand-noun-body__8a095a49fe78",
+      "is_best": false,
+      "form_note": null,
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "English Wiktionary 'rima'",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept": {
+      "id": "c__hand-noun-body__8a095a49fe78",
+      "source_key": null,
+      "concepticon_id": "1277",
+      "definitions": {},
+      "origin": "sourced",
+      "sources": [
+       "ids",
+       "wiktionary-en",
+       "wiktionary-es"
+      ],
+      "ref": "lang-tools concept id reused verbatim",
+      "model": null,
+      "batch": null,
+      "status": "proposed"
+     },
+     "concept_source_key": null,
+     "lang_tools_definition_en": "the (prehensile) extremity of the superior limb",
+     "concepticon_id": "1277",
+     "glosses": [
+      {
+       "row": {
+        "id": "4731050a7e3d636f",
+        "concept_id": "c__hand-noun-body__8a095a49fe78",
+        "language": "en",
+        "text": "hand",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'rima', etymology 2",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "29c1edbbfe5f0899",
+        "concept_id": "c__hand-noun-body__8a095a49fe78",
+        "language": "en",
+        "text": "arm",
+        "is_lead": false,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-en"
+        ],
+        "ref": "English Wiktionary 'rima'; IDS 4-310 'arm'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "English Wiktionary"
+      },
+      {
+       "row": {
+        "id": "04962c5d311a7434",
+        "concept_id": "c__hand-noun-body__8a095a49fe78",
+        "language": "es",
+        "text": "mano",
+        "is_lead": true,
+        "origin": "sourced",
+        "sources": [
+         "wiktionary-es"
+        ],
+        "ref": "Spanish Wiktionary 'rima'",
+        "model": null,
+        "batch": null,
+        "status": "proposed"
+       },
+       "origin_label": "Spanish Wiktionary"
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "A second homonym-like pair (five / hand), with IDS and both Wiktionaries agreeing; part_of_speech 'numeral' is proposed as for hā.",
+    "'arm' as an English gloss of the hand concept is loose; it could be dropped or get its own sense (IDS 4-310)."
+   ]
+  }
+ ],
+ "sentences": [
+  {
+   "sentence": {
+    "id": "s__iorana_pe_he_koe",
+    "text": "ʻIorana! Pe hē koe?",
+    "translations": {
+     "en": "Hi! How are you?",
+     "es": "¡Hola! ¿Cómo estás?"
+    },
+    "lemma_ids": [
+     "b8dad07629f1503e",
+     "63023f6856d7e7fd",
+     "c9d69d00e4730f5f"
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "ʻiorana: English Wiktionary 'hello', translation table: 'iorana; ʻiorana: Spanish Wiktionary 'iorana': greeting and farewell; pe hē koe?: English Wiktionary 'how are you', translation table: pehe koe?; pe hē: IDS 17-610 'how?': pe hē; koe: IDS 2-920 'you (singular)': koe; English and Spanish Wiktionary 'koe'",
+    "model": "claude-opus-5-5",
+    "batch": "03_thin_slice/03",
+    "status": "proposed"
+   },
+   "speaker": "A",
+   "lemmas": [
+    "ʻiorana",
+    "pe hē",
+    "koe"
+   ],
+   "rests_on": [
+    {
+     "phrase": "ʻiorana",
+     "entry": "English Wiktionary 'hello', translation table: 'iorana",
+     "url": "https://en.wiktionary.org/wiki/hello#Rapa_Nui"
+    },
+    {
+     "phrase": "ʻiorana",
+     "entry": "Spanish Wiktionary 'iorana': greeting and farewell",
+     "url": "https://es.wiktionary.org/wiki/iorana"
+    },
+    {
+     "phrase": "pe hē koe?",
+     "entry": "English Wiktionary 'how are you', translation table: pehe koe?",
+     "url": "https://en.wiktionary.org/wiki/how_are_you#Rapa_Nui"
+    },
+    {
+     "phrase": "pe hē",
+     "entry": "IDS 17-610 'how?': pe hē",
+     "url": "https://ids.clld.org/contributions/238"
+    },
+    {
+     "phrase": "koe",
+     "entry": "IDS 2-920 'you (singular)': koe; English and Spanish Wiktionary 'koe'",
+     "url": "https://en.wiktionary.org/wiki/koe#Rapa_Nui"
+    }
+   ],
+   "doubts": [
+    "The question rests on English Wiktionary's translation 'pehe koe?' with IDS's spelling pe hē; the macron and the word split come from IDS, not from the phrase itself.",
+    "Whether Rapa Nui speakers say ʻIorana and Pe hē koe? as one turn is assumed from common greeting practice, not attested in an open source as a sequence."
+   ]
+  },
+  {
+   "sentence": {
+    "id": "s__riva_riva_e_koe",
+    "text": "Riva riva, ʻe koe?",
+    "translations": {
+     "en": "Fine, and you?",
+     "es": "Bien, ¿y tú?"
+    },
+    "lemma_ids": [
+     "13dba8e95657156b",
+     "808dd794f7a8f6f6",
+     "c9d69d00e4730f5f"
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "riva riva: IDS 16-710 'good': riva-riva; English Wiktionary 'riva' 'good'; ʻe: IDS 17-510 'and': ʔe; koe: IDS 2-920; English Wiktionary 'koe'",
+    "model": "claude-opus-5-5",
+    "batch": "03_thin_slice/03",
+    "status": "proposed"
+   },
+   "speaker": "B",
+   "lemmas": [
+    "riva",
+    "ʻe",
+    "koe"
+   ],
+   "rests_on": [
+    {
+     "phrase": "riva riva",
+     "entry": "IDS 16-710 'good': riva-riva; English Wiktionary 'riva' 'good'",
+     "url": "https://en.wiktionary.org/wiki/riva#Rapa_Nui"
+    },
+    {
+     "phrase": "ʻe",
+     "entry": "IDS 17-510 'and': ʔe",
+     "url": "https://ids.clld.org/contributions/238"
+    },
+    {
+     "phrase": "koe",
+     "entry": "IDS 2-920; English Wiktionary 'koe'",
+     "url": "https://en.wiktionary.org/wiki/koe#Rapa_Nui"
+    }
+   ],
+   "doubts": [
+    "The requested meaning was 'All is well, and you?'; riva riva says 'good, fine', with no word for 'all'; a literal 'all' (for example with tahi 'all, entirely') is not attested and is not attempted.",
+    "ʻe koe? 'and you?' is composed from ʻe 'and' + koe; no open source shows the phrase.",
+    "Reduplication written with a space (Wiktionary practice) rather than IDS's hyphen."
+   ]
+  },
+  {
+   "sentence": {
+    "id": "s__riva_riva_mauru_uru",
+    "text": "Riva riva, māuru-uru.",
+    "translations": {
+     "en": "Fine, thanks.",
+     "es": "Bien, gracias."
+    },
+    "lemma_ids": [
+     "13dba8e95657156b",
+     "aa67cd85bdfc5bbb"
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "riva riva: IDS 16-710 'good': riva-riva; English Wiktionary 'riva'; māuru-uru: English Wiktionary 'thank you', translation table: māuru-uru",
+    "model": "claude-opus-5-5",
+    "batch": "03_thin_slice/03",
+    "status": "proposed"
+   },
+   "speaker": "A",
+   "lemmas": [
+    "riva",
+    "māuru-uru"
+   ],
+   "rests_on": [
+    {
+     "phrase": "riva riva",
+     "entry": "IDS 16-710 'good': riva-riva; English Wiktionary 'riva'",
+     "url": "https://en.wiktionary.org/wiki/riva#Rapa_Nui"
+    },
+    {
+     "phrase": "māuru-uru",
+     "entry": "English Wiktionary 'thank you', translation table: māuru-uru",
+     "url": "https://en.wiktionary.org/wiki/thank_you#Rapa_Nui"
+    }
+   ],
+   "doubts": [
+    "māuru-uru rests on one translation-table line with no reference; its spelling (hyphen, long ā) is unconfirmed."
+   ]
+  },
+  {
+   "sentence": {
+    "id": "s__iorana_bye",
+    "text": "ʻIorana!",
+    "translations": {
+     "en": "Goodbye!",
+     "es": "¡Adiós!"
+    },
+    "lemma_ids": [
+     "b8dad07629f1503e"
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "ʻiorana: Spanish Wiktionary 'iorana': 'Expresión de saludo y de despedida'",
+    "model": "claude-opus-5-5",
+    "batch": "03_thin_slice/03",
+    "status": "proposed"
+   },
+   "speaker": "B",
+   "lemmas": [
+    "ʻiorana"
+   ],
+   "rests_on": [
+    {
+     "phrase": "ʻiorana",
+     "entry": "Spanish Wiktionary 'iorana': 'Expresión de saludo y de despedida'",
+     "url": "https://es.wiktionary.org/wiki/iorana"
+    }
+   ],
+   "doubts": [
+    "The farewell use rests on Spanish Wiktionary alone (no reference cited there); English Wiktionary has no 'goodbye' translation into Rapa Nui."
+   ]
+  }
+ ],
+ "conversation": {
+  "id": "v__greeting",
+  "title": "Greeting",
+  "turns": [
+   {
+    "speaker": "A",
+    "sentence_id": "s__iorana_pe_he_koe"
+   },
+   {
+    "speaker": "B",
+    "sentence_id": "s__riva_riva_e_koe"
+   },
+   {
+    "speaker": "A",
+    "sentence_id": "s__riva_riva_mauru_uru"
+   },
+   {
+    "speaker": "B",
+    "sentence_id": "s__iorana_bye"
+   }
+  ],
+  "origin": "ai_generated",
+  "sources": [
+   "llm"
+  ],
+  "ref": "composed from the four sentences; see each sentence's ref",
+  "model": "claude-opus-5-5",
+  "batch": "03_thin_slice/03",
+  "status": "proposed"
+ },
+ "open_doubts": [
+  "māuru-uru 'thank you' is the weakest form: one line in English Wiktionary's 'thank you' translation table, with no entry and no reference; IDS and Spanish Wiktionary have no word for 'thanks'.",
+  "Its spelling (hyphen, long ā) is unconfirmed, and it is a Tahitian loan (māuruuru); if it cannot be confirmed, turn 3 could be just 'Riva riva.' ('Fine.').",
+  "'How' is written pe hē after IDS (17-610, and 12-920 pe 'like'); English Wiktionary's phrase writes pehe koe? and its entry pehea has no references; Kieviet 2017 (open access, CC BY 4.0, not read here and not yet a source row) could settle pe hē versus pē hē.",
+  "ʻiorana has no English Wiktionary entry; its glottal stop rests on the 'hello' translation table ('iorana) alone, IDS has no greeting, and its farewell sense rests on Spanish Wiktionary, which cites no reference.",
+  "Turn 2 says riva riva 'good, fine', not literally 'all is well'; no open source gives a phrase with 'all', so the English translation is 'Fine, and you?'.",
+  "ʻe koe? 'and you?' is composed from IDS ʻe 'and' and koe; no open source shows the phrase.",
+  "Reduplication spelling: riva riva with a space (English Wiktionary's practice, nui nui, tea tea) or riva-riva with a hyphen (IDS); the standard spelling allows both, so the repo needs a rule.",
+  "riva is linked to lang-tools 'good' (c__good-desirable-qualities__c6936c05c9bd); as a reply riva riva means 'fine', which is c__all-right-adj-all__205efdce5100 ('being satisfactory or in satisfactory condition', en fine, es bien); a second sense would need a source that gives riva that meaning.",
+  "The lemma row has one part_of_speech, but hā (numeral, verb), rima (numeral, noun), kai (verb, noun, adverb), tahi (numeral, adverb) and rua (numeral, verb) have several; 'numeral' or the first class is proposed, and the data model may want part_of_speech on the sense.",
+  "hā 'breathe' rests on English Wiktionary alone (etymology 2); IDS gives haŋu-haŋu for 'breathe', and the entry's references are page-level, so it is not clear they cover that sense.",
+  "ia 'he, she' gets a proposed manual concept (manual:pronoun-he-she, Concepticon 262 HE OR SHE OR IT) because lang-tools splits he and she; the alternative is two senses.",
+  "oho 'go' is attested only by IDS (10-470, 10-490); English Wiktionary has no Rapa Nui oho; haʻere 'walk' has a referenced Wiktionary entry and could replace it or join it.",
+  "tikeʻa 'see': IDS gives takeʔa (discovering), uʔi (observe) and tikeʔa (contemplate); English Wiktionary's tikeꞌa has a quotation but no References section.",
+  "au: Spanish Wiktionary writes āu with a long a (IPA aːu); English Wiktionary (/ˈau/) and IDS write au; au is proposed and āu kept as a variant.",
+  "English Wiktionary entries without references: koe, riva, ia, kai, vai (Churchill 1911 only), tikeꞌa (quotation only); each is backed by IDS, and koe, vai by Spanish Wiktionary citing Oliveros 2000. None of the chosen entries cites the kohaumotu.org Englert copy; R:rap:DERE and Oliveros 2000 are the Comisión's Diccionario etimológico Rapanui-Español (2000).",
+  "Concept choices to confirm: water (c__water-liquid-solvent__89cef0cc5466 or c__water-noun-food__a9ba7912466f), go (c__travel-change-location__89fd7e88f5bf or c__go-verb-motion__0fdbe8c22f48), numerals (the noun-quantity concepts or the adjective ones such as c__two-adj-all__c9e532622e1b), you (lang-tools 'you' is not marked singular).",
+  "Glosses with a comma or a parenthesis ('he, she', 'él, ella', 'you (one person)') may read badly on a flashcard.",
+  "Spanish glosses proposed by the agent (AI): cómo, bueno, bien, y, gracias, él, ella, pez, pescado, comer, ir, ver, uno, dos, tres, cuatro, respirar.",
+  "Spanish glosses shortened from a Spanish Wiktionary definition rather than taken as a gloss: hola and adiós (from 'Expresión de saludo y de despedida'); English 'goodbye' is AI, put in English from the same definition.",
+  "IDS links point to the contribution page; per-form pages were not checked, so the rows cite the CLDF form id (for example 238-13-40-1)."
+ ]
+}

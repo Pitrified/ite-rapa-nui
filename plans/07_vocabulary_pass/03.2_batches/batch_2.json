@@ -1,0 +1,5750 @@
+{
+ "batch": "07_vocabulary_pass/batch_2",
+ "model": "claude-sonnet-5-5",
+ "rows": {
+  "concepts": [
+   {
+    "id": "c__friend-affection__c3a5193f4ecb",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__husband__6a009dd3f480",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__father-male-parent__d43ff2c88d48",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__marae__478838cf4b8e",
+    "source_key": "manual:marae-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'marae'; lang-tools has no marae",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__parent-noun-person__8006910a228a",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__mother-given-birth__ab80d0e8cc8e",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__moai-kavakava__ccf4c45bfde4",
+    "source_key": "manual:moai-kavakava-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'mo'ai kavakava'; lang-tools has no moai kavakava",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__child-young-person__d1e2a002ae43",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__child-human-offspring__b825dd96e14a",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__baby-very-young-child__669557f175b3",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__male-child__ab5b43aac93f",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__female-child__552275671510",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__son-male-offspring__4dc8b906e092",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__daughter__296e05a65eb5",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__female-characteristic-woman__fa8f888f39c9",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": []
+   },
+   {
+    "id": "c__woman-adult-female__8098b6d3c089",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__wife__121153074aec",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__headman__17e0877b41c8",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__king-male-sovereign__50a988c4fd59",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__alive-possessing-life__d23d61e85a09",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": []
+   },
+   {
+    "id": "c__earlobe__60f95574c3c1",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__buttocks__db1f8ddd30fc",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__mouth-food-taken__7f132eb50897",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__body-entire-structure__4b0e16ab7348",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__armpit__b224bd1a7947",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__tail-noun-animal__bd95d3cb8453",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "animals"
+    ]
+   },
+   {
+    "id": "c__leg-human-limb__ed3861f1f255",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__dust-powdery-material__24d96b5efd03",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "materials"
+    ]
+   },
+   {
+    "id": "c__salt-residue-on-skin__2db413cea941",
+    "source_key": "manual:salt-residue-on-skin-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'huŋa'; lang-tools has no concept for salt residue after bathing",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__nose-noun-body__5beaa5b888b0",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__heart-noun-body__3eaefefdc984",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__bone-noun-body__5d7cbb173533",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__wing-noun-animal__988aaca4f049",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "animals"
+    ]
+   },
+   {
+    "id": "c__skin-noun-body__432dadb9e0e6",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__bark-noun-plant__f8293a42570e",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "plants"
+    ]
+   },
+   {
+    "id": "c__leather-noun-substance__32217d5baaf3",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "materials"
+    ]
+   },
+   {
+    "id": "c__viscera__5347a5a7e5a6",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__intestine__ce65e78e5418",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__stomach-noun-body__2d933fd839b5",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__abdomen__74dadf09ca38",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__eye-noun-body__47741c4d02aa",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__nail-noun-body__c76490c8f512",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__claw-horny-process__1c03bcee73a4",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "animals"
+    ]
+   },
+   {
+    "id": "c__marrow-noun-body__72842f06c4f9",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__nau-opata__c6e856a3af7f",
+    "source_key": "manual:nau-opata-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nau opata'; lang-tools has no concept for this tree",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "plants"
+    ]
+   },
+   {
+    "id": "c__tooth-noun-body__8ee1e381c0c5",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__coconut-fibrous-husk__fded048694f5",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "food"
+    ]
+   },
+   {
+    "id": "c__coconut-noun-plant__70f5f840d43f",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "plants"
+    ]
+   },
+   {
+    "id": "c__navel-noun-body__3070bbc0b3b6",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__navel-noun-location__f13e024cd8b4",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "places"
+    ]
+   },
+   {
+    "id": "c__head-upper-part__29cb634b7a48",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__lake-noun-object__01760dc76218",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "nature"
+    ]
+   },
+   {
+    "id": "c__hair-noun-body__c44db1ac26a8",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__tired__8c5edcc6d134",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__ear-noun-body__e2b5ed93afcf",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__blood-noun-body__deb52c5861e6",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__knee-noun-body__aac2cc0d8300",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__tendon__92a64f9db7bc",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__muscle-contractile-organs__93b9e97ae691",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__penis__fd4afb7fcad8",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__foot-noun-body__3410b6207384",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   },
+   {
+    "id": "c__neck-noun-body__307a8926551d",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "body"
+    ]
+   }
+  ],
+  "lemmas": [
+   {
+    "id": "70af48eaac3072d7",
+    "text": "hoa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hoa'; IDS 238-19-510-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7749df3a4bb5070c",
+    "text": "kenu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kenu'; IDS 238-2-310-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "bf7185e63366773b",
+    "text": "koro",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'koro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7fdbd9d58f320ff2",
+    "text": "marae",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'marae'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "51d1fb9c574024af",
+    "text": "matuʻa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "matu'a",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "272a1fac68605aff",
+    "text": "matuʻa poreko",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "matu'a poreko",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a poreko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3101376a275e7d2c",
+    "text": "matuʻa tamaaroa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "matu'a tamaaroa",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a tamaaroa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6b9249a42570ef44",
+    "text": "matuʻa tane",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "matu'a tane",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a tane'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "02e6da0e0a0a428c",
+    "text": "matuʻa vahine",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "matu'a vahine",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a vahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d14d74cc8def4e65",
+    "text": "moʻai kavakava",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "mo'ai kavakava",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'mo'ai kavakava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5ba42ba52f9e2974",
+    "text": "nua",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nua'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "508a36ff012db992",
+    "text": "poki",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'poki'; Spanish Wiktionary 'poki'; IDS 238-2-270-1; IDS 238-2-280-1; IDS 238-2-430-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "72fde032078826fd",
+    "text": "poki tamaaroa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tamaaroa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e9d02375e42257a7",
+    "text": "poki tamahahine",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tamahahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d58ebb4cc6c0df4d",
+    "text": "poki tane",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tane'; IDS 238-2-250-1; IDS 238-2-410-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "872fbf4230488784",
+    "text": "poki vahine",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki vahine'; IDS 238-2-260-1; IDS 238-2-420-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9eaf2b95d376d153",
+    "text": "vahine",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'vahine'; Spanish Wiktionary 'vahine'; IDS 238-2-240-1; IDS 238-3-130-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "174a7f3b02419739",
+    "text": "viʻe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "vi'e",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "viʔe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'vi'e'; Spanish Wiktionary 'viʻe'; IDS 238-2-220-1; IDS 238-2-320-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "665680a0e0aba3f7",
+    "text": "ʻariki",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ʔa.ˈɾi.ki/",
+    "variants": [
+     {
+      "form": "ꞌariki",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ʔariki",
+      "source": "ids"
+     },
+     {
+      "form": "ariki",
+      "source": "wiktionary-es"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'ꞌariki'; Spanish Wiktionary 'ariki'; IDS 238-19-240-1; IDS 238-19-320-1; IDS 238-19-360-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "eb8bc63430362d33",
+    "text": "ʻariki mau",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ꞌariki mau",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌariki mau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ccb9d34f98e5060c",
+    "text": "ariŋa",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "aringa",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aringa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "452fe1487c58e518",
+    "text": "ʻepe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "epe",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ʔepe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'epe'; IDS 238-4-221-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5590d06c0cd9f6aa",
+    "text": "eve",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'eve'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "18e60eee920f2f7f",
+    "text": "haha",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈha.ha/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'haha'; Spanish Wiktionary 'haha'; IDS 238-4-240-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3c81d4960249d10a",
+    "text": "hakari",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakari'; IDS 238-4-110-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "686c0ec1987a0694",
+    "text": "haʻiŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "haꞌiŋa",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "haʔiŋa",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌiŋa'; IDS 238-4-312-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "144d76178dd98c71",
+    "text": "hiku",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hiku'; IDS 238-4-180-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2fec464882dfe8e3",
+    "text": "horeko vaʻe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "horeko vaꞌe",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'horeko vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a125b1ad11292945",
+    "text": "huŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'huŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f1d9dacf03b4145e",
+    "text": "ihu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ihu'; IDS 238-4-230-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "cdf67e57626dc748",
+    "text": "inaŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "inanga",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'inanga'; IDS 238-4-440-2",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "7e9b7c99867dd307",
+    "text": "ivi",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ivi'; IDS 238-4-160-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0f75377435cd8757",
+    "text": "karā",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "kara",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kara'; IDS 238-4-392-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "91637bfabeaab08b",
+    "text": "kiri",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'kiri'; Spanish Wiktionary 'kiri'; IDS 238-4-120-1; IDS 238-6-290-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "eba72ee591df00c0",
+    "text": "kokoma",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'kokoma'; Spanish Wiktionary 'kokoma'; IDS 238-4-461-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8e4de8d549004095",
+    "text": "kōpū",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "kopu",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kopu'; IDS 238-4-460-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "6ce373d6d5d34512",
+    "text": "manava",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'manava'; IDS 238-4-460-2",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f970ff2e9cb190f4",
+    "text": "mata",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'mata'; Spanish Wiktionary 'mata'; IDS 238-4-210-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d4abb9527ebff8af",
+    "text": "maʻikuku",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˌma.ʔi.ˈku.ku/",
+    "variants": [
+     {
+      "form": "ma'ikuku",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "maʔikuku",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ma'ikuku'; IDS 238-4-344-1; IDS 238-4-345-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e4e4e11ec540785f",
+    "text": "nako",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nako'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "bc6415e990cd6689",
+    "text": "nau opata",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nau opata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "35d10cee61569021",
+    "text": "niho",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'niho'; Spanish Wiktionary 'niho'; IDS 238-4-270-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7ec1dba4773088f5",
+    "text": "niu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'niu'; IDS 238-8-810-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "859e3c90e827a1f2",
+    "text": "pito",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'pito'; Spanish Wiktionary 'pito'; IDS 238-4-430-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "778e6de7e7719ba7",
+    "text": "puʻoko",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "puoko",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "puʔoko",
+      "source": "ids"
+     },
+     {
+      "form": "puoko",
+      "source": "wiktionary-es"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'puoko'; Spanish Wiktionary 'puoko'; IDS 238-4-200-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "42171d61cdeae129",
+    "text": "rano",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rano'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "393e08d5ced313f5",
+    "text": "rauoho",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rauoho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "cb0f58c424fc03d4",
+    "text": "rohirohi",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "rohi-rohi",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rohirohi'; IDS 238-4-910-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f36ef2f93ff18410",
+    "text": "tariŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "taringa",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "taringa",
+      "source": "wiktionary-es"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "English Wiktionary 'taringa'; Spanish Wiktionary 'taringa'; IDS 238-4-220-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3cd1c52742600769",
+    "text": "toto",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'toto'; IDS 238-4-150-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c677d6b7c2bc6df6",
+    "text": "turi vaʻe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "turi vaꞌe",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "turi vaʔe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'turi vaꞌe'; IDS 238-4-360-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "bacbab27e782de43",
+    "text": "uaua",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ûaûa",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'uaua'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "26c1e46480a185dd",
+    "text": "ʻure",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ure",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ʔure",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ure'; IDS 238-4-492-2",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d644d5cda7354f85",
+    "text": "vaʻe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "vaꞌe",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "vaʔe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaꞌe'; IDS 238-4-350-1; IDS 238-4-370-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "811dbbeaca6f082e",
+    "text": "ŋao",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ŋaꞌo",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋao'; IDS 238-4-280-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   }
+  ],
+  "senses": [
+   {
+    "id": "09bcd76aff4c5417",
+    "lemma_id": "70af48eaac3072d7",
+    "concept_id": "c__friend-affection__c3a5193f4ecb",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hoa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "84616acf8b107a89",
+    "lemma_id": "7749df3a4bb5070c",
+    "concept_id": "c__husband__6a009dd3f480",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kenu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "f1701545f7b1e4d5",
+    "lemma_id": "bf7185e63366773b",
+    "concept_id": "c__father-male-parent__d43ff2c88d48",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'koro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "b1f5ae657e19ae59",
+    "lemma_id": "7fdbd9d58f320ff2",
+    "concept_id": "c__marae__478838cf4b8e",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'marae'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "7430f969b6bd823b",
+    "lemma_id": "51d1fb9c574024af",
+    "concept_id": "c__parent-noun-person__8006910a228a",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "a368c03cec05fdd7",
+    "lemma_id": "272a1fac68605aff",
+    "concept_id": "c__mother-given-birth__ab80d0e8cc8e",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a poreko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "89c600c574eb865f",
+    "lemma_id": "3101376a275e7d2c",
+    "concept_id": "c__father-male-parent__d43ff2c88d48",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a tamaaroa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "70fa6d3383290bc2",
+    "lemma_id": "6b9249a42570ef44",
+    "concept_id": "c__father-male-parent__d43ff2c88d48",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a tane'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "3cd20a07d7c83630",
+    "lemma_id": "02e6da0e0a0a428c",
+    "concept_id": "c__mother-given-birth__ab80d0e8cc8e",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a vahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "13b8b965f1cdba70",
+    "lemma_id": "d14d74cc8def4e65",
+    "concept_id": "c__moai-kavakava__ccf4c45bfde4",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'mo'ai kavakava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "d5591f48a77689b1",
+    "lemma_id": "5ba42ba52f9e2974",
+    "concept_id": "c__mother-given-birth__ab80d0e8cc8e",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nua'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1a527c88d2b1aa73",
+    "lemma_id": "508a36ff012db992",
+    "concept_id": "c__child-young-person__d1e2a002ae43",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "6d9a26f4666964bc",
+    "lemma_id": "508a36ff012db992",
+    "concept_id": "c__child-human-offspring__b825dd96e14a",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'poki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "bd8721ddced5cab4",
+    "lemma_id": "508a36ff012db992",
+    "concept_id": "c__baby-very-young-child__669557f175b3",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-2-270-1; 238-2-280-1; 238-2-430-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "196dc20e2fb0de6d",
+    "lemma_id": "72fde032078826fd",
+    "concept_id": "c__male-child__ab5b43aac93f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tamaaroa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "04a4c6cea503d0fb",
+    "lemma_id": "e9d02375e42257a7",
+    "concept_id": "c__female-child__552275671510",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tamahahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "b40be9c964353868",
+    "lemma_id": "d58ebb4cc6c0df4d",
+    "concept_id": "c__male-child__ab5b43aac93f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tane'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "633b8d5cff5dfdf3",
+    "lemma_id": "d58ebb4cc6c0df4d",
+    "concept_id": "c__son-male-offspring__4dc8b906e092",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-2-250-1; 238-2-410-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "c207beadac83aa50",
+    "lemma_id": "872fbf4230488784",
+    "concept_id": "c__female-child__552275671510",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki vahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "46a10883b7a85aea",
+    "lemma_id": "872fbf4230488784",
+    "concept_id": "c__daughter__296e05a65eb5",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-2-260-1; 238-2-420-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "17ab72b755cd2884",
+    "lemma_id": "9eaf2b95d376d153",
+    "concept_id": "c__female-characteristic-woman__fa8f888f39c9",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vahine'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "2efb685a74f50208",
+    "lemma_id": "9eaf2b95d376d153",
+    "concept_id": "c__woman-adult-female__8098b6d3c089",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'vahine'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "65eb4ebcca827c37",
+    "lemma_id": "174a7f3b02419739",
+    "concept_id": "c__woman-adult-female__8098b6d3c089",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vi'e'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "c3203cef970f4fb5",
+    "lemma_id": "174a7f3b02419739",
+    "concept_id": "c__wife__121153074aec",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vi'e'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "285b100663a1d79c",
+    "lemma_id": "665680a0e0aba3f7",
+    "concept_id": "c__headman__17e0877b41c8",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌariki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "9052649622b0a855",
+    "lemma_id": "665680a0e0aba3f7",
+    "concept_id": "c__king-male-sovereign__50a988c4fd59",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌariki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "10a2c9c78e069103",
+    "lemma_id": "eb8bc63430362d33",
+    "concept_id": "c__king-male-sovereign__50a988c4fd59",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌariki mau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "f8292b99e79bb6f0",
+    "lemma_id": "ccb9d34f98e5060c",
+    "concept_id": "c__alive-possessing-life__d23d61e85a09",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aringa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "60f4898766214310",
+    "lemma_id": "452fe1487c58e518",
+    "concept_id": "c__earlobe__60f95574c3c1",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'epe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "4d9844ecaf4412b3",
+    "lemma_id": "5590d06c0cd9f6aa",
+    "concept_id": "c__buttocks__db1f8ddd30fc",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'eve'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "4a55abf94cdb6a6f",
+    "lemma_id": "18e60eee920f2f7f",
+    "concept_id": "c__mouth-food-taken__7f132eb50897",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haha'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "52f61259a68c3279",
+    "lemma_id": "3c81d4960249d10a",
+    "concept_id": "c__body-entire-structure__4b0e16ab7348",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakari'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "2c40f77b71bb600b",
+    "lemma_id": "686c0ec1987a0694",
+    "concept_id": "c__armpit__b224bd1a7947",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌiŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "981e78aebe4c6a8b",
+    "lemma_id": "144d76178dd98c71",
+    "concept_id": "c__tail-noun-animal__bd95d3cb8453",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hiku'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "56008d2dd56c9116",
+    "lemma_id": "2fec464882dfe8e3",
+    "concept_id": "c__leg-human-limb__ed3861f1f255",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'horeko vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "a279fc81945332a2",
+    "lemma_id": "a125b1ad11292945",
+    "concept_id": "c__dust-powdery-material__24d96b5efd03",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'huŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "0b3ba89ef6233bce",
+    "lemma_id": "a125b1ad11292945",
+    "concept_id": "c__salt-residue-on-skin__2db413cea941",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'huŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "982d795fd35a90a4",
+    "lemma_id": "f1d9dacf03b4145e",
+    "concept_id": "c__nose-noun-body__5beaa5b888b0",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ihu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "0d61ec13779c3aa9",
+    "lemma_id": "cdf67e57626dc748",
+    "concept_id": "c__heart-noun-body__3eaefefdc984",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'inanga'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "c6ad5e7da2e9dd4c",
+    "lemma_id": "7e9b7c99867dd307",
+    "concept_id": "c__bone-noun-body__5d7cbb173533",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ivi'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "d26fc609c261a0b4",
+    "lemma_id": "0f75377435cd8757",
+    "concept_id": "c__wing-noun-animal__988aaca4f049",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kara'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "376ddf6f7ec0f8fa",
+    "lemma_id": "91637bfabeaab08b",
+    "concept_id": "c__skin-noun-body__432dadb9e0e6",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "7007629b51bf9306",
+    "lemma_id": "91637bfabeaab08b",
+    "concept_id": "c__bark-noun-plant__f8293a42570e",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "84f780cf0a6b79c1",
+    "lemma_id": "91637bfabeaab08b",
+    "concept_id": "c__leather-noun-substance__32217d5baaf3",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-4-120-1; 238-6-290-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "993f8afb1d670cfb",
+    "lemma_id": "eba72ee591df00c0",
+    "concept_id": "c__viscera__5347a5a7e5a6",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kokoma'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "448058c595b80176",
+    "lemma_id": "eba72ee591df00c0",
+    "concept_id": "c__intestine__ce65e78e5418",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-4-461-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "bf51152c465933da",
+    "lemma_id": "8e4de8d549004095",
+    "concept_id": "c__stomach-noun-body__2d933fd839b5",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kopu'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "462f3b9e0245fb30",
+    "lemma_id": "8e4de8d549004095",
+    "concept_id": "c__abdomen__74dadf09ca38",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kopu'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "ffe71b57dca542f7",
+    "lemma_id": "6ce373d6d5d34512",
+    "concept_id": "c__abdomen__74dadf09ca38",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'manava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "41bf2d988360b8d9",
+    "lemma_id": "6ce373d6d5d34512",
+    "concept_id": "c__stomach-noun-body__2d933fd839b5",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-4-460-2",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "a16f5b4577dd07cb",
+    "lemma_id": "f970ff2e9cb190f4",
+    "concept_id": "c__eye-noun-body__47741c4d02aa",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'mata'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "d154060d19e17715",
+    "lemma_id": "d4abb9527ebff8af",
+    "concept_id": "c__nail-noun-body__c76490c8f512",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ma'ikuku'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "032644aea5cadc94",
+    "lemma_id": "d4abb9527ebff8af",
+    "concept_id": "c__claw-horny-process__1c03bcee73a4",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ma'ikuku'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "434c3fd3b738f60f",
+    "lemma_id": "e4e4e11ec540785f",
+    "concept_id": "c__marrow-noun-body__72842f06c4f9",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nako'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "aa8cb16453fab256",
+    "lemma_id": "bc6415e990cd6689",
+    "concept_id": "c__nau-opata__c6e856a3af7f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nau opata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "f835dad22c921d52",
+    "lemma_id": "35d10cee61569021",
+    "concept_id": "c__tooth-noun-body__8ee1e381c0c5",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'niho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "4e1945a85bef4976",
+    "lemma_id": "7ec1dba4773088f5",
+    "concept_id": "c__coconut-fibrous-husk__fded048694f5",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'niu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "7b811189e8560715",
+    "lemma_id": "7ec1dba4773088f5",
+    "concept_id": "c__coconut-noun-plant__70f5f840d43f",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-8-810-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "140362e5fbbf68a9",
+    "lemma_id": "859e3c90e827a1f2",
+    "concept_id": "c__navel-noun-body__3070bbc0b3b6",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pito'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "fb97b26dca5d4763",
+    "lemma_id": "859e3c90e827a1f2",
+    "concept_id": "c__navel-noun-location__f13e024cd8b4",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pito'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "c65484c56cc6e682",
+    "lemma_id": "778e6de7e7719ba7",
+    "concept_id": "c__head-upper-part__29cb634b7a48",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'puoko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "6649f471c170d29d",
+    "lemma_id": "42171d61cdeae129",
+    "concept_id": "c__lake-noun-object__01760dc76218",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rano'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "b82e3c879760c279",
+    "lemma_id": "393e08d5ced313f5",
+    "concept_id": "c__hair-noun-body__c44db1ac26a8",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rauoho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "69388fc15400a23d",
+    "lemma_id": "cb0f58c424fc03d4",
+    "concept_id": "c__tired__8c5edcc6d134",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rohirohi'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "3d5e88f46d7a480f",
+    "lemma_id": "f36ef2f93ff18410",
+    "concept_id": "c__ear-noun-body__e2b5ed93afcf",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taringa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "2800b90958ceb93f",
+    "lemma_id": "3cd1c52742600769",
+    "concept_id": "c__blood-noun-body__deb52c5861e6",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'toto'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "edb0d95a0a57648a",
+    "lemma_id": "c677d6b7c2bc6df6",
+    "concept_id": "c__knee-noun-body__aac2cc0d8300",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'turi vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "6e4783f1f901a164",
+    "lemma_id": "bacbab27e782de43",
+    "concept_id": "c__tendon__92a64f9db7bc",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'uaua'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "8f3baee7efc51633",
+    "lemma_id": "bacbab27e782de43",
+    "concept_id": "c__muscle-contractile-organs__93b9e97ae691",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'uaua'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "a4dfd6e3dc4ceb95",
+    "lemma_id": "26c1e46480a185dd",
+    "concept_id": "c__penis__fd4afb7fcad8",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ure'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "0daf1b337bdc0512",
+    "lemma_id": "d644d5cda7354f85",
+    "concept_id": "c__foot-noun-body__3410b6207384",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "91328889dd1af684",
+    "lemma_id": "d644d5cda7354f85",
+    "concept_id": "c__leg-human-limb__ed3861f1f255",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "374d5d8ecc218557",
+    "lemma_id": "811dbbeaca6f082e",
+    "concept_id": "c__neck-noun-body__307a8926551d",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   }
+  ],
+  "glosses": [
+   {
+    "id": "794b7fd7b149bf0c",
+    "concept_id": "c__friend-affection__c3a5193f4ecb",
+    "language": "en",
+    "text": "friend",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hoa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c182930ecd3c38a6",
+    "concept_id": "c__friend-affection__c3a5193f4ecb",
+    "language": "es",
+    "text": "amigo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "friend",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "dca5bc27921af411",
+    "concept_id": "c__husband__6a009dd3f480",
+    "language": "en",
+    "text": "husband",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kenu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "48fb235a1c414606",
+    "concept_id": "c__husband__6a009dd3f480",
+    "language": "es",
+    "text": "marido",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "5264faf459981092",
+    "concept_id": "c__husband__6a009dd3f480",
+    "language": "es",
+    "text": "esposo",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "a5c62613b10456fa",
+    "concept_id": "c__father-male-parent__d43ff2c88d48",
+    "language": "en",
+    "text": "father",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'koro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1bd9c7d94843f049",
+    "concept_id": "c__father-male-parent__d43ff2c88d48",
+    "language": "es",
+    "text": "padre",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "dc2fd7fd64bc2f23",
+    "concept_id": "c__marae__478838cf4b8e",
+    "language": "en",
+    "text": "ceremonial plaza",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'marae': 'a paved plaza in front of an ahu for ancestor worship', shortened",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1a80f9b8560b6c8e",
+    "concept_id": "c__marae__478838cf4b8e",
+    "language": "en",
+    "text": "marae",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'marae'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "aa6f6087dce56cad",
+    "concept_id": "c__marae__478838cf4b8e",
+    "language": "es",
+    "text": "plaza ceremonial",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "0064525eded5f68a",
+    "concept_id": "c__parent-noun-person__8006910a228a",
+    "language": "en",
+    "text": "parent",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "28edcf287948e20a",
+    "concept_id": "c__parent-noun-person__8006910a228a",
+    "language": "es",
+    "text": "padre o madre",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "25e1a88d2d909ec9",
+    "concept_id": "c__parent-noun-person__8006910a228a",
+    "language": "es",
+    "text": "progenitor",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "1d7a24a55ecd6246",
+    "concept_id": "c__mother-given-birth__ab80d0e8cc8e",
+    "language": "en",
+    "text": "mother",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matu'a poreko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f2b058cc190d7860",
+    "concept_id": "c__mother-given-birth__ab80d0e8cc8e",
+    "language": "es",
+    "text": "madre",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "e050fef1de97b13a",
+    "concept_id": "c__moai-kavakava__ccf4c45bfde4",
+    "language": "en",
+    "text": "wooden statuette",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'moʻai kavakava': 'wooden statuette of an emaciated man', shortened",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1e48a6540df4705f",
+    "concept_id": "c__moai-kavakava__ccf4c45bfde4",
+    "language": "en",
+    "text": "moai kavakava",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'mo'ai kavakava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0550f64da08360ae",
+    "concept_id": "c__moai-kavakava__ccf4c45bfde4",
+    "language": "es",
+    "text": "estatuilla de madera",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "9e76aaa08a6f0718",
+    "concept_id": "c__child-young-person__d1e2a002ae43",
+    "language": "en",
+    "text": "child",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "386eeec7ccf65393",
+    "concept_id": "c__child-young-person__d1e2a002ae43",
+    "language": "es",
+    "text": "niño",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'poki': 'niño (en general, sin diferencia de género)', shortened",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8bfa2ee894886585",
+    "concept_id": "c__child-human-offspring__b825dd96e14a",
+    "language": "en",
+    "text": "offspring",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 2-430 'offspring (son or daughter)'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "efb9885bb774ff27",
+    "concept_id": "c__child-human-offspring__b825dd96e14a",
+    "language": "en",
+    "text": "son or daughter",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 2-430 'offspring (son or daughter)'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "824cbb9433aa807f",
+    "concept_id": "c__child-human-offspring__b825dd96e14a",
+    "language": "es",
+    "text": "hijo",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'poki': 'hijo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "cfd2c7b05b62b47a",
+    "concept_id": "c__baby-very-young-child__669557f175b3",
+    "language": "en",
+    "text": "baby",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 2-280 'infant, baby'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6b5426ff9a98d7d1",
+    "concept_id": "c__baby-very-young-child__669557f175b3",
+    "language": "es",
+    "text": "bebé",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "fcca2b38b02ab209",
+    "concept_id": "c__male-child__ab5b43aac93f",
+    "language": "en",
+    "text": "boy",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tamaaroa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "cb9e6500fed11a79",
+    "concept_id": "c__male-child__ab5b43aac93f",
+    "language": "es",
+    "text": "niño",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "720c7445f559e503",
+    "concept_id": "c__female-child__552275671510",
+    "language": "en",
+    "text": "girl",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'poki tamahahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f4a91a8fcb9b9620",
+    "concept_id": "c__female-child__552275671510",
+    "language": "es",
+    "text": "niña",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "d0931f86efe91fd0",
+    "concept_id": "c__son-male-offspring__4dc8b906e092",
+    "language": "en",
+    "text": "son",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 2-410 'son'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "defc42daa34dfc4b",
+    "concept_id": "c__son-male-offspring__4dc8b906e092",
+    "language": "es",
+    "text": "hijo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "dde68b5f4101a88e",
+    "concept_id": "c__daughter__296e05a65eb5",
+    "language": "en",
+    "text": "daughter",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 2-420 'daughter'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9e22f53b15460141",
+    "concept_id": "c__daughter__296e05a65eb5",
+    "language": "es",
+    "text": "hija",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "6ca11b46e44e400a",
+    "concept_id": "c__female-characteristic-woman__fa8f888f39c9",
+    "language": "en",
+    "text": "female",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vahine'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "1fc7d361b7acf694",
+    "concept_id": "c__female-characteristic-woman__fa8f888f39c9",
+    "language": "es",
+    "text": "femenino",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "'mujer' of Spanish Wiktionary does not fit an adjective sense",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "proposed"
+   },
+   {
+    "id": "ca2e9251d01c34db",
+    "concept_id": "c__woman-adult-female__8098b6d3c089",
+    "language": "en",
+    "text": "woman",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vahine'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6e4467c33b3ae5a9",
+    "concept_id": "c__woman-adult-female__8098b6d3c089",
+    "language": "es",
+    "text": "mujer",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'viʻe': 'mujer'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "241f45b96fb8827d",
+    "concept_id": "c__wife__121153074aec",
+    "language": "en",
+    "text": "wife",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vi'e'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0af3ba2ce0deef5c",
+    "concept_id": "c__wife__121153074aec",
+    "language": "es",
+    "text": "esposa",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'viʻe': 'esposa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ad72d3c509618ca4",
+    "concept_id": "c__headman__17e0877b41c8",
+    "language": "en",
+    "text": "chief",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌariki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4ea367432fb69271",
+    "concept_id": "c__headman__17e0877b41c8",
+    "language": "es",
+    "text": "jefe",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "47a709d95c65d411",
+    "concept_id": "c__king-male-sovereign__50a988c4fd59",
+    "language": "en",
+    "text": "king",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌariki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5715230f975a7d8a",
+    "concept_id": "c__king-male-sovereign__50a988c4fd59",
+    "language": "es",
+    "text": "rey",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'ariki': 'rey' (loose match, title without the glottal stop)",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c63c5538881e9b99",
+    "concept_id": "c__alive-possessing-life__d23d61e85a09",
+    "language": "en",
+    "text": "alive",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aringa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "f0a9590a913999c3",
+    "concept_id": "c__alive-possessing-life__d23d61e85a09",
+    "language": "en",
+    "text": "living",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aringa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "9960b608f1d78ad1",
+    "concept_id": "c__alive-possessing-life__d23d61e85a09",
+    "language": "es",
+    "text": "vivo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "proposed"
+   },
+   {
+    "id": "eb34b0e1caf0c912",
+    "concept_id": "c__earlobe__60f95574c3c1",
+    "language": "en",
+    "text": "earlobe",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'epe': 'ear lobe', joined",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c45d683150e669bf",
+    "concept_id": "c__earlobe__60f95574c3c1",
+    "language": "es",
+    "text": "lóbulo de la oreja",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "4b9dbc8b8404f716",
+    "concept_id": "c__buttocks__db1f8ddd30fc",
+    "language": "en",
+    "text": "buttocks",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'eve'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "ecb1a8ac55289379",
+    "concept_id": "c__buttocks__db1f8ddd30fc",
+    "language": "es",
+    "text": "nalgas",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "proposed"
+   },
+   {
+    "id": "cc99741ceda8ca75",
+    "concept_id": "c__mouth-food-taken__7f132eb50897",
+    "language": "en",
+    "text": "mouth",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haha'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2f14eb9e435d0b0d",
+    "concept_id": "c__mouth-food-taken__7f132eb50897",
+    "language": "es",
+    "text": "boca",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'haha': 'boca'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a8482ffaf6be7d08",
+    "concept_id": "c__body-entire-structure__4b0e16ab7348",
+    "language": "en",
+    "text": "body",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakari'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "24f6b9faf181f39c",
+    "concept_id": "c__body-entire-structure__4b0e16ab7348",
+    "language": "es",
+    "text": "cuerpo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "d2e05490023c5c48",
+    "concept_id": "c__armpit__b224bd1a7947",
+    "language": "en",
+    "text": "armpit",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌiŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9dd5c7248069f85c",
+    "concept_id": "c__armpit__b224bd1a7947",
+    "language": "es",
+    "text": "axila",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "e3ef7e8feceb1f2b",
+    "concept_id": "c__tail-noun-animal__bd95d3cb8453",
+    "language": "en",
+    "text": "tail",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hiku'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9dc6f2559ab32d04",
+    "concept_id": "c__tail-noun-animal__bd95d3cb8453",
+    "language": "es",
+    "text": "cola",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "97c743c99b08f912",
+    "concept_id": "c__leg-human-limb__ed3861f1f255",
+    "language": "en",
+    "text": "leg",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'horeko vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "40988631c1651ff4",
+    "concept_id": "c__leg-human-limb__ed3861f1f255",
+    "language": "es",
+    "text": "pierna",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "1d69251ffb3faf76",
+    "concept_id": "c__dust-powdery-material__24d96b5efd03",
+    "language": "en",
+    "text": "dust",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'huŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b61d8d96bdbafa6e",
+    "concept_id": "c__dust-powdery-material__24d96b5efd03",
+    "language": "es",
+    "text": "polvo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "9eef4b5aaa4e8ed2",
+    "concept_id": "c__salt-residue-on-skin__2db413cea941",
+    "language": "en",
+    "text": "salt on the skin",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'huŋa': 'salt residue on the skin after bathing', shortened",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7fcf330448ceadcd",
+    "concept_id": "c__salt-residue-on-skin__2db413cea941",
+    "language": "es",
+    "text": "sal en la piel",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "90c6b20394d2651c",
+    "concept_id": "c__nose-noun-body__5beaa5b888b0",
+    "language": "en",
+    "text": "nose",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ihu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3193228feaf432e3",
+    "concept_id": "c__nose-noun-body__5beaa5b888b0",
+    "language": "es",
+    "text": "nariz",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "30ab0d62932e9eb5",
+    "concept_id": "c__heart-noun-body__3eaefefdc984",
+    "language": "en",
+    "text": "heart",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'inanga'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "341196af29b7560b",
+    "concept_id": "c__heart-noun-body__3eaefefdc984",
+    "language": "es",
+    "text": "corazón",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "proposed"
+   },
+   {
+    "id": "4d648e3ac6a8cb2d",
+    "concept_id": "c__bone-noun-body__5d7cbb173533",
+    "language": "en",
+    "text": "bone",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ivi'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "352e8b9ee290e77e",
+    "concept_id": "c__bone-noun-body__5d7cbb173533",
+    "language": "es",
+    "text": "hueso",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "876971004dde5e51",
+    "concept_id": "c__wing-noun-animal__988aaca4f049",
+    "language": "en",
+    "text": "wing",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kara'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "e3ab89a2e1d312f7",
+    "concept_id": "c__wing-noun-animal__988aaca4f049",
+    "language": "es",
+    "text": "ala",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "proposed"
+   },
+   {
+    "id": "5ebbe4306967c6c0",
+    "concept_id": "c__skin-noun-body__432dadb9e0e6",
+    "language": "en",
+    "text": "skin",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e29f2d231225987f",
+    "concept_id": "c__skin-noun-body__432dadb9e0e6",
+    "language": "es",
+    "text": "piel",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'kiri': 'cuero. piel', shortened",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "dfcc399d4283c50d",
+    "concept_id": "c__bark-noun-plant__f8293a42570e",
+    "language": "en",
+    "text": "bark",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "23bd3d11f1ef5aaa",
+    "concept_id": "c__bark-noun-plant__f8293a42570e",
+    "language": "es",
+    "text": "corteza",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'kiri': 'corteza'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "33521ccd202102ee",
+    "concept_id": "c__leather-noun-substance__32217d5baaf3",
+    "language": "en",
+    "text": "leather",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 6-290 'leather'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0243ad295d6d6c44",
+    "concept_id": "c__leather-noun-substance__32217d5baaf3",
+    "language": "es",
+    "text": "cuero",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'kiri': 'cuero. piel', shortened",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8f03de138dd0fba1",
+    "concept_id": "c__viscera__5347a5a7e5a6",
+    "language": "en",
+    "text": "guts",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kokoma'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a6e3799e4263a58e",
+    "concept_id": "c__viscera__5347a5a7e5a6",
+    "language": "en",
+    "text": "innards",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kokoma'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "102f49a259806024",
+    "concept_id": "c__viscera__5347a5a7e5a6",
+    "language": "es",
+    "text": "vísceras",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'kokoma': 'intestino, tripas, vísceras'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "60ceac308b14ab74",
+    "concept_id": "c__viscera__5347a5a7e5a6",
+    "language": "es",
+    "text": "tripas",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'kokoma': 'intestino, tripas, vísceras'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2a96685c9e69d06a",
+    "concept_id": "c__intestine__ce65e78e5418",
+    "language": "en",
+    "text": "intestines",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 4-461 'intestines, guts'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ac704b4a2b04ef4e",
+    "concept_id": "c__intestine__ce65e78e5418",
+    "language": "es",
+    "text": "intestino",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'kokoma': 'intestino, tripas, vísceras'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7d16cdcf89374b46",
+    "concept_id": "c__stomach-noun-body__2d933fd839b5",
+    "language": "en",
+    "text": "stomach",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kopu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "631e33f348ec15ad",
+    "concept_id": "c__stomach-noun-body__2d933fd839b5",
+    "language": "es",
+    "text": "estómago",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "2ba9c3da85d70962",
+    "concept_id": "c__abdomen__74dadf09ca38",
+    "language": "en",
+    "text": "belly",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kopu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "cadb597c03b93e7a",
+    "concept_id": "c__abdomen__74dadf09ca38",
+    "language": "es",
+    "text": "barriga",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "51ed5078d9135139",
+    "concept_id": "c__abdomen__74dadf09ca38",
+    "language": "es",
+    "text": "vientre",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "5f4f5716b819aa13",
+    "concept_id": "c__eye-noun-body__47741c4d02aa",
+    "language": "en",
+    "text": "eye",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'mata'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "fa99314de55bd578",
+    "concept_id": "c__eye-noun-body__47741c4d02aa",
+    "language": "es",
+    "text": "ojo",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'mata': 'Ojo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6c6c82969b65566d",
+    "concept_id": "c__nail-noun-body__c76490c8f512",
+    "language": "en",
+    "text": "fingernail",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 4-344 'fingernail'; English Wiktionary 'ma'ikuku': 'nail'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "02a21b7e37998d30",
+    "concept_id": "c__nail-noun-body__c76490c8f512",
+    "language": "en",
+    "text": "nail",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ma'ikuku'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4a6db88d70bdb3ee",
+    "concept_id": "c__nail-noun-body__c76490c8f512",
+    "language": "es",
+    "text": "uña",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "2047cce6f91dc040",
+    "concept_id": "c__claw-horny-process__1c03bcee73a4",
+    "language": "en",
+    "text": "claw",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ma'ikuku'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1031abbbd6267233",
+    "concept_id": "c__claw-horny-process__1c03bcee73a4",
+    "language": "es",
+    "text": "garra",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "877b61166e97b391",
+    "concept_id": "c__marrow-noun-body__72842f06c4f9",
+    "language": "en",
+    "text": "marrow",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nako'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "873b6cb8f90d62da",
+    "concept_id": "c__marrow-noun-body__72842f06c4f9",
+    "language": "en",
+    "text": "bone marrow",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nako'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f5a52fae2ec1f622",
+    "concept_id": "c__marrow-noun-body__72842f06c4f9",
+    "language": "es",
+    "text": "médula",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "5aff3ac6afdfac03",
+    "concept_id": "c__nau-opata__c6e856a3af7f",
+    "language": "en",
+    "text": "extinct island tree",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'nau opata': 'a certain palm tree or sandalwood of Easter Island, extinct since 1890', shortened",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "38b31b2533a82f05",
+    "concept_id": "c__nau-opata__c6e856a3af7f",
+    "language": "es",
+    "text": "árbol extinto de la isla",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "proposed"
+   },
+   {
+    "id": "1a15c3aec483ae7b",
+    "concept_id": "c__tooth-noun-body__8ee1e381c0c5",
+    "language": "en",
+    "text": "tooth",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'niho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e4d4a1731138fb17",
+    "concept_id": "c__tooth-noun-body__8ee1e381c0c5",
+    "language": "es",
+    "text": "diente",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'niho': 'diente, muela'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "377e54d53f8d5ca2",
+    "concept_id": "c__tooth-noun-body__8ee1e381c0c5",
+    "language": "es",
+    "text": "muela",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'niho': 'diente, muela'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7d42d656cf63c1e2",
+    "concept_id": "c__coconut-fibrous-husk__fded048694f5",
+    "language": "en",
+    "text": "coconut",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'niu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1bfb2afa1e5f12de",
+    "concept_id": "c__coconut-fibrous-husk__fded048694f5",
+    "language": "es",
+    "text": "coco",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "cb20310099384fee",
+    "concept_id": "c__coconut-noun-plant__70f5f840d43f",
+    "language": "en",
+    "text": "coconut palm",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "tree of the coconut; IDS 8-810 'palm tree' (niu, non-fruit-bearing)",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "c17eb33233a96196",
+    "concept_id": "c__coconut-noun-plant__70f5f840d43f",
+    "language": "es",
+    "text": "cocotero",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "9e7bfdcbd9dd315f",
+    "concept_id": "c__navel-noun-body__3070bbc0b3b6",
+    "language": "en",
+    "text": "navel",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pito'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d88b33759980afe0",
+    "concept_id": "c__navel-noun-body__3070bbc0b3b6",
+    "language": "es",
+    "text": "ombligo",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'pito': 'ombligo, pupo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a8362b733189656e",
+    "concept_id": "c__navel-noun-location__f13e024cd8b4",
+    "language": "en",
+    "text": "center",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pito'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d29fef639b73e6fa",
+    "concept_id": "c__navel-noun-location__f13e024cd8b4",
+    "language": "es",
+    "text": "centro",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "1b5063e6acdfb636",
+    "concept_id": "c__head-upper-part__29cb634b7a48",
+    "language": "en",
+    "text": "head",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'puoko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "49ef83b588724c34",
+    "concept_id": "c__head-upper-part__29cb634b7a48",
+    "language": "es",
+    "text": "cabeza",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'puoko': 'cabeza'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9f143ed8fbf2d001",
+    "concept_id": "c__lake-noun-object__01760dc76218",
+    "language": "en",
+    "text": "lake",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rano'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "31e8095e823d7652",
+    "concept_id": "c__lake-noun-object__01760dc76218",
+    "language": "es",
+    "text": "lago",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "25982f39e9587a99",
+    "concept_id": "c__hair-noun-body__c44db1ac26a8",
+    "language": "en",
+    "text": "hair",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rauoho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "500d97bf57fd06bf",
+    "concept_id": "c__hair-noun-body__c44db1ac26a8",
+    "language": "es",
+    "text": "pelo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "1cc244c8a42ecf08",
+    "concept_id": "c__hair-noun-body__c44db1ac26a8",
+    "language": "es",
+    "text": "cabello",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "3d20a049d1d9f6ca",
+    "concept_id": "c__tired__8c5edcc6d134",
+    "language": "en",
+    "text": "tired",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rohirohi'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4e81ffcd8c18392b",
+    "concept_id": "c__tired__8c5edcc6d134",
+    "language": "es",
+    "text": "cansado",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "1ec39bc75d578af6",
+    "concept_id": "c__ear-noun-body__e2b5ed93afcf",
+    "language": "en",
+    "text": "ear",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taringa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "21aa4601f1a3856b",
+    "concept_id": "c__ear-noun-body__e2b5ed93afcf",
+    "language": "es",
+    "text": "oreja",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'taringa': 'oreja'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "10e6b5058e35f26e",
+    "concept_id": "c__blood-noun-body__deb52c5861e6",
+    "language": "en",
+    "text": "blood",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'toto'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e6f4397a386b3864",
+    "concept_id": "c__blood-noun-body__deb52c5861e6",
+    "language": "es",
+    "text": "sangre",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "15a18009fff8b780",
+    "concept_id": "c__knee-noun-body__aac2cc0d8300",
+    "language": "en",
+    "text": "knee",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'turi vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7b79fc318f1aba0f",
+    "concept_id": "c__knee-noun-body__aac2cc0d8300",
+    "language": "es",
+    "text": "rodilla",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "e0986c468cfc9054",
+    "concept_id": "c__tendon__92a64f9db7bc",
+    "language": "en",
+    "text": "tendon",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'uaua': 'tendons; muscles'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c197c2e8dea1bcd6",
+    "concept_id": "c__tendon__92a64f9db7bc",
+    "language": "es",
+    "text": "tendón",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "a064527828252556",
+    "concept_id": "c__muscle-contractile-organs__93b9e97ae691",
+    "language": "en",
+    "text": "muscle",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'uaua': 'tendons; muscles'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "dbadb92e8abfb49b",
+    "concept_id": "c__muscle-contractile-organs__93b9e97ae691",
+    "language": "es",
+    "text": "músculo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "6f72d8c1e627561a",
+    "concept_id": "c__penis__fd4afb7fcad8",
+    "language": "en",
+    "text": "penis",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ure'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a27d61fbb387f4db",
+    "concept_id": "c__penis__fd4afb7fcad8",
+    "language": "es",
+    "text": "pene",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "c54594cbe616a89d",
+    "concept_id": "c__foot-noun-body__3410b6207384",
+    "language": "en",
+    "text": "foot",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "fbe6fda058f9614e",
+    "concept_id": "c__foot-noun-body__3410b6207384",
+    "language": "es",
+    "text": "pie",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   },
+   {
+    "id": "bf8da74d58fb4413",
+    "concept_id": "c__neck-noun-body__307a8926551d",
+    "language": "en",
+    "text": "neck",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7026120d80671ec4",
+    "concept_id": "c__neck-noun-body__307a8926551d",
+    "language": "es",
+    "text": "cuello",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_2",
+    "status": "accepted"
+   }
+  ]
+ },
+ "notes": [
+  {
+   "candidate": "hoa",
+   "status": "accepted",
+   "note": "IDS 19-510 'friend, companion' hoa, exact. Concept friend-affection (lang-tools)."
+  },
+  {
+   "candidate": "kenu",
+   "status": "accepted",
+   "note": "IDS 2-310 kenu, exact. Level A2: kinship term beyond the parents and children of the core."
+  },
+  {
+   "candidate": "koro",
+   "status": "accepted",
+   "note": "Wiktionary labels it archaic and prefers matu'a tamaaroa / matu'a tane; kept for recognition, level C1 (older word). No IDS match."
+  },
+  {
+   "candidate": "marae",
+   "status": "accepted",
+   "note": "Culture noun (paved plaza before an ahu for ancestor worship); manual concept, topic culture, level C1 by the rubric. No IDS or Spanish match."
+  },
+  {
+   "candidate": "matu'a",
+   "status": "accepted",
+   "note": "Glottal stop made standard by to_standard. Wiktionary lists only 'parent'; dropped none. Used inside the four mother/father compounds."
+  },
+  {
+   "candidate": "matu'a poreko",
+   "status": "accepted",
+   "note": "Multiword lemma (matuʻa + female marker); one of the two modern words for mother (with matuʻa vahine)."
+  },
+  {
+   "candidate": "matu'a tamaaroa",
+   "status": "accepted",
+   "note": "Multiword lemma (matuʻa + male marker); one of the two modern words for father (with matuʻa tane)."
+  },
+  {
+   "candidate": "matu'a tane",
+   "status": "accepted",
+   "note": "Multiword lemma (parent + male); modern word for father."
+  },
+  {
+   "candidate": "matu'a vahine",
+   "status": "accepted",
+   "note": "Multiword lemma (parent + woman); modern word for mother."
+  },
+  {
+   "candidate": "mo'ai kavakava",
+   "status": "accepted",
+   "note": "Culture noun (wooden statuette of an emaciated man, traditionally an ancestor); manual concept, topic culture, level C1 (moai-related)."
+  },
+  {
+   "candidate": "nua",
+   "status": "accepted",
+   "note": "Archaic per Wiktionary (modern: matuʻa vahine / matuʻa poreko). IDS 6-410 nua is 'cloak' with 'term of respect for elder women' in its comment: related, not used as a sense. Level C1 (older word)."
+  },
+  {
+   "candidate": "poki",
+   "status": "accepted",
+   "note": "Spanish Wiktionary gives 'niño' and 'hijo' (senses 1 and 2); IDS also lists poki for 'infant, baby' (2-280), taken as sense 3 (IDS only, not on the English Wiktionary page)."
+  },
+  {
+   "candidate": "poki tamaaroa",
+   "status": "accepted",
+   "note": "Multiword lemma (poki + male marker); synonym of poki tane."
+  },
+  {
+   "candidate": "poki tamahahine",
+   "status": "accepted",
+   "note": "Multiword lemma (poki + female marker); synonym of poki vahine."
+  },
+  {
+   "candidate": "poki tane",
+   "status": "accepted",
+   "note": "IDS 2-250 'boy' and 2-410 'son' both give poki tane exactly; son is sense 2 (IDS only)."
+  },
+  {
+   "candidate": "poki vahine",
+   "status": "accepted",
+   "note": "IDS 2-260 'girl' and 2-420 'daughter' both give poki vahine exactly; daughter is sense 2 (IDS only)."
+  },
+  {
+   "candidate": "vahine",
+   "status": "proposed",
+   "note": "CHECK: English Wiktionary has it as the adjective 'female' (concept pick among four lang-tools 'female' concepts: characteristic-of-a-woman chosen); Spanish Wiktionary and IDS 2-240 treat it as the noun 'woman' (a Tahitian loan), so sense 2 woman is from Spanish Wiktionary. The part of speech may be noun."
+  },
+  {
+   "candidate": "vi'e",
+   "status": "accepted",
+   "note": "Glottal stop by to_standard; IDS 2-220 'woman' and 2-320 'wife' both viʔe, exact; Spanish Wiktionary viʻe: mujer, esposa."
+  },
+  {
+   "candidate": "ꞌariki",
+   "status": "accepted",
+   "note": "IDS 19-240 chief, 19-320 king, 19-360 noble, all ʔariki exact; Spanish Wiktionary 'ariki' (loose, title lacks the glottal) gives 'rey'. Third IDS meaning (noble) dropped. Concept for chief: headman (head of a tribe or clan), the closest lang-tools concept. Level C1 (social role)."
+  },
+  {
+   "candidate": "ꞌariki mau",
+   "status": "accepted",
+   "note": "Multiword lemma (ʻariki + 'supreme'); concept king shared with ʻariki."
+  },
+  {
+   "candidate": "aringa",
+   "status": "proposed",
+   "note": "CHECK: IDS 4-204 has ʔariŋa 'face' (loose), probably another word, so no glottal stop was added and no IDS source used; confirm 'living, alive' is a real adjective (Rapa Nui 'alive' is usually ora)."
+  },
+  {
+   "candidate": "epe",
+   "status": "accepted",
+   "note": "IDS 4-221 [ʔepe] 'earlobe' (loose), flagged archaic there ('more commonly tariŋa'), so the glottal stop is restored. Level C1 (rare word)."
+  },
+  {
+   "candidate": "eve",
+   "status": "proposed",
+   "note": "CHECK: IDS 4-640 ʔeve is 'break wind', a different meaning, so no glottal stop added and IDS not used; the word may be ʻeve. The meaning (buttocks) is clear; only the spelling is in doubt."
+  },
+  {
+   "candidate": "haha",
+   "status": "accepted",
+   "note": "IDS 4-240 haha exact; Spanish Wiktionary boca. Concept pick between two lang-tools mouth-body concepts (food-taken vs visible-part): food-taken chosen. IDS 15-720 hāhā 'feel' is another word. IPA from Wiktionary."
+  },
+  {
+   "candidate": "hakari",
+   "status": "accepted",
+   "note": "IDS 4-110 hakari exact."
+  },
+  {
+   "candidate": "haꞌiŋa",
+   "status": "accepted",
+   "note": "IDS 4-312 haʔiŋa exact."
+  },
+  {
+   "candidate": "hiku",
+   "status": "accepted",
+   "note": "IDS 4-180 hiku exact. Concept tail-noun-animal carries lang-tools topic animals, not body."
+  },
+  {
+   "candidate": "horeko vaꞌe",
+   "status": "accepted",
+   "note": "Multiword lemma (horeko + vaʻe), 'leg'."
+  },
+  {
+   "candidate": "huŋa",
+   "status": "accepted",
+   "note": "Two Wiktionary senses: dust (concept dust-powdery-material) and salt residue on the skin after bathing (manual concept, no topic)."
+  },
+  {
+   "candidate": "ihu",
+   "status": "accepted",
+   "note": "IDS 4-230 nose exact. IDS 1-343 'headland, point' (same form, 'also means nose') dropped as not on the Wiktionary page."
+  },
+  {
+   "candidate": "inanga",
+   "status": "proposed",
+   "note": "CHECK: IDS 4-440 (marked '?') lists mahatu; inaŋa and Jaussen's inaŋa as '(obs.)', so the word may be obsolete for 'heart'; Wiktionary gives no label."
+  },
+  {
+   "candidate": "ivi",
+   "status": "accepted",
+   "note": "IDS 4-160 ivi exact."
+  },
+  {
+   "candidate": "kara",
+   "status": "proposed",
+   "note": "CHECK: IDS 4-392 'wing' gives karā (loose); the macron is restored as the spec says, but the sources in the IDS comment (Englert kará, Jaussen kára, Roussel kara) look like stress marks, so the long vowel is uncertain."
+  },
+  {
+   "candidate": "kiri",
+   "status": "accepted",
+   "note": "Wiktionary: skin, bark (of a tree); IDS 6-290 'leather' kiri exact, comment says it also means skin; Spanish Wiktionary 'cuero. piel', 'corteza'."
+  },
+  {
+   "candidate": "kokoma",
+   "status": "accepted",
+   "note": "Wiktionary 'guts, innards' (viscera); IDS 4-461 'intestines, guts' and Spanish Wiktionary 'intestino, tripas, vísceras' give the intestine concept as sense 2."
+  },
+  {
+   "candidate": "kopu",
+   "status": "proposed",
+   "note": "CHECK: IDS 4-460 gives kōpū (loose); macrons restored per the spec, but Roussel and Jaussen write kopu/kopú without length marks, so the long vowels are uncertain. Wiktionary senses: stomach, belly."
+  },
+  {
+   "candidate": "manava",
+   "status": "accepted",
+   "note": "Wiktionary 'belly'; IDS 4-460 'stomach' manava exact, as sense 2."
+  },
+  {
+   "candidate": "mata",
+   "status": "accepted",
+   "note": "IDS 4-210 mata exact; Spanish Wiktionary Ojo. IDS also lists mata for 'raw', 'green, unripe' and 'tribe, clan'; dropped as not on the Wiktionary page."
+  },
+  {
+   "candidate": "ma'ikuku",
+   "status": "accepted",
+   "note": "IDS 4-344 'fingernail' and 4-345 'claw' both maʔikuku, exact; IPA from Wiktionary (keeps the ʔ). Wiktionary: claw, nail."
+  },
+  {
+   "candidate": "nako",
+   "status": "accepted",
+   "note": "No IDS or Spanish match. Level B2: specialised anatomy."
+  },
+  {
+   "candidate": "nau opata",
+   "status": "proposed",
+   "note": "CHECK: obscure (a palm or sandalwood of the island, extinct since 1890, cited from Englert 1978 via Google Books); manual concept, topic plants; probably not worth teaching, the reviewer may reject."
+  },
+  {
+   "candidate": "niho",
+   "status": "accepted",
+   "note": "IDS 4-270 niho exact; Spanish Wiktionary diente, muela."
+  },
+  {
+   "candidate": "niu",
+   "status": "accepted",
+   "note": "Wiktionary 'coconut'; IDS 8-810 'palm tree' niu (exact), the non-fruit-bearing palm, as sense 2."
+  },
+  {
+   "candidate": "pito",
+   "status": "accepted",
+   "note": "IDS 4-430 pito exact; Spanish Wiktionary 'ombligo, pupo'. Sense 2 'center' (by extension, Te pito o te henua) takes the lang-tools concept navel-noun-location."
+  },
+  {
+   "candidate": "puoko",
+   "status": "accepted",
+   "note": "IDS 4-200 puʔoko 'head' (loose, glottal only): glottal stop restored. IDS 4-140 'hair (head)' dropped. Spanish Wiktionary puoko: cabeza."
+  },
+  {
+   "candidate": "rano",
+   "status": "accepted",
+   "note": "No IDS or Spanish match. Level A2 (places on the island: crater lakes)."
+  },
+  {
+   "candidate": "rauoho",
+   "status": "accepted",
+   "note": "No IDS match (Englert's rau-oho appears in the IDS comment for 4-140 only)."
+  },
+  {
+   "candidate": "rohirohi",
+   "status": "accepted",
+   "note": "IDS 4-910 'tired, weary' rohi-rohi (loose, hyphen only); the repo writes reduplication as the source does, so no space added; hyphen kept as IDS variant. Concept tired (lang-tools, no topic)."
+  },
+  {
+   "candidate": "taringa",
+   "status": "accepted",
+   "note": "IDS 4-220 tariŋa exact; Spanish Wiktionary 'taringa' (oreja)."
+  },
+  {
+   "candidate": "toto",
+   "status": "accepted",
+   "note": "IDS 4-150 toto exact."
+  },
+  {
+   "candidate": "turi vaꞌe",
+   "status": "accepted",
+   "note": "Multiword lemma (turi + vaʻe); IDS 4-360 turi vaʔe exact."
+  },
+  {
+   "candidate": "uaua",
+   "status": "accepted",
+   "note": "Wiktionary 'tendons; muscles' (head ûaûa, from DERE). IDS 4-151 ua-ua is 'vein, artery' (loose), not used."
+  },
+  {
+   "candidate": "ure",
+   "status": "accepted",
+   "note": "IDS 4-492 'penis' ʔure (loose): glottal stop restored. Wiktionary: largely archaic, replaced by a Tahitian term, so level C1. IDS 8-670 ure 'vine' is another word."
+  },
+  {
+   "candidate": "vaꞌe",
+   "status": "accepted",
+   "note": "IDS 4-350 'leg' and 4-370 'foot' vaʔe, both exact. IDS 16-622 vae 'choose' is another word."
+  },
+  {
+   "candidate": "ŋao",
+   "status": "accepted",
+   "note": "IDS 4-280 ŋao exact; Wiktionary lists the alternative ŋaꞌo."
+  }
+ ]
+}
