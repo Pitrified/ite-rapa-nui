@@ -11,10 +11,15 @@ const LANGUAGES = [
 ];
 const THEMES = ["system", "light", "dark"];
 const DIRECTIONS = ["rap-to-gloss", "gloss-to-rap"];
+const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
+// The topic entry that stands for the cards with no topic, in the stored list and the checkbox value.
+const NO_TOPIC = "";
 const DEFAULT_SETTINGS = {
   theme: "system",
   direction: "rap-to-gloss",
   languages: LANGUAGES.map(([code]) => code), // the glosses shown, at least one
+  excludedLevels: [], // the levels switched off; one the data gains later starts on
+  excludedTopics: [], // the topics switched off, NO_TOPIC for the cards with none
 };
 
 const state = {
@@ -91,6 +96,11 @@ function loadSettings() {
     theme: THEMES.includes(stored.theme) ? stored.theme : DEFAULT_SETTINGS.theme,
     direction: DIRECTIONS.includes(stored.direction) ? stored.direction : DEFAULT_SETTINGS.direction,
     languages: languages.length > 0 ? languages : [...DEFAULT_SETTINGS.languages],
+    // The raw stored lists; resolveFilters() checks them against the data.
+    // Settings saved with the first filters kept `levels` and `topics` (the values that were on):
+    // those fields are ignored, so such a browser starts with everything on.
+    excludedLevels: Array.isArray(stored.excludedLevels) ? stored.excludedLevels : [],
+    excludedTopics: Array.isArray(stored.excludedTopics) ? stored.excludedTopics : [],
   };
 }
 
@@ -116,10 +126,44 @@ function applyTheme() {
   }
 }
 
+// ---------- filters ----------
+
+// The topics a card can be filtered by: those in the data, sorted, then the "no topic" entry.
+function knownTopics() {
+  const topics = new Set(state.data.cards.flatMap((card) => card.topics));
+  return [...[...topics].sort(), NO_TOPIC];
+}
+
+// Settle the stored filters against the data, once it is loaded.
+// The settings store what is switched off, so a level or topic the data gains later starts on.
+// A value the data does not have is dropped, and a missing list means nothing is off.
+function resolveFilters() {
+  const { excludedLevels, excludedTopics } = state.settings;
+  state.settings.excludedLevels = LEVELS.filter((l) => excludedLevels.includes(l));
+  state.settings.excludedTopics = knownTopics().filter((t) => excludedTopics.includes(t));
+}
+
+// A card matches when its level is selected and one of its topics is,
+// or it has no topic and "No topic" is selected.
+// A card with a null level is a hidden bucket that always matches; no card has one today.
+function cardMatches(card) {
+  const { excludedLevels, excludedTopics } = state.settings;
+  const levelOk = card.cefr_level === null || !excludedLevels.includes(card.cefr_level);
+  const topicOk =
+    card.topics.length === 0
+      ? !excludedTopics.includes(NO_TOPIC)
+      : card.topics.some((t) => !excludedTopics.includes(t));
+  return levelOk && topicOk;
+}
+
 // ---------- cards ----------
 
+// The id of the next card among the matching ones, or null when none matches.
 function pickNext() {
-  const cards = state.data.cards;
+  const cards = state.data.cards.filter(cardMatches);
+  if (cards.length === 0) {
+    return null;
+  }
   const weights = cards.map((card) => {
     if (cards.length > 1 && card.id === state.currentId) {
       return 0;
@@ -148,7 +192,7 @@ function showCard(id, flipped) {
 }
 
 function answer(knew) {
-  if (state.view !== "cards" || !state.currentId) {
+  if (state.view !== "cards" || !state.currentId) { // no card when none matches the filters
     return;
   }
   const entry = state.progress[state.currentId] ?? { seen: 0, known: 0, last: null };
@@ -164,7 +208,7 @@ function answer(knew) {
 }
 
 function flip() {
-  if (state.view !== "cards") {
+  if (state.view !== "cards" || !state.currentId) {
     return;
   }
   state.flipped = !state.flipped;
@@ -202,6 +246,20 @@ function renderCard() {
   const card = state.cardsById.get(state.currentId);
   const root = $("card");
   root.replaceChildren();
+  for (const id of ["flip", "again", "knew"]) {
+    $(id).disabled = !card;
+  }
+  if (!card) {
+    $("flip").textContent = "Show answer";
+    const settings = el("button", { type: "button", id: "open-settings", class: "secondary" }, "Open Settings");
+    settings.addEventListener("click", () => {
+      setFromConversation(false);
+      setView("settings");
+    });
+    root.append(el("p", {}, "No cards match your filters."), settings);
+    renderStats();
+    return;
+  }
   const toGloss = state.settings.direction === "rap-to-gloss";
 
   if (toGloss) {
@@ -221,6 +279,10 @@ function renderCard() {
     root.append(toGloss ? glossBlock(card) : rapBlock(card));
     if (toGloss === false) {
       root.append(glossOthers(card));
+    }
+    const tags = [card.cefr_level, ...card.topics].filter(Boolean).join(" · ");
+    if (tags) {
+      root.append(el("p", { class: "tags" }, tags));
     }
     root.append(el("p", { class: "sources" }, `Sources: ${card.sources.join(", ")}`));
   }
@@ -356,6 +418,11 @@ function turnItem(turn, speakers) {
   return item;
 }
 
+// A conversation title with its level, e.g. "Greeting · A1".
+function titleWithLevel(conv) {
+  return conv.cefr_level ? `${conv.title} · ${conv.cefr_level}` : conv.title;
+}
+
 function renderConversation() {
   const conversations = state.data.conversations;
   const picker = $("conv-picker");
@@ -369,12 +436,12 @@ function renderConversation() {
   }
   if (conversations.length > 1) {
     for (const conv of conversations) {
-      const button = el("button", { type: "button", "aria-pressed": String(conv.id === state.conversationId) }, conv.title);
+      const button = el("button", { type: "button", "aria-pressed": String(conv.id === state.conversationId) }, titleWithLevel(conv));
       button.addEventListener("click", () => selectConversation(conv.id));
       picker.append(button, " ");
     }
   } else {
-    picker.append(el("p", { class: "meta" }, conversations[0].title));
+    picker.append(el("p", { class: "meta" }, titleWithLevel(conversations[0])));
   }
   const conv = currentConversation();
   const speakers = [...new Set(conv.turns.map((turn) => turn.speaker))];
@@ -435,7 +502,7 @@ function renderAbout() {
 // ---------- settings ----------
 
 function renderSettings() {
-  const { theme, direction, languages } = state.settings;
+  const { theme, direction, languages, excludedLevels, excludedTopics } = state.settings;
   for (const input of document.querySelectorAll('input[name="theme"]')) {
     input.checked = input.value === theme;
   }
@@ -446,6 +513,47 @@ function renderSettings() {
     input.checked = languages.includes(input.value);
     input.disabled = input.checked && languages.length === 1; // the last one stays on
   }
+  for (const input of document.querySelectorAll('input[name="level"]')) {
+    input.checked = !excludedLevels.includes(input.value);
+  }
+  for (const input of document.querySelectorAll('input[name="topic"]')) {
+    input.checked = !excludedTopics.includes(input.value);
+  }
+  const matching = state.data.cards.filter(cardMatches).length;
+  $("match-count").textContent = `${matching} of ${state.data.cards.length} cards match`;
+}
+
+// One checkbox per value in `known`, labelled with the number of cards it holds.
+// A change stores the unchecked values, in the order of `known`.
+function buildFilterOptions(groupId, name, known, labelOf, countOf) {
+  const group = $(groupId);
+  for (const value of known) {
+    const input = el("input", { type: "checkbox", name, value });
+    input.addEventListener("change", () => {
+      const field = name === "level" ? "excludedLevels" : "excludedTopics";
+      state.settings[field] = known.filter((v) => (v === value ? !input.checked : state.settings[field].includes(v)));
+      changeFilters();
+    });
+    group.append(el("label", {}, input, ` ${labelOf(value)} (${countOf(value)})`));
+  }
+}
+
+function buildFilterGroups() {
+  const cards = state.data.cards;
+  buildFilterOptions(
+    "level-options",
+    "level",
+    LEVELS,
+    (level) => level,
+    (level) => cards.filter((card) => card.cefr_level === level).length,
+  );
+  buildFilterOptions(
+    "topic-options",
+    "topic",
+    knownTopics(),
+    (topic) => (topic === NO_TOPIC ? "No topic" : topic),
+    (topic) => cards.filter((card) => (topic === NO_TOPIC ? card.topics.length === 0 : card.topics.includes(topic))).length,
+  );
 }
 
 // The language checkboxes come from LANGUAGES, the one list of glosses.
@@ -471,9 +579,24 @@ function changeSettings() {
   saveSettings();
   applyTheme();
   renderSettings();
-  if (state.currentId) {
+  redrawCard();
+}
+
+// Redraw the card, or the empty message; there is nothing to draw without cards.
+function redrawCard() {
+  if (state.data.cards.length > 0) {
     renderCard();
   }
+}
+
+// A filter changed: when the card on screen no longer matches (or there was none), pick another.
+function changeFilters() {
+  const current = state.cardsById.get(state.currentId);
+  if (!current || !cardMatches(current)) {
+    state.currentId = pickNext();
+    state.flipped = false;
+  }
+  changeSettings();
 }
 
 function toggleDirection() {
@@ -487,9 +610,7 @@ function resetProgress() {
   if (window.confirm("Forget which cards you have seen?")) {
     state.progress = {};
     saveProgress();
-    if (state.currentId) {
-      renderCard();
-    }
+    redrawCard();
   }
 }
 
@@ -567,6 +688,7 @@ function wire() {
     });
   }
   buildLanguageOptions();
+  buildFilterGroups();
   $("reset").addEventListener("click", resetProgress);
   $("conv-next").addEventListener("click", nextTurn);
   $("conv-restart").addEventListener("click", () => selectConversation(state.conversationId));
@@ -613,6 +735,7 @@ async function start() {
   for (const sentence of state.data.sentences) {
     state.sentencesById.set(sentence.id, sentence);
   }
+  resolveFilters();
   status.hidden = true;
   wire();
   if (state.data.cards.length > 0) {

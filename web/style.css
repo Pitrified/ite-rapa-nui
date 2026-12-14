@@ -206,6 +206,7 @@ main {
 }
 
 .card .others,
+.card .tags,
 .card .sources {
   margin: 0;
   color: var(--muted);
@@ -315,6 +316,12 @@ main {
   gap: 0.6rem;
   align-items: center;
   min-height: 2.75rem;
+}
+
+#view-settings .filter-options {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
 }
 
 #view-settings input {

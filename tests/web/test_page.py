@@ -10,10 +10,12 @@ from collections.abc import Iterator
 from functools import partial
 from http.server import SimpleHTTPRequestHandler
 from http.server import ThreadingHTTPServer
+import json
 from pathlib import Path
 import threading
 
 from playwright.sync_api import Browser
+from playwright.sync_api import Locator
 from playwright.sync_api import Page
 from playwright.sync_api import Playwright
 from playwright.sync_api import expect
@@ -23,6 +25,9 @@ import pytest
 WEB_FOL = Path(__file__).resolve().parents[2] / "web"
 SETTINGS_KEY = "ite-rapa-nui:settings:v1"
 PROGRESS_KEY = "ite-rapa-nui:progress:v1"
+LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
+NO_TOPIC = ""  # the value of the "No topic" checkbox and its entry in the stored list
+EMPTY_MESSAGE = "No cards match your filters."
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -68,6 +73,27 @@ def page(browser: Browser, base_url: str) -> Iterator[Page]:
     expect(tab.locator("#view-cards")).to_be_visible()
     yield tab
     context.close()
+
+
+def built_data() -> dict:
+    """Return the built lexicon the page loads."""
+    return json.loads((WEB_FOL / "data" / "lexicon.json").read_text(encoding="utf-8"))
+
+
+def data_topics() -> list[str]:
+    """Return the topics in the built data, sorted, then the no-topic entry."""
+    topics = {topic for card in built_data()["cards"] for topic in card["topics"]}
+    return [*sorted(topics), NO_TOPIC]
+
+
+def level_box(page: Page, level: str) -> Locator:
+    """Return the checkbox of a level in Settings."""
+    return page.locator(f'input[name="level"][value="{level}"]')
+
+
+def topic_box(page: Page, topic: str) -> Locator:
+    """Return the checkbox of a topic in Settings (``NO_TOPIC`` for "No topic")."""
+    return page.locator(f'input[name="topic"][value="{topic}"]')
 
 
 def open_word_from_conversation(page: Page) -> None:
@@ -333,6 +359,8 @@ def test_bad_stored_settings_fall_back_per_field(
         "theme": theme,
         "direction": direction,
         "languages": languages,
+        "excludedLevels": [],
+        "excludedTopics": [],
     }
     assert current_theme(page) == (None if theme == "system" else theme)
 
@@ -361,3 +389,195 @@ def test_theme_colors_follow_system_unless_chosen(
     tab.locator('input[name="theme"][value="dark"]').check()
     assert tab.evaluate(read_bg) == "rgb(20, 24, 27)"
     context.close()
+
+
+def test_settings_list_every_level_and_topic_with_counts(page: Page) -> None:
+    """All six levels and every topic of the data are listed, with their card counts."""
+    cards = built_data()["cards"]
+    open_settings(page)
+    for level in LEVELS:
+        count = sum(card["cefr_level"] == level for card in cards)
+        expect(level_box(page, level)).to_be_checked()
+        expect(
+            page.locator("#level-options label").nth(LEVELS.index(level))
+        ).to_have_text(f"{level} ({count})")
+    topics = data_topics()
+    expect(page.locator('input[name="topic"]')).to_have_count(len(topics))
+    for index, topic in enumerate(topics):
+        if topic == NO_TOPIC:
+            label, count = "No topic", sum(not card["topics"] for card in cards)
+        else:
+            label, count = topic, sum(topic in card["topics"] for card in cards)
+        expect(topic_box(page, topic)).to_be_checked()
+        expect(page.locator("#topic-options label").nth(index)).to_have_text(
+            f"{label} ({count})"
+        )
+    expect(page.locator("#match-count")).to_have_text(
+        f"{len(cards)} of {len(cards)} cards match"
+    )
+
+
+def test_unchecking_a1_leaves_only_the_a2_card(page: Page) -> None:
+    """With A1 off, the drill keeps showing the one A2 card."""
+    cards = built_data()["cards"]
+    a2_cards = [card for card in cards if card["cefr_level"] == "A2"]
+    assert len(a2_cards) == 1
+    open_settings(page)
+    level_box(page, "A1").uncheck()
+    expect(page.locator("#match-count")).to_have_text(f"1 of {len(cards)} cards match")
+    page.locator('.tab[data-view="cards"]').click()
+    for _ in range(4):
+        assert page.evaluate("state.currentId") == a2_cards[0]["id"]
+        page.locator("#knew").click()
+    assert page.evaluate("state.currentId") == a2_cards[0]["id"]
+    page.locator("#flip").click()
+    expect(page.locator("#card .lead").first).to_have_text("breathe")
+
+
+def test_no_level_selected_shows_the_empty_message(page: Page) -> None:
+    """With every level off the card area says so, and its button opens Settings."""
+    open_settings(page)
+    for level in LEVELS:
+        level_box(page, level).uncheck()
+    expect(page.locator("#match-count")).to_contain_text("0 of ")
+    page.locator('.tab[data-view="cards"]').click()
+    expect(page.locator("#card")).to_contain_text(EMPTY_MESSAGE)
+    assert page.evaluate("state.currentId") is None
+    for button in ("#flip", "#again", "#knew"):
+        expect(page.locator(button)).to_be_disabled()
+    page.keyboard.press("Space")
+    page.keyboard.press("ArrowRight")
+    assert page.evaluate("state.flipped") is False
+    assert page.evaluate("state.progress") == {}
+    page.locator("#open-settings").click()
+    expect(page.locator("#view-settings")).to_be_visible()
+    level_box(page, "A1").check()
+    page.locator('.tab[data-view="cards"]').click()
+    expect(page.locator("#card")).not_to_contain_text(EMPTY_MESSAGE)
+    expect(page.locator("#flip")).to_be_enabled()
+    assert page.evaluate("state.cardsById.get(state.currentId).cefr_level") == "A1"
+
+
+def test_topic_filter_narrows_the_count_and_the_drill(page: Page) -> None:
+    """With "numbers" and "No topic" off, only cards of other topics are drilled."""
+    cards = built_data()["cards"]
+    expected = [
+        card for card in cards if card["topics"] and set(card["topics"]) - {"numbers"}
+    ]
+    open_settings(page)
+    topic_box(page, "numbers").uncheck()
+    topic_box(page, NO_TOPIC).uncheck()
+    expect(page.locator("#match-count")).to_have_text(
+        f"{len(expected)} of {len(cards)} cards match"
+    )
+    page.locator('.tab[data-view="cards"]').click()
+    allowed = {card["id"] for card in expected}
+    for _ in range(12):
+        assert page.evaluate("state.currentId") in allowed
+        page.locator("#knew").click()
+
+
+def test_filters_survive_reload(page: Page) -> None:
+    """The unchecked level and topics stay unchecked after a reload."""
+    open_settings(page)
+    level_box(page, "A2").uncheck()
+    topic_box(page, "animals").uncheck()
+    topic_box(page, NO_TOPIC).uncheck()
+    stored = page.evaluate(f"JSON.parse(localStorage.getItem('{SETTINGS_KEY}'))")
+    assert stored["excludedLevels"] == ["A2"]
+    assert stored["excludedTopics"] == ["animals", NO_TOPIC]
+    page.reload()
+    assert page.evaluate("state.settings.excludedLevels") == ["A2"]
+    assert page.evaluate("state.settings.excludedTopics") == ["animals", NO_TOPIC]
+    open_settings(page)
+    expect(level_box(page, "A2")).not_to_be_checked()
+    expect(level_box(page, "A1")).to_be_checked()
+    expect(topic_box(page, "animals")).not_to_be_checked()
+    expect(topic_box(page, NO_TOPIC)).not_to_be_checked()
+    expect(topic_box(page, "food")).to_be_checked()
+
+
+@pytest.mark.parametrize(
+    ("stored", "excluded_levels", "excluded_topics"),
+    [
+        (
+            '{"excludedLevels":["A2","Z9",3],"excludedTopics":["food","gone",""]}',
+            ["A2"],
+            ["food", ""],
+        ),
+        ('{"excludedLevels": ["C2", "A1"], "excludedTopics": []}', ["A1", "C2"], []),
+        ('{"excludedLevels": "A1", "excludedTopics": null}', [], []),
+        # the first filter fields, which list what was on, are ignored
+        ('{"levels": ["A1"], "topics": ["food"]}', [], []),
+    ],
+)
+def test_stored_unknown_filters_are_dropped(
+    page: Page,
+    stored: str,
+    excluded_levels: list[str],
+    excluded_topics: list[str],
+) -> None:
+    """An unknown stored level or topic is dropped; a bad list means nothing is off."""
+    page.evaluate(f"localStorage.setItem('{SETTINGS_KEY}', {stored!r})")
+    page.reload()
+    expect(page.locator("#view-cards")).to_be_visible()
+    assert page.evaluate("state.settings.excludedLevels") == excluded_levels
+    assert page.evaluate("state.settings.excludedTopics") == excluded_topics
+
+
+def test_topic_missing_from_the_stored_exclusions_stays_on(page: Page) -> None:
+    """A topic the stored list does not mention is on, as a later topic would be."""
+    cards = built_data()["cards"]
+    stored = json.dumps({"excludedTopics": ["animals"]})
+    page.evaluate(
+        "([key, value]) => localStorage.setItem(key, value)", [SETTINGS_KEY, stored]
+    )
+    page.reload()
+    open_settings(page)
+    expect(topic_box(page, "animals")).not_to_be_checked()
+    for topic in data_topics():
+        if topic != "animals":
+            expect(topic_box(page, topic)).to_be_checked()
+    matching = [
+        card
+        for card in cards
+        if not card["topics"] or set(card["topics"]) - {"animals"}
+    ]
+    expect(page.locator("#match-count")).to_have_text(
+        f"{len(matching)} of {len(cards)} cards match"
+    )
+
+
+def test_conversation_word_opens_its_card_under_a_filter_that_excludes_it(
+    page: Page,
+) -> None:
+    """The user asked for that card, so filters do not hide it; answering it does."""
+    open_settings(page)
+    for level in LEVELS:
+        level_box(page, level).uncheck()
+    open_word_from_conversation(page)
+    expect(page.locator("#card")).not_to_contain_text(EMPTY_MESSAGE)
+    expect(page.locator("#card [lang='rap']").first).to_be_visible()
+    page.locator("#knew").click()
+    expect(page.locator("#card")).to_contain_text(EMPTY_MESSAGE)
+    expect(page.locator("#back-row")).to_be_hidden()
+
+
+def test_card_shows_level_and_topics_on_the_answer(page: Page) -> None:
+    """The level and topics appear with the answer, not on the prompt."""
+    expect(page.locator("#card .tags")).to_have_count(0)
+    page.locator("#flip").click()
+    expected = page.evaluate(
+        "[state.cardsById.get(state.currentId).cefr_level,"
+        " ...state.cardsById.get(state.currentId).topics].join(' · ')"
+    )
+    expect(page.locator("#card .tags")).to_have_text(expected)
+
+
+def test_conversation_shows_its_level_next_to_the_title(page: Page) -> None:
+    """The conversation title carries the level of the conversation."""
+    conv = built_data()["conversations"][0]
+    page.locator('.tab[data-view="conversation"]').click()
+    expect(page.locator("#conv-picker")).to_have_text(
+        f"{conv['title']} · {conv['cefr_level']}"
+    )
