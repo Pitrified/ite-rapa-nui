@@ -56,4 +56,5 @@ ite-rapa-nui/
 - [Data model](guides/data_model.md) - The language data tables, ids, provenance and the data check
 - [Web page](guides/web_page.md) - Build the lexicon JSON and open the static flashcard page
 - [Webapp setup](guides/webapp_setup.md) - Run and extend the webapp
+- [Continuous integration](guides/ci.md) - What the GitHub Actions workflows run
 - [Contributing](contributing.md) - How to contribute to this project

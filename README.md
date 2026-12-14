@@ -1,5 +1,7 @@
 # ʻite
 
+[![CI](https://github.com/Pitrified/ite-rapa-nui/actions/workflows/ci.yml/badge.svg)](https://github.com/Pitrified/ite-rapa-nui/actions/workflows/ci.yml)
+
 ʻite is Rapa Nui for "to know, to recognize, to see".
 This repo is for learning very basic Rapa Nui, with something a little more interactive than a word list.
 Today it holds a Python package, `ite_rapa_nui`, a small FastAPI webapp, a first slice of Rapa Nui data in `data/` and a static flashcard page in `web/`.
