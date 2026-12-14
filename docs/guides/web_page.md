@@ -28,7 +28,7 @@ The page fetches its data, so it does not work when `index.html` is opened from 
 
 ## Version
 
-The footer shows the version and the deploy, as `v0.4.0 · abc1234`.
+The footer shows the version and the deploy, as `v0.4.1 · abc1234`.
 The version is `pyproject.toml`'s, which `make build` writes into the JSON as `app_version`; a test fails when the committed JSON carries an older one.
 Bump the minor for each feature that changes the page and the patch for a fix, then run `make build`.
 The commit comes from `build.json`, which only the Pages deploy writes (never committed) and the page fetches past the cache; a local copy shows `local`.
@@ -59,11 +59,12 @@ The repo's Pages source is set to "GitHub Actions" in its settings.
 
 ## The page
 
-- Cards: one card at a time, in either direction (Rapa Nui to English and Spanish, or back).
+- Cards: one card at a time, in either direction (Rapa Nui to English and Spanish, or back; the direction is set in Settings).
+  Tapping the card shows the answer and tapping it again hides it; the card is a button for the keyboard and screen readers (`role="button"`, `aria-expanded`), and Enter or Space flips it.
   The answer shows the lead gloss in each language with the other glosses beside it, then the level and topics of the card as small muted text (for example `A1 · numbers`).
   They are on the answer side only, so a topic never gives the prompt away.
-  "Again" and "Knew it" record the answer, and the next card favors cards not yet seen and cards answered "again".
-  Space flips the card, the left arrow answers "again" and the right arrow answers "knew it".
+  "Show again" and "Knew it" record the answer, and the next card favors cards not yet seen and cards answered "show again".
+  The left arrow answers "show again" and the right arrow answers "knew it".
 - Conversation: one line at a time, the Rapa Nui first.
   The level of the conversation is shown after its title (for example `Greeting · A1`).
   Tapping a line shows its translation, tapping a word opens its card.
@@ -80,7 +81,7 @@ It lives in the browser only and may be lost; "Reset my progress" in Settings cl
 
 ## Settings
 
-The Settings tab is the last of the four.
+Cards and Conversation are the tabs at the top; Sources and Settings are the tabs at the bottom of the page, below the card.
 Its choices are stored in `localStorage` under `ite-rapa-nui:settings:v1`, apart from the progress key, so resetting progress keeps them.
 The controls are native radio buttons and checkboxes with labels.
 
@@ -90,7 +91,7 @@ The controls are native radio buttons and checkboxes with labels.
   `color-scheme` is set with each palette so form controls match.
   A small inline script in the `<head>` of `web/index.html`, before the stylesheet, sets `data-theme` from the stored value, so the page does not flash the wrong theme.
 - Card direction: Rapa Nui to the glosses, or the glosses to Rapa Nui.
-  The toggle on the cards writes the same setting as the radio buttons, and it is kept across reloads.
+  It is kept across reloads.
 - Glosses to show: English and Spanish.
   A language switched off disappears from the card answer and from the prompt of the glosses-to-Rapa Nui direction, which then shows the languages left on.
   At least one language stays on: the last checked box is disabled.
@@ -108,7 +109,7 @@ The filters work like this:
 - A card matches when its level is selected and it has a selected topic, or it has no topic and "No topic" is selected.
 - A card with a null level is a hidden bucket that always matches; no card has one today.
 - The drill picks only matching cards.
-  With none, the card area says "No cards match your filters." with a button that opens Settings, and the flip and answer buttons and keys do nothing.
+  With none, the card area says "No cards match your filters." with a button that opens Settings, and the card does not flip and the answer buttons and keys do nothing.
 - Changing a filter picks a new card when the one on screen no longer matches.
 - A card opened from a word of the conversation ignores the filters, since the user asked for that card; the next card after answering it does not.
 - The settings store what is switched off: `excludedLevels` and `excludedTopics` in the settings key.

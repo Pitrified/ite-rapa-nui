@@ -246,11 +246,21 @@ function renderCard() {
   const card = state.cardsById.get(state.currentId);
   const root = $("card");
   root.replaceChildren();
-  for (const id of ["flip", "again", "knew"]) {
+  for (const id of ["again", "knew"]) {
     $(id).disabled = !card;
   }
+  // The card itself flips: a button while there is a card, plain text around the empty message.
+  root.classList.toggle("flippable", Boolean(card));
+  if (card) {
+    root.setAttribute("role", "button");
+    root.setAttribute("tabindex", "0");
+    root.setAttribute("aria-expanded", String(state.flipped));
+  } else {
+    root.removeAttribute("role");
+    root.removeAttribute("tabindex");
+    root.removeAttribute("aria-expanded");
+  }
   if (!card) {
-    $("flip").textContent = "Show answer";
     const settings = el("button", { type: "button", id: "open-settings", class: "secondary" }, "Open Settings");
     settings.addEventListener("click", () => {
       setFromConversation(false);
@@ -285,12 +295,13 @@ function renderCard() {
       root.append(el("p", { class: "tags" }, tags));
     }
     root.append(el("p", { class: "sources" }, `Sources: ${card.sources.join(", ")}`));
+  } else {
+    root.append(el("p", { class: "tap-hint" }, "Tap to see the answer"));
   }
   if (card.origin === "ai_generated") {
     root.append(el("span", { class: "badge" }, "AI generated"));
   }
 
-  $("flip").textContent = state.flipped ? "Hide answer" : "Show answer";
   renderStats();
 }
 
@@ -321,9 +332,6 @@ function renderStats() {
   const seen = entries.filter((entry) => entry && entry.seen > 0).length;
   const known = entries.filter((entry) => entry && entry.last === "knew").length;
   $("stats").textContent = `Seen ${seen} of ${cards.length} cards, ${known} marked "knew it" last time`;
-  const names = shownLanguages().map(([, label]) => label).join(" / ");
-  $("direction").textContent =
-    state.settings.direction === "rap-to-gloss" ? `Rapa Nui to ${names}` : `${names} to Rapa Nui`;
 }
 
 // ---------- conversation ----------
@@ -599,13 +607,6 @@ function changeFilters() {
   changeSettings();
 }
 
-function toggleDirection() {
-  const [first, second] = DIRECTIONS;
-  state.settings.direction = state.settings.direction === first ? second : first;
-  state.flipped = false;
-  changeSettings();
-}
-
 function resetProgress() {
   if (window.confirm("Forget which cards you have seen?")) {
     state.progress = {};
@@ -670,10 +671,19 @@ function wire() {
   }
   $("back-to-conv").addEventListener("click", backToConversation);
   window.addEventListener("popstate", onPopState);
-  $("flip").addEventListener("click", flip);
+  $("card").addEventListener("click", (event) => {
+    if (!event.target.closest("button")) { // the empty message's Open Settings button
+      flip();
+    }
+  });
+  $("card").addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && event.target === $("card")) {
+      event.preventDefault();
+      flip();
+    }
+  });
   $("again").addEventListener("click", () => answer(false));
   $("knew").addEventListener("click", () => answer(true));
-  $("direction").addEventListener("click", toggleDirection);
   for (const input of document.querySelectorAll('input[name="theme"]')) {
     input.addEventListener("change", () => {
       state.settings.theme = input.value;

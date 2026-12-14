@@ -235,14 +235,13 @@ def test_system_theme_leaves_no_data_theme(page: Page) -> None:
 
 def test_turning_off_english_hides_english_glosses(page: Page) -> None:
     """With English off, a flipped card shows the Spanish gloss only."""
-    page.locator("#flip").click()
+    page.locator("#card").click()
     expect(page.locator('#card p[lang="en"]').first).to_be_visible()
     open_settings(page)
     page.locator('input[name="lang"][value="en"]').uncheck()
     page.locator('.tab[data-view="cards"]').click()
     expect(page.locator('#card p[lang="en"]')).to_have_count(0)
     expect(page.locator('#card p[lang="es"]').first).to_be_visible()
-    expect(page.locator("#direction")).to_have_text("Rapa Nui to Español")
 
 
 def test_turning_off_english_hides_it_in_the_gloss_prompt(page: Page) -> None:
@@ -269,29 +268,50 @@ def test_last_language_cannot_be_turned_off(page: Page) -> None:
 
 
 def test_direction_survives_reload(page: Page) -> None:
-    """The direction toggle on the cards writes the setting, and a reload keeps it."""
-    page.locator("#direction").click()
+    """The Settings direction writes the setting, and a reload keeps it."""
+    open_settings(page)
+    page.locator('input[name="direction"][value="gloss-to-rap"]').check()
     assert page.evaluate("state.settings.direction") == "gloss-to-rap"
     page.reload()
     assert page.evaluate("state.settings.direction") == "gloss-to-rap"
-    expect(page.locator("#direction")).to_have_text("English / Español to Rapa Nui")
+    expect(page.locator('#card .prompt[lang="en"]')).to_have_count(1)
     open_settings(page)
     expect(
         page.locator('input[name="direction"][value="gloss-to-rap"]')
     ).to_be_checked()
 
 
-def test_direction_radio_and_toggle_agree(page: Page) -> None:
-    """The Settings radio drives the cards toggle and the other way round."""
-    open_settings(page)
-    page.locator('input[name="direction"][value="gloss-to-rap"]').check()
-    page.locator('.tab[data-view="cards"]').click()
-    expect(page.locator("#direction")).to_have_text("English / Español to Rapa Nui")
-    page.locator("#direction").click()
-    open_settings(page)
-    expect(
-        page.locator('input[name="direction"][value="rap-to-gloss"]')
-    ).to_be_checked()
+def test_tapping_the_card_shows_and_hides_the_answer(page: Page) -> None:
+    """The card is the flip control: a tap shows the answer, a second tap hides it."""
+    card = page.locator("#card")
+    expect(page.locator("#flip")).to_have_count(0)
+    expect(card).to_have_attribute("aria-expanded", "false")
+    expect(card.locator(".tap-hint")).to_be_visible()
+    card.click()
+    assert page.evaluate("state.flipped") is True
+    expect(card).to_have_attribute("aria-expanded", "true")
+    expect(card.locator(".answer")).to_be_visible()
+    card.click()
+    assert page.evaluate("state.flipped") is False
+    card.focus()
+    page.keyboard.press("Enter")
+    assert page.evaluate("state.flipped") is True
+
+
+def test_answer_buttons_and_bottom_tabs(page: Page) -> None:
+    """Buttons read "Show again", "Knew it"; Sources and Settings go below."""
+    expect(page.locator("#again")).to_have_text("Show again")
+    expect(page.locator("#knew")).to_have_text("Knew it")
+    expect(page.locator("#direction")).to_have_count(0)
+    expect(page.locator("header .tab")).to_have_count(2)
+    card_box = page.locator("#card").bounding_box()
+    sources_box = page.locator('.tab[data-view="about"]').bounding_box()
+    assert card_box is not None
+    assert sources_box is not None
+    assert sources_box["y"] > card_box["y"] + card_box["height"]
+    page.locator('.tab[data-view="about"]').click()
+    expect(page.locator("#view-about")).to_be_visible()
+    expect(page.locator('.tab[data-view="settings"]')).to_be_visible()
 
 
 def test_reset_clears_progress(page: Page) -> None:
@@ -442,7 +462,8 @@ def test_no_level_selected_shows_the_empty_message(page: Page) -> None:
     page.locator('.tab[data-view="cards"]').click()
     expect(page.locator("#card")).to_contain_text(EMPTY_MESSAGE)
     assert page.evaluate("state.currentId") is None
-    for button in ("#flip", "#again", "#knew"):
+    expect(page.locator("#card")).not_to_have_attribute("role", "button")
+    for button in ("#again", "#knew"):
         expect(page.locator(button)).to_be_disabled()
     page.keyboard.press("Space")
     page.keyboard.press("ArrowRight")
@@ -453,7 +474,7 @@ def test_no_level_selected_shows_the_empty_message(page: Page) -> None:
     level_box(page, "A1").check()
     page.locator('.tab[data-view="cards"]').click()
     expect(page.locator("#card")).not_to_contain_text(EMPTY_MESSAGE)
-    expect(page.locator("#flip")).to_be_enabled()
+    expect(page.locator("#knew")).to_be_enabled()
     assert page.evaluate("state.cardsById.get(state.currentId).cefr_level") == "A1"
 
 
@@ -565,7 +586,7 @@ def test_conversation_word_opens_its_card_under_a_filter_that_excludes_it(
 def test_card_shows_level_and_topics_on_the_answer(page: Page) -> None:
     """The level and topics appear with the answer, not on the prompt."""
     expect(page.locator("#card .tags")).to_have_count(0)
-    page.locator("#flip").click()
+    page.locator("#card").click()
     expected = page.evaluate(
         "[state.cardsById.get(state.currentId).cefr_level,"
         " ...state.cardsById.get(state.currentId).topics].join(' · ')"
