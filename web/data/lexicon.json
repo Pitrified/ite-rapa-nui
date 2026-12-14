@@ -131,6 +131,32 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "rainbow",
+     "others": []
+    },
+    "es": {
+     "lead": "arcoíris",
+     "others": []
+    }
+   },
+   "id": "0965a1bb59327f8d",
+   "ipa": null,
+   "lemma_id": "dfbc38a09c3a11c0",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hanuanua mea",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -154,6 +180,32 @@
    "text": "hoa",
    "topics": [
     "people"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "seed",
+     "others": []
+    },
+    "es": {
+     "lead": "semilla",
+     "others": []
+    }
+   },
+   "id": "0b206d47deaddfcd",
+   "ipa": null,
+   "lemma_id": "2e194b9d4afaf8ad",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "karu",
+   "topics": [
+    "plants"
    ]
   },
   {
@@ -364,6 +416,31 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "grass",
+     "others": []
+    },
+    "es": {
+     "lead": "hierba",
+     "others": []
+    }
+   },
+   "id": "1a17e258319bba10",
+   "ipa": null,
+   "lemma_id": "0fb06cc8a15d750a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "mouku",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -419,6 +496,62 @@
    ]
   },
   {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "stone platform",
+     "others": [
+      "ahu"
+     ]
+    },
+    "es": {
+     "lead": "plataforma de piedra",
+     "others": [
+      "ahu"
+     ]
+    }
+   },
+   "id": "22b97239815d858a",
+   "ipa": "/ˈa.hu/",
+   "lemma_id": "895a001f7a364ff7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ahu",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "insect",
+     "others": []
+    },
+    "es": {
+     "lead": "insecto",
+     "others": []
+    }
+   },
+   "id": "23c81edeabbccc7a",
+   "ipa": "/ˈma.nu/",
+   "lemma_id": "26cd5d5d7be3b988",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "manu",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -441,6 +574,35 @@
    ],
    "text": "mataʻu",
    "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "language",
+     "others": []
+    },
+    "es": {
+     "lead": "idioma",
+     "others": [
+      "lengua"
+     ]
+    }
+   },
+   "id": "27fdfaa019e387ad",
+   "ipa": null,
+   "lemma_id": "25994a7a911583b7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻarero",
+   "topics": [
+    "communication"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -496,6 +658,33 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "cat",
+     "others": []
+    },
+    "es": {
+     "lead": "gato",
+     "others": []
+    }
+   },
+   "id": "29ee959eccaf65dd",
+   "ipa": null,
+   "lemma_id": "e1d39bb387d0fa73",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kurī",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -519,6 +708,31 @@
    "text": "haʻiŋa",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "chicken coop",
+     "others": []
+    },
+    "es": {
+     "lead": "gallinero",
+     "others": []
+    }
+   },
+   "id": "305355cffe51a3f1",
+   "ipa": "/ˈha.ɾe ˈmo.a/",
+   "lemma_id": "0c7ded27c1e7b4e8",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hare moa",
+   "topics": [
+    "objects"
    ]
   },
   {
@@ -702,6 +916,31 @@
    "topics": []
   },
   {
+   "cefr_level": "C2",
+   "glosses": {
+    "en": {
+     "lead": "astronomers' stone house",
+     "others": []
+    },
+    "es": {
+     "lead": "casa de piedra de astrónomos",
+     "others": []
+    }
+   },
+   "id": "3b32930efe868696",
+   "ipa": null,
+   "lemma_id": "db9c75c8ca9286d9",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "tupa",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -730,6 +969,30 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "dry",
+     "others": []
+    },
+    "es": {
+     "lead": "seco",
+     "others": []
+    }
+   },
+   "id": "3ca99e2c19674972",
+   "ipa": null,
+   "lemma_id": "9466dd7009fbb21c",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "paka",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -752,6 +1015,34 @@
    "text": "matuʻa vahine",
    "topics": [
     "people"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "fruit",
+     "others": []
+    },
+    "es": {
+     "lead": "fruto",
+     "others": [
+      "fruta"
+     ]
+    }
+   },
+   "id": "3cd4117de5acc1cb",
+   "ipa": null,
+   "lemma_id": "d7dee6a0e5b39ca4",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "hua",
+   "topics": [
+    "plants"
    ]
   },
   {
@@ -785,6 +1076,57 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "liver",
+     "others": []
+    },
+    "es": {
+     "lead": "hígado",
+     "others": []
+    }
+   },
+   "id": "3ec274efaf7fb9f5",
+   "ipa": null,
+   "lemma_id": "7984093ebf12b17e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻate",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "round stone house",
+     "others": []
+    },
+    "es": {
+     "lead": "casa redonda de piedra",
+     "others": []
+    }
+   },
+   "id": "3f6030b7284c512d",
+   "ipa": "/ˈha.ɾe ˈʔo.ka/",
+   "lemma_id": "372d064f86755105",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hare ʻoka",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "far",
      "others": []
     },
@@ -804,6 +1146,32 @@
    ],
    "text": "roa",
    "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "root",
+     "others": []
+    },
+    "es": {
+     "lead": "raíz",
+     "others": []
+    }
+   },
+   "id": "4020fd34349f795a",
+   "ipa": "/ˈa.ka/",
+   "lemma_id": "e1f8da354639a486",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "aka",
+   "topics": [
+    "plants"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -880,6 +1248,31 @@
    ],
    "text": "o",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "toromiro tree",
+     "others": []
+    },
+    "es": {
+     "lead": "árbol toromiro",
+     "others": []
+    }
+   },
+   "id": "43f6229d72f3c586",
+   "ipa": null,
+   "lemma_id": "a9dbc17d45f8d5d7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "toromiro",
+   "topics": [
+    "plants"
+   ]
   },
   {
    "cefr_level": "B2",
@@ -1014,6 +1407,32 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "testicle",
+     "others": []
+    },
+    "es": {
+     "lead": "testículo",
+     "others": []
+    }
+   },
+   "id": "4c95f4f2b410cbed",
+   "ipa": null,
+   "lemma_id": "d7dee6a0e5b39ca4",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "hua",
+   "topics": [
+    "body"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1058,6 +1477,31 @@
    ],
    "text": "raua",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "lobster",
+     "others": []
+    },
+    "es": {
+     "lead": "langosta",
+     "others": []
+    }
+   },
+   "id": "4e1482fe0c229c94",
+   "ipa": null,
+   "lemma_id": "22b0f532254d36f4",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ura",
+   "topics": [
+    "animals"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -1194,6 +1638,32 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "octopus",
+     "others": []
+    },
+    "es": {
+     "lead": "pulpo",
+     "others": []
+    }
+   },
+   "id": "53490a5ab121e6c0",
+   "ipa": "/ˈhe.ke/",
+   "lemma_id": "97f92d5624229ac6",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "heke",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "leg",
      "others": []
     },
@@ -1242,6 +1712,32 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "mushroom",
+     "others": []
+    },
+    "es": {
+     "lead": "hongo",
+     "others": []
+    }
+   },
+   "id": "5b296df38f1e9148",
+   "ipa": null,
+   "lemma_id": "8c2fe00b877d6de5",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hatatiri",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -1264,6 +1760,32 @@
    ],
    "text": "hāhine",
    "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "land",
+     "others": []
+    },
+    "es": {
+     "lead": "tierra",
+     "others": []
+    }
+   },
+   "id": "5d7b4e00206a6fbb",
+   "ipa": "/he.ˈnu.a/",
+   "lemma_id": "4571d3e286fc9a81",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "henua",
+   "topics": [
+    "nature"
+   ]
   },
   {
    "cefr_level": "C1",
@@ -1371,6 +1893,34 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "affection",
+     "others": []
+    },
+    "es": {
+     "lead": "cariño",
+     "others": [
+      "afecto"
+     ]
+    }
+   },
+   "id": "6390fced4b9e9b10",
+   "ipa": null,
+   "lemma_id": "7984093ebf12b17e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻate",
+   "topics": [
+    "emotions"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1393,6 +1943,33 @@
    "text": "oho",
    "topics": [
     "movement"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "dog",
+     "others": []
+    },
+    "es": {
+     "lead": "perro",
+     "others": []
+    }
+   },
+   "id": "648a20181d32f68f",
+   "ipa": null,
+   "lemma_id": "e21055e535f4f8cc",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "paiheŋa",
+   "topics": [
+    "animals"
    ]
   },
   {
@@ -1578,6 +2155,32 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "egg",
+     "others": []
+    },
+    "es": {
+     "lead": "huevo",
+     "others": []
+    }
+   },
+   "id": "6eb98323d341b68a",
+   "ipa": null,
+   "lemma_id": "788e1dd524543e7f",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mamari",
+   "topics": [
+    "food"
+   ]
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -1602,6 +2205,35 @@
    "text": "kiri",
    "topics": [
     "plants"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "boat",
+     "others": []
+    },
+    "es": {
+     "lead": "embarcación",
+     "others": [
+      "bote"
+     ]
+    }
+   },
+   "id": "7097604b9f7e93e3",
+   "ipa": null,
+   "lemma_id": "d526e91be1ede0ab",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "miro",
+   "topics": [
+    "objects"
    ]
   },
   {
@@ -1704,6 +2336,37 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "island",
+     "others": [
+      "islet"
+     ]
+    },
+    "es": {
+     "lead": "islote",
+     "others": [
+      "isla"
+     ]
+    }
+   },
+   "id": "752d276cafb79a34",
+   "ipa": null,
+   "lemma_id": "639a922767df9d2e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "motu",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1734,6 +2397,33 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "animal",
+     "others": []
+    },
+    "es": {
+     "lead": "animal",
+     "others": []
+    }
+   },
+   "id": "7670b248cc812fed",
+   "ipa": "/ˈma.nu/",
+   "lemma_id": "26cd5d5d7be3b988",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "manu",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "tomorrow",
      "others": []
     },
@@ -1754,6 +2444,32 @@
    "text": "āpō",
    "topics": [
     "time"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "sand",
+     "others": []
+    },
+    "es": {
+     "lead": "arena",
+     "others": []
+    }
+   },
+   "id": "78746713547083bc",
+   "ipa": null,
+   "lemma_id": "f0125ff647a38852",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻone",
+   "topics": [
+    "materials"
    ]
   },
   {
@@ -1785,6 +2501,33 @@
    ],
    "text": "koe",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "son",
+     "others": []
+    },
+    "es": {
+     "lead": "hijo",
+     "others": []
+    }
+   },
+   "id": "798e6be324160846",
+   "ipa": null,
+   "lemma_id": "d7dee6a0e5b39ca4",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "hua",
+   "topics": [
+    "people"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -1836,6 +2579,58 @@
    "text": "raʻā",
    "topics": [
     "time"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "sooty tern",
+     "others": []
+    },
+    "es": {
+     "lead": "charrán sombrío",
+     "others": []
+    }
+   },
+   "id": "7fd95f836fd04a46",
+   "ipa": null,
+   "lemma_id": "bf35a981ce453b67",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "manu tara",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "horse",
+     "others": []
+    },
+    "es": {
+     "lead": "caballo",
+     "others": []
+    }
+   },
+   "id": "824978dbc187941c",
+   "ipa": null,
+   "lemma_id": "e371291270118d17",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "hoi",
+   "topics": [
+    "animals"
    ]
   },
   {
@@ -1894,6 +2689,55 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "cold",
+     "others": []
+    },
+    "es": {
+     "lead": "frío",
+     "others": []
+    }
+   },
+   "id": "870030b1347a87bb",
+   "ipa": null,
+   "lemma_id": "21c744ece162a0ef",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "takeo",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "flower",
+     "others": []
+    },
+    "es": {
+     "lead": "flor",
+     "others": []
+    }
+   },
+   "id": "87df31fe34af8555",
+   "ipa": null,
+   "lemma_id": "403de6e976661e9d",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pua",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1943,6 +2787,32 @@
    "text": "ʻēē",
    "topics": [
     "communication"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "country",
+     "others": []
+    },
+    "es": {
+     "lead": "país",
+     "others": []
+    }
+   },
+   "id": "89c148cd1b72e384",
+   "ipa": "/he.ˈnu.a/",
+   "lemma_id": "4571d3e286fc9a81",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "henua",
+   "topics": [
+    "places"
    ]
   },
   {
@@ -2099,6 +2969,31 @@
    "text": "vaʻe",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "bait fish",
+     "others": []
+    },
+    "es": {
+     "lead": "pez de carnada",
+     "others": []
+    }
+   },
+   "id": "93b7c482852efd8e",
+   "ipa": null,
+   "lemma_id": "f36ff902e934be8f",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "moroki",
+   "topics": [
+    "animals"
    ]
   },
   {
@@ -2285,6 +3180,32 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "rain",
+     "others": []
+    },
+    "es": {
+     "lead": "lluvia",
+     "others": []
+    }
+   },
+   "id": "9b00476c1678f03f",
+   "ipa": null,
+   "lemma_id": "0202207dc1351886",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻua",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2311,6 +3232,32 @@
    "text": "rima",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "fog",
+     "others": []
+    },
+    "es": {
+     "lead": "niebla",
+     "others": []
+    }
+   },
+   "id": "9df1f4da6d06e743",
+   "ipa": null,
+   "lemma_id": "97dd4085b63609ee",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kapua",
+   "topics": [
+    "nature"
    ]
   },
   {
@@ -2496,6 +3443,57 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "taro",
+     "others": []
+    },
+    "es": {
+     "lead": "taro",
+     "others": []
+    }
+   },
+   "id": "abf44aa5b5704938",
+   "ipa": null,
+   "lemma_id": "b477464d56cc44d8",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "taro",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "star",
+     "others": []
+    },
+    "es": {
+     "lead": "estrella",
+     "others": []
+    }
+   },
+   "id": "ac13049eeddbebab",
+   "ipa": null,
+   "lemma_id": "4a7e963108761f64",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hetuʻu",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -2573,6 +3571,32 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "feather",
+     "others": []
+    },
+    "es": {
+     "lead": "pluma",
+     "others": []
+    }
+   },
+   "id": "b44134bb138820b5",
+   "ipa": null,
+   "lemma_id": "e52ca13afc41ffb7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "huru huru",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2624,6 +3648,85 @@
    "topics": [
     "numbers"
    ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "stone pavement",
+     "others": []
+    },
+    "es": {
+     "lead": "pavimento de piedras",
+     "others": []
+    }
+   },
+   "id": "b915aa39803bda28",
+   "ipa": null,
+   "lemma_id": "fdbf3b06a0299244",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "poro",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "gall",
+     "others": [
+      "bile"
+     ]
+    },
+    "es": {
+     "lead": "bilis",
+     "others": []
+    }
+   },
+   "id": "bac96bee3ff7a91f",
+   "ipa": null,
+   "lemma_id": "ddc35be2b68e22f7",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻau",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "red",
+     "others": [
+      "crimson"
+     ]
+    },
+    "es": {
+     "lead": "rojo",
+     "others": []
+    }
+   },
+   "id": "bb8714eadf1a6486",
+   "ipa": "/hɛɾo hɛɾo/",
+   "lemma_id": "43fa6ee876ff2836",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hero hero",
+   "topics": []
   },
   {
    "cefr_level": "B1",
@@ -2703,6 +3806,35 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "chicken",
+     "others": []
+    },
+    "es": {
+     "lead": "gallina",
+     "others": [
+      "pollo"
+     ]
+    }
+   },
+   "id": "c09b8e957eca7d28",
+   "ipa": "/ˈmo.a/",
+   "lemma_id": "b0e864c2a1901e4e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "moa",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2726,6 +3858,32 @@
    "text": "poki vahine",
    "topics": [
     "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "sea",
+     "others": []
+    },
+    "es": {
+     "lead": "mar",
+     "others": []
+    }
+   },
+   "id": "c21ff30f76e5fffe",
+   "ipa": null,
+   "lemma_id": "c9f366b10d086d94",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tai",
+   "topics": [
+    "nature"
    ]
   },
   {
@@ -2905,6 +4063,111 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "worm",
+     "others": []
+    },
+    "es": {
+     "lead": "gusano",
+     "others": []
+    }
+   },
+   "id": "c6f29f7b6d7a397d",
+   "ipa": null,
+   "lemma_id": "1e125b500a27a320",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "oʻi oʻi",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "tongue",
+     "others": []
+    },
+    "es": {
+     "lead": "lengua",
+     "others": []
+    }
+   },
+   "id": "c785c36b28f4ed4b",
+   "ipa": null,
+   "lemma_id": "25994a7a911583b7",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻarero",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "smoke",
+     "others": []
+    },
+    "es": {
+     "lead": "humo",
+     "others": []
+    }
+   },
+   "id": "ce2c3c6598216247",
+   "ipa": null,
+   "lemma_id": "ddc35be2b68e22f7",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻau",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "ash",
+     "others": []
+    },
+    "es": {
+     "lead": "ceniza",
+     "others": []
+    }
+   },
+   "id": "cf3b4e2a71275f7d",
+   "ipa": null,
+   "lemma_id": "fadfadece7af6256",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ikuvera",
+   "topics": [
+    "materials"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -2930,6 +4193,35 @@
    "text": "maʻikuku",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "bird",
+     "others": []
+    },
+    "es": {
+     "lead": "pájaro",
+     "others": [
+      "ave"
+     ]
+    }
+   },
+   "id": "d230bde60d0309a5",
+   "ipa": "/ˈma.nu/",
+   "lemma_id": "26cd5d5d7be3b988",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "manu",
+   "topics": [
+    "animals"
    ]
   },
   {
@@ -3092,6 +4384,33 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "turtle",
+     "others": []
+    },
+    "es": {
+     "lead": "tortuga",
+     "others": []
+    }
+   },
+   "id": "dc2bc3c846517efd",
+   "ipa": null,
+   "lemma_id": "4a830ec1b0438c43",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "honu",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "that (over there)",
      "others": []
     },
@@ -3110,6 +4429,64 @@
    ],
    "text": "era",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "current",
+     "others": [
+      "sea current"
+     ]
+    },
+    "es": {
+     "lead": "corriente marina",
+     "others": []
+    }
+   },
+   "id": "dd5546a8dc801d2f",
+   "ipa": null,
+   "lemma_id": "ddc35be2b68e22f7",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻau",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "wood",
+     "others": [
+      "stick"
+     ]
+    },
+    "es": {
+     "lead": "madera",
+     "others": []
+    }
+   },
+   "id": "de0f8dc9cfe1fb17",
+   "ipa": null,
+   "lemma_id": "d526e91be1ede0ab",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "miro",
+   "topics": [
+    "materials"
+   ]
   },
   {
    "cefr_level": "B1",
@@ -3250,6 +4627,33 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "louse",
+     "others": []
+    },
+    "es": {
+     "lead": "piojo",
+     "others": []
+    }
+   },
+   "id": "e8149d87ed7bc504",
+   "ipa": null,
+   "lemma_id": "1168edc52a797e90",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kutu",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -3273,6 +4677,64 @@
    "text": "maha",
    "topics": [
     "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "stone",
+     "others": [
+      "rock"
+     ]
+    },
+    "es": {
+     "lead": "piedra",
+     "others": []
+    }
+   },
+   "id": "e97053d80493cd31",
+   "ipa": null,
+   "lemma_id": "e978192f2a269e45",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maʻea",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "ground",
+     "others": [
+      "earth"
+     ]
+    },
+    "es": {
+     "lead": "suelo",
+     "others": [
+      "tierra"
+     ]
+    }
+   },
+   "id": "e9cc89918bae2f41",
+   "ipa": "/he.ˈnu.a/",
+   "lemma_id": "4571d3e286fc9a81",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "henua",
+   "topics": [
+    "materials"
    ]
   },
   {
@@ -3307,6 +4769,59 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "tree",
+     "others": []
+    },
+    "es": {
+     "lead": "árbol",
+     "others": []
+    }
+   },
+   "id": "e9fdda46eaee2a61",
+   "ipa": null,
+   "lemma_id": "d526e91be1ede0ab",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "miro",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "wind",
+     "others": []
+    },
+    "es": {
+     "lead": "viento",
+     "others": []
+    }
+   },
+   "id": "ea43ed648d959904",
+   "ipa": null,
+   "lemma_id": "94fd1c29c8076658",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tokerau",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "knee",
      "others": []
     },
@@ -3327,6 +4842,33 @@
    "text": "turi vaʻe",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "cloud",
+     "others": []
+    },
+    "es": {
+     "lead": "nube",
+     "others": []
+    }
+   },
+   "id": "ee4d4c697d2f6681",
+   "ipa": null,
+   "lemma_id": "b54b1af32751cda8",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "raŋi",
+   "topics": [
+    "nature"
    ]
   },
   {
@@ -3351,6 +4893,33 @@
    ],
    "text": "pero",
    "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "fire",
+     "others": []
+    },
+    "es": {
+     "lead": "fuego",
+     "others": []
+    }
+   },
+   "id": "f0dc38147d536530",
+   "ipa": "/ˈa.hi/",
+   "lemma_id": "85a412866079fb47",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ahi",
+   "topics": [
+    "nature"
+   ]
   },
   {
    "cefr_level": "C1",
@@ -3450,6 +5019,33 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "spider",
+     "others": []
+    },
+    "es": {
+     "lead": "araña",
+     "others": []
+    }
+   },
+   "id": "f5ba3e359d67c6a3",
+   "ipa": null,
+   "lemma_id": "4a830ec1b0438c43",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "honu",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -3477,6 +5073,57 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "tide",
+     "others": []
+    },
+    "es": {
+     "lead": "marea",
+     "others": []
+    }
+   },
+   "id": "f920665f8b5bb0a9",
+   "ipa": null,
+   "lemma_id": "c9f366b10d086d94",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tai",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "dark grey",
+     "others": [
+      "grey"
+     ]
+    },
+    "es": {
+     "lead": "gris oscuro",
+     "others": []
+    }
+   },
+   "id": "faca427ffeea003e",
+   "ipa": null,
+   "lemma_id": "21e4bcc4911cfaee",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ʻehu ʻehu",
+   "topics": []
   },
   {
    "cefr_level": "B1",
@@ -3527,6 +5174,60 @@
    ],
    "text": "nei",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "rooster",
+     "others": []
+    },
+    "es": {
+     "lead": "gallo",
+     "others": []
+    }
+   },
+   "id": "feccec16720d6d97",
+   "ipa": "/ˈmo.a/",
+   "lemma_id": "b0e864c2a1901e4e",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "moa",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "sky",
+     "others": []
+    },
+    "es": {
+     "lead": "cielo",
+     "others": []
+    }
+   },
+   "id": "ff6bed46478017ff",
+   "ipa": null,
+   "lemma_id": "b54b1af32751cda8",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "raŋi",
+   "topics": [
+    "nature"
+   ]
   },
   {
    "cefr_level": "A2",

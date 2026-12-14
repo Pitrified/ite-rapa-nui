@@ -1,0 +1,5655 @@
+{
+ "batch": "07_vocabulary_pass/batch_4",
+ "model": "claude-sonnet-5-5",
+ "rows": {
+  "concepts": [
+   {
+    "id": "c__breadfruit-noun-plant__4c299ac0e063",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "plants"
+    ]
+   },
+   {
+    "id": "c__sharp-thin-edge__abad1cca78a0",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__meat__c38c54122fbc",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "food"
+    ]
+   },
+   {
+    "id": "c__salt-noun-food__e475e3a66c65",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en",
+     "wiktionary-es"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "food"
+    ]
+   },
+   {
+    "id": "c__rotten__4598665c037d",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__liquor-alcoholic-beverage__ac0f8892ee0d",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "food"
+    ]
+   },
+   {
+    "id": "c__path-noun-location__6e7b090df5ad",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "places"
+    ]
+   },
+   {
+    "id": "c__road-noun-artifact__755faf961c96",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__glass-drinking-container__f7cc43cb77c7",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__hare-paenga__95abde152e0f",
+    "source_key": "manual:hare-paenga-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hare paeŋa'; lang-tools has no basalt house",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__string-lightweight-cord__ef2c38979401",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__hat-noun-artifact__93125be06843",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__shoe-footwear__bfd4d4198c92",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__stick-noun-plant__e6de2533668f",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "plants"
+    ]
+   },
+   {
+    "id": "c__stool-noun-artifact__fc3afad09e0c",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__chair-one-person__8775f8cdd4bf",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__pukao__9727858473a8",
+    "source_key": "manual:pukao-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pukao'; lang-tools has no moai topknot",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__spear-pointed-rod__2a503228f24b",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__stern-noun-artifact__9a8e972841f3",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__bow-front-part__5d8e80a637b6",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__reimiro__1658a64b2084",
+    "source_key": "manual:reimiro-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'reimiro'; lang-tools has no pectoral ornament",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__snail-extractor__e7994b8b1414",
+    "source_key": "manual:snail-extractor-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ruruki'; lang-tools has no snail tool",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__rope-noun-artifact__a5db6ec3c091",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__canoe-noun-artifact__55399c4212d4",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__tapa-noun-artifact__40fa45bf7551",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__dance-paddle__8b5cecace2c4",
+    "source_key": "manual:dance-paddle-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌao'; lang-tools has no dance paddle",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__makemake__a36fd8e247a6",
+    "source_key": "manual:makemake-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Makemake'; lang-tools has no creator god",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__easter-island__5bae8bc974e7",
+    "source_key": "manual:easter-island-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'; lang-tools has no Easter Island",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "places",
+     "culture"
+    ]
+   },
+   {
+    "id": "c__rapa-nui-people__f1c209eec0e9",
+    "source_key": "manual:rapa-nui-people-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'; lang-tools has no Rapa Nui people",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__rapa-nui-language__b67acc703242",
+    "source_key": "manual:rapa-nui-language-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'; lang-tools has no Rapa Nui language",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "communication",
+     "culture"
+    ]
+   },
+   {
+    "id": "c__tapati__92151540513f",
+    "source_key": "manual:tapati-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Tapati'; lang-tools has no Tapati festival",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__address-spoken-communication__25190801a22f",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "communication"
+    ]
+   },
+   {
+    "id": "c__name-language-unit__65af9b147543",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "communication"
+    ]
+   },
+   {
+    "id": "c__kohau-lines__06bf0e9be318",
+    "source_key": "manual:kohau-lines-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau'; lang-tools has no rongorongo lines",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__kohau-ika__42a82d454dd0",
+    "source_key": "manual:kohau-ika-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau ika'; lang-tools has no war record",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__rongorongo__a79d38aaf8e7",
+    "source_key": "manual:rongorongo-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau roŋoroŋo'; lang-tools has no rongorongo",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__matapea__a10f061c2763",
+    "source_key": "manual:matapea-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matapea'; lang-tools has no eye tattoo",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__death-noun-event__d69b6496760c",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "events"
+    ]
+   },
+   {
+    "id": "c__paenga__077bea099db3",
+    "source_key": "manual:paenga-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'paeŋa'; lang-tools has no ahu foundation stones",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__consecrated-holy-devoted__d7351d41a936",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__taboo-adj-all__c74452ac640d",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__birdman__e95ac5ad5ca9",
+    "source_key": "manual:birdman-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata manu'; lang-tools has no birdman",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__rongorongo-expert__f97c52a39d61",
+    "source_key": "manual:rongorongo-expert-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋoroŋo'; lang-tools has no rongorongo expert",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "culture"
+    ]
+   },
+   {
+    "id": "c__milky-way__2745cc294458",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "nature",
+     "culture"
+    ]
+   },
+   {
+    "id": "c__outrigger__aa8a990bc73e",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__serve-help-food__17daa8abebea",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "food"
+    ]
+   },
+   {
+    "id": "c__roof-verb-contact__8649587de661",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__squeeze-verb-contact__988d21929b93",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__tie-rope__1a6a19f60456",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": []
+   },
+   {
+    "id": "c__hakapei__fcec41669f45",
+    "source_key": "manual:hakapei-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakapei'; lang-tools has no slide downhill",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "sports",
+     "culture"
+    ]
+   },
+   {
+    "id": "c__teach-verb-communication__ddcbce3b694b",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "communication"
+    ]
+   },
+   {
+    "id": "c__pull-cause-to-move__8c67364600fb",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "movement"
+    ]
+   },
+   {
+    "id": "c__situate-verb-contact__90a3b94a61a8",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": []
+   },
+   {
+    "id": "c__weave-verb-creation__b32323f36434",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__fold-verb-contact__b8f82c3279fb",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__mucky__423bd922e883",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   },
+   {
+    "id": "c__walk-advance-by-steps__2f6be99866fc",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "movement"
+    ]
+   },
+   {
+    "id": "c__embrace-verb-contact__47fea3d73767",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": []
+   },
+   {
+    "id": "c__give-transfer-possession__3d2cd8e0485b",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": []
+   },
+   {
+    "id": "c__package-noun-artifact__9cf9664e4d77",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "objects"
+    ]
+   },
+   {
+    "id": "c__reddish__fbd252cbde07",
+    "source_key": "manual:reddish-rap",
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'heŋaheŋa'; lang-tools has no reddish",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": []
+   }
+  ],
+  "lemmas": [
+   {
+    "id": "6c8f45e8387e742d",
+    "text": "ʻuru",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ꞌuru",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌuru'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "61afc4c3f257af6c",
+    "text": "kaʻi",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ka'i",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "kaʔi-kaʔi",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ka'i'; IDS 238-15-780-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "18da054a40953873",
+    "text": "kiko",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiko'; IDS 238-5-610-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c1f50c4057b6b75f",
+    "text": "miti",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'miti'; IDS 238-5-810-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a53b163081b6ebc4",
+    "text": "piro",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'piro'; IDS 238-5-125-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "29214e87ec41031f",
+    "text": "ʻava",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ꞌava",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ʔava",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌava'; IDS 238-5-940-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "695e7d14f7c93a3e",
+    "text": "ara",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈa.ɾa/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ara'; IDS 238-10-720-1; IDS 238-10-710-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "68fa66eb5c01ba80",
+    "text": "hapaina",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hapaina'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "eff6ba3a07809f99",
+    "text": "hare paeŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈha.ɾe pa.ˈe.ŋa/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hare paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "692b9f1c4c350770",
+    "text": "hau",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈha.u/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hau'; IDS 238-6-380-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c0e0e4f71ce3e264",
+    "text": "haʻu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈha.ʔu/",
+    "variants": [
+     {
+      "form": "ha'u",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "haʔu",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ha'u'; IDS 238-6-550-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0231adfc0a7642c4",
+    "text": "kiri vaʻe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "kiri vaꞌe",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "kiri-vaʔe",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri vaꞌe'; IDS 238-6-510-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "755b00c07c0a8946",
+    "text": "kohoa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kohoa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "dce144bec4b6b9cc",
+    "text": "pepe",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pepe'; IDS 238-7-430-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8165544eda69a88e",
+    "text": "pepe noho",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pepe noho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7475249e37fa2148",
+    "text": "pukao",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pukao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4ba15657b2b58309",
+    "text": "pātia",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˌpaː.ˈti.a/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pātia'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "dee8f823341feb46",
+    "text": "rei",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rei'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "b7d43f09afd4ea07",
+    "text": "reimiro",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'reimiro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e4768e4e39d6d441",
+    "text": "ruruki",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ruruki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1d7296464bf32094",
+    "text": "taura",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taura'; IDS 238-9-190-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "14290b6219f994ab",
+    "text": "vaka",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaka'; IDS 238-10-830-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3abd2c221a9b238d",
+    "text": "veri",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'veri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f71b2c643f9f420b",
+    "text": "ʻao",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˈʔa.o/",
+    "variants": [
+     {
+      "form": "ꞌao",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6cf0d31cedf1d7b4",
+    "text": "Makemake",
+    "language": "rap",
+    "part_of_speech": "proper noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Makemake'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ae9f1fbd71a18965",
+    "text": "Rapa Nui",
+    "language": "rap",
+    "part_of_speech": "proper noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "484d3db29deb8dd6",
+    "text": "Tapati",
+    "language": "rap",
+    "part_of_speech": "proper noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Tapati'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "16ab4223b8d6e1c5",
+    "text": "aʻo",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "aꞌo",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aꞌo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e398287682e91c7c",
+    "text": "ʻiŋoa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ingoa",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "ʔiŋoa",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ingoa'; IDS 238-18-280-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "49ba0023eb58f527",
+    "text": "kōhau",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˌkoː.ˈha.u/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "17fd03f4333d941a",
+    "text": "kōhau ika",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˌkoː.ˈha.u ˈi.ka/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau ika'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "47ad5c1a49715826",
+    "text": "kōhau roŋoroŋo",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ˌkoː.ˈha.u ˌɾo.ŋo.ˈɾo.ŋo/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "00278837c6733fa4",
+    "text": "matapea",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matapea'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8fb9a69b6a848406",
+    "text": "mateŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "matenga",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matenga'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8010cb7ce39d0808",
+    "text": "paeŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/pa.ˈe.ŋa/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "933f6e46d09194f4",
+    "text": "tapu",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tapu'; IDS 238-22-190-2",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "18ad56341757aa58",
+    "text": "taŋata manu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ta.ˌŋa.ta ˈma.nu/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata manu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4d12220f61aaa449",
+    "text": "taŋata roŋoroŋo",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ta.ˌŋa.ta ˌɾo.ŋo.ˈɾo.ŋo/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9ce23f51c3c1d379",
+    "text": "Ŋoʻe",
+    "language": "rap",
+    "part_of_speech": "proper noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "Ŋoꞌe",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Ŋoꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ae3f1cdc98c95d0c",
+    "text": "ama",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ama'; IDS 238-10-832-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "65dd3cd348cd1e87",
+    "text": "ao",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˈa.o/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5325ddd60676cf20",
+    "text": "ato",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ato'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0909b381f27b767c",
+    "text": "atu",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'atu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "216f25d4fd87e924",
+    "text": "hahaʻu",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ha.ˈha.u/",
+    "variants": [
+     {
+      "form": "haha'u",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haha'u'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "5c3a17fb17bd3002",
+    "text": "hakapei",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˌha.ka.ˈpe.i/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakapei'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a081f0b50725661a",
+    "text": "hakaʻite",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "hakaꞌite",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakaꞌite'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5f6f09660db817e4",
+    "text": "haro",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haro'; IDS 238-9-330-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1260aabd8fbf71ff",
+    "text": "hata",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "651915f002419360",
+    "text": "hatu",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˈha.tu/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hatu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "195d4d69859cc579",
+    "text": "hatuhatu",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˌha.tu.ˈha.tu/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hatuhatu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "97b0655943a9081d",
+    "text": "havahava",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˌha.va.ˈha.va/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'havahava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d68e8e9de50a375e",
+    "text": "haʻere",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ha.ˈʔe.ɾe/",
+    "variants": [
+     {
+      "form": "ha'ere",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "haʔere",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ha'ere'; IDS 238-10-450-1",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b6dcb2c53de2ef7e",
+    "text": "haʻi",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "haꞌi",
+      "source": "wiktionary-en"
+     },
+     {
+      "form": "haʔi",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids",
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'; IDS 238-16-300-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "3a8f6c784e955b31",
+    "text": "heŋaheŋa",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˌhe.ŋa.ˈhe.ŋa/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'heŋaheŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   }
+  ],
+  "senses": [
+   {
+    "id": "94c3d28a4cf7b2cf",
+    "lemma_id": "6c8f45e8387e742d",
+    "concept_id": "c__breadfruit-noun-plant__4c299ac0e063",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌuru'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "b7529bdb10a588ee",
+    "lemma_id": "61afc4c3f257af6c",
+    "concept_id": "c__sharp-thin-edge__abad1cca78a0",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ka'i'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "a26c4ba8b8c6fcdb",
+    "lemma_id": "18da054a40953873",
+    "concept_id": "c__meat__c38c54122fbc",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "8f183789a343753a",
+    "lemma_id": "c1f50c4057b6b75f",
+    "concept_id": "c__salt-noun-food__e475e3a66c65",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'miti'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "b989a1d666819e6d",
+    "lemma_id": "a53b163081b6ebc4",
+    "concept_id": "c__rotten__4598665c037d",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'piro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "2a35fb000f5e514f",
+    "lemma_id": "29214e87ec41031f",
+    "concept_id": "c__liquor-alcoholic-beverage__ac0f8892ee0d",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "541954fe5d73bfdd",
+    "lemma_id": "695e7d14f7c93a3e",
+    "concept_id": "c__path-noun-location__6e7b090df5ad",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "008996704867bc58",
+    "lemma_id": "695e7d14f7c93a3e",
+    "concept_id": "c__road-noun-artifact__755faf961c96",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "3b1973ce55d518ac",
+    "lemma_id": "68fa66eb5c01ba80",
+    "concept_id": "c__glass-drinking-container__f7cc43cb77c7",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hapaina'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "29100b16fbd1b3e9",
+    "lemma_id": "eff6ba3a07809f99",
+    "concept_id": "c__hare-paenga__95abde152e0f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hare paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "eff6be7a1eb92c2c",
+    "lemma_id": "692b9f1c4c350770",
+    "concept_id": "c__string-lightweight-cord__ef2c38979401",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "7545db0d0849b2b2",
+    "lemma_id": "c0e0e4f71ce3e264",
+    "concept_id": "c__hat-noun-artifact__93125be06843",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ha'u'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "57e86f6256184b31",
+    "lemma_id": "0231adfc0a7642c4",
+    "concept_id": "c__shoe-footwear__bfd4d4198c92",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "405b9563c717f7d7",
+    "lemma_id": "755b00c07c0a8946",
+    "concept_id": "c__stick-noun-plant__e6de2533668f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kohoa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "48d76a79a69a007d",
+    "lemma_id": "dce144bec4b6b9cc",
+    "concept_id": "c__stool-noun-artifact__fc3afad09e0c",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pepe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "44f766a3423c55dd",
+    "lemma_id": "8165544eda69a88e",
+    "concept_id": "c__chair-one-person__8775f8cdd4bf",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pepe noho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "afb96a6af36974f9",
+    "lemma_id": "7475249e37fa2148",
+    "concept_id": "c__pukao__9727858473a8",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pukao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "50524c8530714a9d",
+    "lemma_id": "4ba15657b2b58309",
+    "concept_id": "c__spear-pointed-rod__2a503228f24b",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pātia'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "6cd02156e03dfa95",
+    "lemma_id": "dee8f823341feb46",
+    "concept_id": "c__stern-noun-artifact__9a8e972841f3",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rei'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1ee9693fe0185261",
+    "lemma_id": "dee8f823341feb46",
+    "concept_id": "c__bow-front-part__5d8e80a637b6",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rei'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "b77c307d3dcf2fdd",
+    "lemma_id": "b7d43f09afd4ea07",
+    "concept_id": "c__reimiro__1658a64b2084",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'reimiro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "59d7dbf9eba98c04",
+    "lemma_id": "e4768e4e39d6d441",
+    "concept_id": "c__snail-extractor__e7994b8b1414",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ruruki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "a4dace3139b53243",
+    "lemma_id": "1d7296464bf32094",
+    "concept_id": "c__rope-noun-artifact__a5db6ec3c091",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taura'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "58959c80a0c0a0dc",
+    "lemma_id": "14290b6219f994ab",
+    "concept_id": "c__canoe-noun-artifact__55399c4212d4",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaka'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "3b1df82f7778e68f",
+    "lemma_id": "3abd2c221a9b238d",
+    "concept_id": "c__tapa-noun-artifact__40fa45bf7551",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'veri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "fbfd84a10c5dab75",
+    "lemma_id": "f71b2c643f9f420b",
+    "concept_id": "c__dance-paddle__8b5cecace2c4",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "c9ec6bd38a92f3ac",
+    "lemma_id": "6cf0d31cedf1d7b4",
+    "concept_id": "c__makemake__a36fd8e247a6",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Makemake'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "4204488d57407a89",
+    "lemma_id": "ae9f1fbd71a18965",
+    "concept_id": "c__easter-island__5bae8bc974e7",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "cd50d9e26e4243e5",
+    "lemma_id": "ae9f1fbd71a18965",
+    "concept_id": "c__rapa-nui-people__f1c209eec0e9",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "daa130e389827b64",
+    "lemma_id": "ae9f1fbd71a18965",
+    "concept_id": "c__rapa-nui-language__b67acc703242",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "ce09b650a5927e38",
+    "lemma_id": "484d3db29deb8dd6",
+    "concept_id": "c__tapati__92151540513f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Tapati'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "865db4512e88db16",
+    "lemma_id": "16ab4223b8d6e1c5",
+    "concept_id": "c__address-spoken-communication__25190801a22f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aꞌo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "648ffff369a0bd6e",
+    "lemma_id": "e398287682e91c7c",
+    "concept_id": "c__name-language-unit__65af9b147543",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ingoa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "aae4fdfee77129bb",
+    "lemma_id": "49ba0023eb58f527",
+    "concept_id": "c__kohau-lines__06bf0e9be318",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "88733f9082bc15be",
+    "lemma_id": "17fd03f4333d941a",
+    "concept_id": "c__kohau-ika__42a82d454dd0",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau ika'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "fb905a9e5e8b13c4",
+    "lemma_id": "47ad5c1a49715826",
+    "concept_id": "c__rongorongo__a79d38aaf8e7",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "7528e1e9748d9131",
+    "lemma_id": "00278837c6733fa4",
+    "concept_id": "c__matapea__a10f061c2763",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matapea'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "ce2d9d0375640b81",
+    "lemma_id": "8fb9a69b6a848406",
+    "concept_id": "c__death-noun-event__d69b6496760c",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matenga'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "c56b1901d3182375",
+    "lemma_id": "8010cb7ce39d0808",
+    "concept_id": "c__paenga__077bea099db3",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "e1ff75a7dc168633",
+    "lemma_id": "933f6e46d09194f4",
+    "concept_id": "c__consecrated-holy-devoted__d7351d41a936",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tapu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "7a93fe36b9e10ccf",
+    "lemma_id": "933f6e46d09194f4",
+    "concept_id": "c__taboo-adj-all__c74452ac640d",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tapu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1b7c5a58284c47b1",
+    "lemma_id": "18ad56341757aa58",
+    "concept_id": "c__birdman__e95ac5ad5ca9",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata manu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "9c2a6f1f811665d6",
+    "lemma_id": "4d12220f61aaa449",
+    "concept_id": "c__rongorongo-expert__f97c52a39d61",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "6674e0f9f5fc8b61",
+    "lemma_id": "9ce23f51c3c1d379",
+    "concept_id": "c__milky-way__2745cc294458",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Ŋoꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "8d0aaec90d4a0d2a",
+    "lemma_id": "ae3f1cdc98c95d0c",
+    "concept_id": "c__outrigger__aa8a990bc73e",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ama'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1870c8ad6e5a775f",
+    "lemma_id": "65dd3cd348cd1e87",
+    "concept_id": "c__serve-help-food__17daa8abebea",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "6089d9f63aedde52",
+    "lemma_id": "5325ddd60676cf20",
+    "concept_id": "c__roof-verb-contact__8649587de661",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ato'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "4bb1e445ecacbd32",
+    "lemma_id": "0909b381f27b767c",
+    "concept_id": "c__squeeze-verb-contact__988d21929b93",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'atu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1353b04c1dcb08ba",
+    "lemma_id": "216f25d4fd87e924",
+    "concept_id": "c__tie-rope__1a6a19f60456",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haha'u'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "79721c78a0c2f4a3",
+    "lemma_id": "5c3a17fb17bd3002",
+    "concept_id": "c__hakapei__fcec41669f45",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakapei'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "C1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "27abc327a247ac10",
+    "lemma_id": "a081f0b50725661a",
+    "concept_id": "c__teach-verb-communication__ddcbce3b694b",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakaꞌite'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "16269c29c4c6bf0b",
+    "lemma_id": "5f6f09660db817e4",
+    "concept_id": "c__pull-cause-to-move__8c67364600fb",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "5023b2e4e5f65f94",
+    "lemma_id": "1260aabd8fbf71ff",
+    "concept_id": "c__situate-verb-contact__90a3b94a61a8",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1e51c3341e472122",
+    "lemma_id": "651915f002419360",
+    "concept_id": "c__weave-verb-creation__b32323f36434",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hatu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1fd4ea03b17a94b2",
+    "lemma_id": "195d4d69859cc579",
+    "concept_id": "c__fold-verb-contact__b8f82c3279fb",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hatuhatu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "23a2b24c64871199",
+    "lemma_id": "97b0655943a9081d",
+    "concept_id": "c__mucky__423bd922e883",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'havahava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "896a1d9b1e7d52fc",
+    "lemma_id": "d68e8e9de50a375e",
+    "concept_id": "c__walk-advance-by-steps__2f6be99866fc",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ha'ere'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "544313e8c0e2ec20",
+    "lemma_id": "b6dcb2c53de2ef7e",
+    "concept_id": "c__embrace-verb-contact__47fea3d73767",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "ffb1fdba68ae31f8",
+    "lemma_id": "b6dcb2c53de2ef7e",
+    "concept_id": "c__give-transfer-possession__3d2cd8e0485b",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1dfaa79c935316a1",
+    "lemma_id": "b6dcb2c53de2ef7e",
+    "concept_id": "c__package-noun-artifact__9cf9664e4d77",
+    "is_best": false,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "e332d9ef38088b44",
+    "lemma_id": "3a8f6c784e955b31",
+    "concept_id": "c__reddish__fbd252cbde07",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'heŋaheŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   }
+  ],
+  "glosses": [
+   {
+    "id": "b942d8e0684fec1d",
+    "concept_id": "c__breadfruit-noun-plant__4c299ac0e063",
+    "language": "en",
+    "text": "breadfruit",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌuru'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "77d1dbabecc77f42",
+    "concept_id": "c__breadfruit-noun-plant__4c299ac0e063",
+    "language": "en",
+    "text": "breadfruit tree",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌuru'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "040028bdf321cece",
+    "concept_id": "c__breadfruit-noun-plant__4c299ac0e063",
+    "language": "es",
+    "text": "fruta del pan",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "breadfruit",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "53feae8a79b5b8b3",
+    "concept_id": "c__sharp-thin-edge__abad1cca78a0",
+    "language": "en",
+    "text": "sharp",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ka'i'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9f97c581e48645b5",
+    "concept_id": "c__sharp-thin-edge__abad1cca78a0",
+    "language": "es",
+    "text": "afilado",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "sharp",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "81c45eee83ff0efa",
+    "concept_id": "c__meat__c38c54122fbc",
+    "language": "en",
+    "text": "meat",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiko'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "532d6cd3c4badda5",
+    "concept_id": "c__meat__c38c54122fbc",
+    "language": "es",
+    "text": "carne",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "meat",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "a773e3e48f44c3e1",
+    "concept_id": "c__salt-noun-food__e475e3a66c65",
+    "language": "en",
+    "text": "salt",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'miti'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b71f3ed0b316a64b",
+    "concept_id": "c__salt-noun-food__e475e3a66c65",
+    "language": "es",
+    "text": "sal",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-es"
+    ],
+    "ref": "Spanish Wiktionary 'miti': 'sal'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "080cbc8e7d58972c",
+    "concept_id": "c__rotten__4598665c037d",
+    "language": "en",
+    "text": "rotten",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'piro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8da86d8e1c542df8",
+    "concept_id": "c__rotten__4598665c037d",
+    "language": "es",
+    "text": "podrido",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "rotten",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "18b362e27222f881",
+    "concept_id": "c__liquor-alcoholic-beverage__ac0f8892ee0d",
+    "language": "en",
+    "text": "liquor",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "50307a518cac4d4f",
+    "concept_id": "c__liquor-alcoholic-beverage__ac0f8892ee0d",
+    "language": "en",
+    "text": "fermented drink",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9e2492cf4d8ce370",
+    "concept_id": "c__liquor-alcoholic-beverage__ac0f8892ee0d",
+    "language": "es",
+    "text": "licor",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "liquor",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "94904496488aeb25",
+    "concept_id": "c__path-noun-location__6e7b090df5ad",
+    "language": "en",
+    "text": "path",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c4ce289b565db34d",
+    "concept_id": "c__path-noun-location__6e7b090df5ad",
+    "language": "es",
+    "text": "sendero",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "path",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "f50b85afe6c2613f",
+    "concept_id": "c__road-noun-artifact__755faf961c96",
+    "language": "en",
+    "text": "road",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5cf6e9925208e8d5",
+    "concept_id": "c__road-noun-artifact__755faf961c96",
+    "language": "es",
+    "text": "camino",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "road",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "565fa490fa2868c6",
+    "concept_id": "c__glass-drinking-container__f7cc43cb77c7",
+    "language": "en",
+    "text": "glass",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hapaina'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6fb2e9911d00e350",
+    "concept_id": "c__glass-drinking-container__f7cc43cb77c7",
+    "language": "es",
+    "text": "vaso",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "glass",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "0785e4d948db43fe",
+    "concept_id": "c__hare-paenga__95abde152e0f",
+    "language": "en",
+    "text": "basalt house",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hare paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "27449d8d2ae0f966",
+    "concept_id": "c__hare-paenga__95abde152e0f",
+    "language": "en",
+    "text": "house with an elliptical foundation",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hare paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d230dfd5b24b0051",
+    "concept_id": "c__hare-paenga__95abde152e0f",
+    "language": "es",
+    "text": "casa de basalto",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "basalt house",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "f5ef615d333426c1",
+    "concept_id": "c__string-lightweight-cord__ef2c38979401",
+    "language": "en",
+    "text": "string",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5dff91f34149a7dc",
+    "concept_id": "c__string-lightweight-cord__ef2c38979401",
+    "language": "en",
+    "text": "cord",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6537afacd070d038",
+    "concept_id": "c__string-lightweight-cord__ef2c38979401",
+    "language": "es",
+    "text": "cordel",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "string",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "6f1851a30c640176",
+    "concept_id": "c__hat-noun-artifact__93125be06843",
+    "language": "en",
+    "text": "hat",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ha'u'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a8171d7384368892",
+    "concept_id": "c__hat-noun-artifact__93125be06843",
+    "language": "es",
+    "text": "sombrero",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "hat",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "9b8cb1e4fdff3b5d",
+    "concept_id": "c__shoe-footwear__bfd4d4198c92",
+    "language": "en",
+    "text": "shoe",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kiri vaꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "271582b56bdc0c16",
+    "concept_id": "c__shoe-footwear__bfd4d4198c92",
+    "language": "es",
+    "text": "zapato",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "shoe",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "9ae5ce373cda08db",
+    "concept_id": "c__stick-noun-plant__e6de2533668f",
+    "language": "en",
+    "text": "stick",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kohoa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "42f2aa20793775b4",
+    "concept_id": "c__stick-noun-plant__e6de2533668f",
+    "language": "es",
+    "text": "palo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "stick",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "dae34553a2acb30b",
+    "concept_id": "c__stool-noun-artifact__fc3afad09e0c",
+    "language": "en",
+    "text": "stool",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pepe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d85fd6ee02d8864b",
+    "concept_id": "c__stool-noun-artifact__fc3afad09e0c",
+    "language": "es",
+    "text": "taburete",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "stool",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "5eae6b016c821d6b",
+    "concept_id": "c__chair-one-person__8775f8cdd4bf",
+    "language": "en",
+    "text": "chair",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pepe noho'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3f2b3653d21a2f45",
+    "concept_id": "c__chair-one-person__8775f8cdd4bf",
+    "language": "es",
+    "text": "silla",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "chair",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "b19f858fba6b68e2",
+    "concept_id": "c__pukao__9727858473a8",
+    "language": "en",
+    "text": "moai topknot",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pukao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "621428e0f81aa47d",
+    "concept_id": "c__pukao__9727858473a8",
+    "language": "en",
+    "text": "topknot",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pukao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f7a654221e200624",
+    "concept_id": "c__pukao__9727858473a8",
+    "language": "es",
+    "text": "sombrero de moai",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "moai topknot",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "a0376a9ce4242470",
+    "concept_id": "c__pukao__9727858473a8",
+    "language": "es",
+    "text": "pukao",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "moai topknot",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "6163bb3e986e7d67",
+    "concept_id": "c__spear-pointed-rod__2a503228f24b",
+    "language": "en",
+    "text": "spear",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'pātia'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1bb36d0d3b9bffa5",
+    "concept_id": "c__spear-pointed-rod__2a503228f24b",
+    "language": "es",
+    "text": "lanza",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "spear",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "1a8fa0e0ab16c3f3",
+    "concept_id": "c__stern-noun-artifact__9a8e972841f3",
+    "language": "en",
+    "text": "stern",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rei'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "fc5dadc1c4f55285",
+    "concept_id": "c__stern-noun-artifact__9a8e972841f3",
+    "language": "es",
+    "text": "popa",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "stern",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "b4fffc56a6a9e3eb",
+    "concept_id": "c__bow-front-part__5d8e80a637b6",
+    "language": "en",
+    "text": "prow",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rei'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "9814e7775376b76b",
+    "concept_id": "c__bow-front-part__5d8e80a637b6",
+    "language": "en",
+    "text": "bow",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'rei'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "cb21c9a847b375bb",
+    "concept_id": "c__bow-front-part__5d8e80a637b6",
+    "language": "es",
+    "text": "proa",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "prow",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "7c6b40ef908a03eb",
+    "concept_id": "c__reimiro__1658a64b2084",
+    "language": "en",
+    "text": "pectoral ornament",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'reimiro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "80016fd4cb39eee2",
+    "concept_id": "c__reimiro__1658a64b2084",
+    "language": "en",
+    "text": "crescent-shaped ornament",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'reimiro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5e50bad9e32d27dc",
+    "concept_id": "c__reimiro__1658a64b2084",
+    "language": "es",
+    "text": "adorno pectoral",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "pectoral ornament",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "9a3609d74f551dab",
+    "concept_id": "c__snail-extractor__e7994b8b1414",
+    "language": "en",
+    "text": "snail tool",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ruruki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "eb0e8c4e229f1e41",
+    "concept_id": "c__snail-extractor__e7994b8b1414",
+    "language": "en",
+    "text": "tool to extract snails from rocks",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ruruki'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b8fb3157eddb849d",
+    "concept_id": "c__snail-extractor__e7994b8b1414",
+    "language": "es",
+    "text": "extractor de caracoles",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "snail tool",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "35fed938c35e9561",
+    "concept_id": "c__rope-noun-artifact__a5db6ec3c091",
+    "language": "en",
+    "text": "rope",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taura'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a41ef6c685c1413e",
+    "concept_id": "c__rope-noun-artifact__a5db6ec3c091",
+    "language": "es",
+    "text": "soga",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "rope",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "b07e33b2b7c4a9b4",
+    "concept_id": "c__rope-noun-artifact__a5db6ec3c091",
+    "language": "es",
+    "text": "cuerda",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "rope",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "96e9f7a187010c4b",
+    "concept_id": "c__canoe-noun-artifact__55399c4212d4",
+    "language": "en",
+    "text": "canoe",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vaka'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7458c994e6805ded",
+    "concept_id": "c__canoe-noun-artifact__55399c4212d4",
+    "language": "es",
+    "text": "canoa",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "canoe",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "880ce9d764c93755",
+    "concept_id": "c__tapa-noun-artifact__40fa45bf7551",
+    "language": "en",
+    "text": "tapa cloth",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'veri'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "dc03ccf93a67a08f",
+    "concept_id": "c__tapa-noun-artifact__40fa45bf7551",
+    "language": "es",
+    "text": "tela de corteza",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "tapa cloth",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "a16c70abb8679022",
+    "concept_id": "c__dance-paddle__8b5cecace2c4",
+    "language": "en",
+    "text": "dance paddle",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b83f7476233a42a3",
+    "concept_id": "c__dance-paddle__8b5cecace2c4",
+    "language": "es",
+    "text": "remo de danza",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "dance paddle",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "9db9be307b683e57",
+    "concept_id": "c__makemake__a36fd8e247a6",
+    "language": "en",
+    "text": "creator god",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Makemake'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "3f115a66a979a2cc",
+    "concept_id": "c__makemake__a36fd8e247a6",
+    "language": "en",
+    "text": "god of fertility",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Makemake'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2d9e603ec5575594",
+    "concept_id": "c__makemake__a36fd8e247a6",
+    "language": "en",
+    "text": "Makemake",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Makemake'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8d47d478c1897365",
+    "concept_id": "c__makemake__a36fd8e247a6",
+    "language": "es",
+    "text": "dios creador",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "creator god",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "76107f0d3e9ed590",
+    "concept_id": "c__makemake__a36fd8e247a6",
+    "language": "es",
+    "text": "dios de la fertilidad",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "creator god",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "b4d117986ed1d19f",
+    "concept_id": "c__easter-island__5bae8bc974e7",
+    "language": "en",
+    "text": "Easter Island",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d166355ef0d0cf88",
+    "concept_id": "c__easter-island__5bae8bc974e7",
+    "language": "en",
+    "text": "Rapa Nui",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "62372bedc43d8c19",
+    "concept_id": "c__easter-island__5bae8bc974e7",
+    "language": "es",
+    "text": "Isla de Pascua",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "Easter Island",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "dfd405c3c4840dac",
+    "concept_id": "c__rapa-nui-people__f1c209eec0e9",
+    "language": "en",
+    "text": "Rapa Nui people",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a347a0c8808e8bd3",
+    "concept_id": "c__rapa-nui-people__f1c209eec0e9",
+    "language": "es",
+    "text": "pueblo rapanui",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "Rapa Nui people",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "031bab14be05c58e",
+    "concept_id": "c__rapa-nui-language__b67acc703242",
+    "language": "en",
+    "text": "Rapa Nui language",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Rapa Nui'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f2fb950c8a42047a",
+    "concept_id": "c__rapa-nui-language__b67acc703242",
+    "language": "es",
+    "text": "idioma rapanui",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "Rapa Nui language",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "7fe9f1980149ff62",
+    "concept_id": "c__tapati__92151540513f",
+    "language": "en",
+    "text": "Tapati festival",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Tapati'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2a9b5f53389e7819",
+    "concept_id": "c__tapati__92151540513f",
+    "language": "en",
+    "text": "annual cultural festival",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Tapati'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d979f35235d39e44",
+    "concept_id": "c__tapati__92151540513f",
+    "language": "es",
+    "text": "festival Tapati",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "Tapati festival",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "525a6b037b41d5ed",
+    "concept_id": "c__tapati__92151540513f",
+    "language": "es",
+    "text": "fiesta cultural anual",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "Tapati festival",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "950b929ed8a1be46",
+    "concept_id": "c__address-spoken-communication__25190801a22f",
+    "language": "en",
+    "text": "speech",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'aꞌo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "46c76ad1f54b499e",
+    "concept_id": "c__address-spoken-communication__25190801a22f",
+    "language": "es",
+    "text": "discurso",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "speech",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "e28abbb191415e53",
+    "concept_id": "c__name-language-unit__65af9b147543",
+    "language": "en",
+    "text": "name",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ingoa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "b98a8f307de34abb",
+    "concept_id": "c__name-language-unit__65af9b147543",
+    "language": "es",
+    "text": "nombre",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "name",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "0d9dc3889c01d230",
+    "concept_id": "c__kohau-lines__06bf0e9be318",
+    "language": "en",
+    "text": "rongorongo lines",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0268919c9c52ae6e",
+    "concept_id": "c__kohau-lines__06bf0e9be318",
+    "language": "en",
+    "text": "guide lines for rongorongo",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6c697391bb74fc45",
+    "concept_id": "c__kohau-lines__06bf0e9be318",
+    "language": "es",
+    "text": "líneas de escritura",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "rongorongo lines",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "5c396c2c3cd777d0",
+    "concept_id": "c__kohau-ika__42a82d454dd0",
+    "language": "en",
+    "text": "war record",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau ika'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "588f498a9f80bf31",
+    "concept_id": "c__kohau-ika__42a82d454dd0",
+    "language": "en",
+    "text": "record of war casualties",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau ika'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b7c25a45fa26ec6b",
+    "concept_id": "c__kohau-ika__42a82d454dd0",
+    "language": "es",
+    "text": "registro de guerra",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "war record",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "c2567183ca9e0e38",
+    "concept_id": "c__kohau-ika__42a82d454dd0",
+    "language": "es",
+    "text": "registro de bajas",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "war record",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "22794245c0992671",
+    "concept_id": "c__rongorongo__a79d38aaf8e7",
+    "language": "en",
+    "text": "rongorongo",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "209683ff89510a81",
+    "concept_id": "c__rongorongo__a79d38aaf8e7",
+    "language": "en",
+    "text": "rongorongo script",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'kōhau roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "a88b3f24881f0df8",
+    "concept_id": "c__rongorongo__a79d38aaf8e7",
+    "language": "es",
+    "text": "rongorongo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "rongorongo",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "174f6194ccc49b70",
+    "concept_id": "c__matapea__a10f061c2763",
+    "language": "en",
+    "text": "eye tattoo",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matapea'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "83dd387994607104",
+    "concept_id": "c__matapea__a10f061c2763",
+    "language": "en",
+    "text": "tattoo below the eyes",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matapea'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1500fb87bb1eb332",
+    "concept_id": "c__matapea__a10f061c2763",
+    "language": "es",
+    "text": "tatuaje bajo los ojos",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "eye tattoo",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "49179fe264856dce",
+    "concept_id": "c__death-noun-event__d69b6496760c",
+    "language": "en",
+    "text": "death",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'matenga'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2ad187900ecb21a5",
+    "concept_id": "c__death-noun-event__d69b6496760c",
+    "language": "es",
+    "text": "muerte",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "death",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "f6a72d1ef072445e",
+    "concept_id": "c__paenga__077bea099db3",
+    "language": "en",
+    "text": "ahu foundation stones",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "387dba23d13051c7",
+    "concept_id": "c__paenga__077bea099db3",
+    "language": "en",
+    "text": "stones of an ahu foundation",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'paeŋa'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "b23c1a5c97a1e1f9",
+    "concept_id": "c__paenga__077bea099db3",
+    "language": "es",
+    "text": "piedras de base del ahu",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "ahu foundation stones",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "2dd2965784d4bd72",
+    "concept_id": "c__consecrated-holy-devoted__d7351d41a936",
+    "language": "en",
+    "text": "sacred",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tapu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b712db1f15e9346f",
+    "concept_id": "c__consecrated-holy-devoted__d7351d41a936",
+    "language": "es",
+    "text": "sagrado",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "sacred",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "2a45c5c0a98795fb",
+    "concept_id": "c__taboo-adj-all__c74452ac640d",
+    "language": "en",
+    "text": "taboo",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tapu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "652ddc5e0e3e8167",
+    "concept_id": "c__taboo-adj-all__c74452ac640d",
+    "language": "es",
+    "text": "tabú",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "taboo",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "b66043a0369c23bf",
+    "concept_id": "c__birdman__e95ac5ad5ca9",
+    "language": "en",
+    "text": "birdman",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata manu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "2d77c57e3ea6e048",
+    "concept_id": "c__birdman__e95ac5ad5ca9",
+    "language": "en",
+    "text": "tangata manu",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata manu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5cf8727a1087f65d",
+    "concept_id": "c__birdman__e95ac5ad5ca9",
+    "language": "es",
+    "text": "hombre pájaro",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "birdman",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "67e3fec3c50866b7",
+    "concept_id": "c__rongorongo-expert__f97c52a39d61",
+    "language": "en",
+    "text": "rongorongo expert",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋoroŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "1879bd4ac6dcb2ec",
+    "concept_id": "c__rongorongo-expert__f97c52a39d61",
+    "language": "es",
+    "text": "experto en rongorongo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "rongorongo expert",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "041accc4eb552a23",
+    "concept_id": "c__milky-way__2745cc294458",
+    "language": "en",
+    "text": "Milky Way",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'Ŋoꞌe'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "dd92d7cedfe79f2a",
+    "concept_id": "c__milky-way__2745cc294458",
+    "language": "es",
+    "text": "Vía Láctea",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "Milky Way",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "47ce22cde2ee3b60",
+    "concept_id": "c__outrigger__aa8a990bc73e",
+    "language": "en",
+    "text": "outrigger",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ama'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0071a078c6c91c31",
+    "concept_id": "c__outrigger__aa8a990bc73e",
+    "language": "es",
+    "text": "balancín",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "outrigger",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "f38be9af749cb55a",
+    "concept_id": "c__serve-help-food__17daa8abebea",
+    "language": "en",
+    "text": "serve food",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ao'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b77ea5ded5d94035",
+    "concept_id": "c__serve-help-food__17daa8abebea",
+    "language": "es",
+    "text": "servir",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "serve food",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "aa5faa1eac4cb021",
+    "concept_id": "c__roof-verb-contact__8649587de661",
+    "language": "en",
+    "text": "roof a house",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ato'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "e31b7383f11a8473",
+    "concept_id": "c__roof-verb-contact__8649587de661",
+    "language": "en",
+    "text": "put a roof on",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ato'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7823ca4079acd990",
+    "concept_id": "c__roof-verb-contact__8649587de661",
+    "language": "es",
+    "text": "techar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "roof a house",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "7eddfa9ca2e5e4ae",
+    "concept_id": "c__squeeze-verb-contact__988d21929b93",
+    "language": "en",
+    "text": "squeeze",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'atu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "7bd98d3f689592c5",
+    "concept_id": "c__squeeze-verb-contact__988d21929b93",
+    "language": "es",
+    "text": "apretar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "squeeze",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "574d0523ed74f8e0",
+    "concept_id": "c__tie-rope__1a6a19f60456",
+    "language": "en",
+    "text": "tie",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haha'u'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "bfff764bd8adc57a",
+    "concept_id": "c__tie-rope__1a6a19f60456",
+    "language": "en",
+    "text": "tie up",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haha'u'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "d02e13750f7de1bd",
+    "concept_id": "c__tie-rope__1a6a19f60456",
+    "language": "es",
+    "text": "atar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "tie",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "7fc4b43b4199643f",
+    "concept_id": "c__hakapei__fcec41669f45",
+    "language": "en",
+    "text": "slide downhill",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakapei'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "fbe373c5ecf4cd3c",
+    "concept_id": "c__hakapei__fcec41669f45",
+    "language": "en",
+    "text": "slide down a slope as a sport",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakapei'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "276a45597211d2fe",
+    "concept_id": "c__hakapei__fcec41669f45",
+    "language": "es",
+    "text": "deslizarse cuesta abajo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "slide downhill",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "6f391f64f7965dba",
+    "concept_id": "c__teach-verb-communication__ddcbce3b694b",
+    "language": "en",
+    "text": "teach",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hakaꞌite'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "cc80537d6264dccd",
+    "concept_id": "c__teach-verb-communication__ddcbce3b694b",
+    "language": "es",
+    "text": "enseñar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "teach",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "c96d9af5d078776d",
+    "concept_id": "c__pull-cause-to-move__8c67364600fb",
+    "language": "en",
+    "text": "pull",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haro'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ac5d344d5b85ecdb",
+    "concept_id": "c__pull-cause-to-move__8c67364600fb",
+    "language": "es",
+    "text": "tirar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "pull",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "34425c457671a549",
+    "concept_id": "c__situate-verb-contact__90a3b94a61a8",
+    "language": "en",
+    "text": "place",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "c99c0f9d12451c90",
+    "concept_id": "c__situate-verb-contact__90a3b94a61a8",
+    "language": "en",
+    "text": "set",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "6f0f641e59aae8a2",
+    "concept_id": "c__situate-verb-contact__90a3b94a61a8",
+    "language": "en",
+    "text": "deposit",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hata'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "b611001f2fa23995",
+    "concept_id": "c__situate-verb-contact__90a3b94a61a8",
+    "language": "es",
+    "text": "colocar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "place",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "f43acc861f27058c",
+    "concept_id": "c__weave-verb-creation__b32323f36434",
+    "language": "en",
+    "text": "weave",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hatu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4c285f8c1d9ee7f5",
+    "concept_id": "c__weave-verb-creation__b32323f36434",
+    "language": "es",
+    "text": "tejer",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "weave",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "e2df2471abc5a8c1",
+    "concept_id": "c__fold-verb-contact__b8f82c3279fb",
+    "language": "en",
+    "text": "fold",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'hatuhatu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d76e5811b407986d",
+    "concept_id": "c__fold-verb-contact__b8f82c3279fb",
+    "language": "es",
+    "text": "doblar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "fold",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "99c2f3d015f52a4a",
+    "concept_id": "c__mucky__423bd922e883",
+    "language": "en",
+    "text": "muddy",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'havahava'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "123bad93921ce88c",
+    "concept_id": "c__mucky__423bd922e883",
+    "language": "es",
+    "text": "lodoso",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "muddy",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "5ebceb2a8bce121b",
+    "concept_id": "c__walk-advance-by-steps__2f6be99866fc",
+    "language": "en",
+    "text": "walk",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ha'ere'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "d79270c2aac46270",
+    "concept_id": "c__walk-advance-by-steps__2f6be99866fc",
+    "language": "es",
+    "text": "caminar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "walk",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   },
+   {
+    "id": "d290f0ccdfbe335c",
+    "concept_id": "c__embrace-verb-contact__47fea3d73767",
+    "language": "en",
+    "text": "hug",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "70ff1bfd5fa95b17",
+    "concept_id": "c__embrace-verb-contact__47fea3d73767",
+    "language": "en",
+    "text": "embrace",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "0b53450adad39a18",
+    "concept_id": "c__embrace-verb-contact__47fea3d73767",
+    "language": "es",
+    "text": "abrazar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "hug",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "620ebfcda11063e0",
+    "concept_id": "c__give-transfer-possession__3d2cd8e0485b",
+    "language": "en",
+    "text": "give",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "98a82d185971d971",
+    "concept_id": "c__give-transfer-possession__3d2cd8e0485b",
+    "language": "en",
+    "text": "deliver",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "7d287af9f4a830e4",
+    "concept_id": "c__give-transfer-possession__3d2cd8e0485b",
+    "language": "en",
+    "text": "hand over",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "db6a0f4712091ca1",
+    "concept_id": "c__give-transfer-possession__3d2cd8e0485b",
+    "language": "es",
+    "text": "dar",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "give",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "350922b0ba75025c",
+    "concept_id": "c__package-noun-artifact__9cf9664e4d77",
+    "language": "en",
+    "text": "parcel",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "3f68ec80d74ef1d9",
+    "concept_id": "c__package-noun-artifact__9cf9664e4d77",
+    "language": "en",
+    "text": "packet",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'haꞌi'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "769ae066f11aaa57",
+    "concept_id": "c__package-noun-artifact__9cf9664e4d77",
+    "language": "es",
+    "text": "paquete",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "parcel",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "proposed"
+   },
+   {
+    "id": "e2f716cf16e561f4",
+    "concept_id": "c__reddish__fbd252cbde07",
+    "language": "en",
+    "text": "reddish",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'heŋaheŋa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "29b5dffd65044f17",
+    "concept_id": "c__reddish__fbd252cbde07",
+    "language": "es",
+    "text": "rojizo",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": "reddish",
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_4",
+    "status": "accepted"
+   }
+  ]
+ },
+ "notes": [
+  {
+   "candidate": "ꞌuru",
+   "status": "proposed",
+   "note": "Breadfruit; Wiktionary spells it with the glottal stop (DERE, Kieviet 2017 p.29; Tahitian ʻuru). IDS has no breadfruit item (its uru is 'enter', another word). Concept pick is between breadfruit-noun-plant (chosen: Wiktionary gives the species Artocarpus altilis) and breadfruit-noun-food (the fruit as food); check which one the card should use."
+  },
+  {
+   "candidate": "ka'i",
+   "status": "accepted",
+   "note": "Sharp. IDS 15-780 'sharp' is the reduplicated kaʔi-kaʔi, which supports the glottal stop that Wiktionary writes with an apostrophe; the loose match to kai (eat, food) is another word. Concept sharp-thin-edge (suitable for cutting)."
+  },
+  {
+   "candidate": "kiko",
+   "status": "accepted",
+   "note": "IDS 5-610 'meat' kiko, exact; IDS 4-130 also gives kiko for 'flesh', a second sense Wiktionary lacks (not added). Concept meat (lang-tools)."
+  },
+  {
+   "candidate": "miti",
+   "status": "accepted",
+   "note": "IDS 5-810 'salt' miti, exact; Spanish Wiktionary gives 'sal' (used as the Spanish lead). Distinct from huŋa (salt on the skin). Concept salt-noun-food."
+  },
+  {
+   "candidate": "piro",
+   "status": "accepted",
+   "note": "IDS 5-125 'rotten' piro, exact; IDS also uses piro for 'pus' and 'stinking' (not added). Concept rotten (having decayed, implies foulness)."
+  },
+  {
+   "candidate": "ꞌava",
+   "status": "accepted",
+   "note": "IDS 5-940 'fermented drink' ʔava, exact, so the glottal stop is IDS-attested; cognate of kava. Wiktionary glosses it 'liquor'; lang-tools' alcoholic-beverage concept says 'distilled', which is stricter than IDS's 'fermented drink' (kept as a non-lead gloss). The loose IDS matches ava (ditch, furrow) are other words."
+  },
+  {
+   "candidate": "ara",
+   "status": "accepted",
+   "note": "IDS 10-720 'path' and 10-710 'road' ara, both exact. Wiktionary adds 'way', dropped (no clean concept; lang-tools' way is 'a course of conduct'). IDS also has ara 'ladder' (7-370) and ʔara 'wake up', other senses/words not added."
+  },
+  {
+   "candidate": "hapaina",
+   "status": "accepted",
+   "note": "Borrowed from Tahitian hāpaina (from English half-pint); Wiktionary writes the Rapa Nui form without a macron, kept as is. Glass as a drinking vessel. No IDS match."
+  },
+  {
+   "candidate": "hare paeŋa",
+   "status": "accepted",
+   "note": "Multiword (hare 'house' + paeŋa). Manual concept for the basalt, elliptical-foundation house; culture, C1 by the rubric. No IDS match. Related to paeŋa (proposed below)."
+  },
+  {
+   "candidate": "hau",
+   "status": "accepted",
+   "note": "IDS 6-380 'thread' hau, exact. IDS also has hau for 'more' (13-160), another sense/word, not added. Concept string-lightweight-cord; 'cord' is a non-lead gloss. Base of kōhau."
+  },
+  {
+   "candidate": "ha'u",
+   "status": "accepted",
+   "note": "IDS 6-550 'hat, cap' haʔu, exact (shown in brackets, i.e. IDS marks it as possibly from English hat; Wiktionary instead gives an inherited etymology). Not to be confused with hau (string)."
+  },
+  {
+   "candidate": "kiri vaꞌe",
+   "status": "accepted",
+   "note": "Multiword (kiri 'skin' + vaʻe 'foot'), both parts already lemmas. IDS 6-510 'shoe' kiri-vaʔe, written with a hyphen; kept as a variant."
+  },
+  {
+   "candidate": "kohoa",
+   "status": "proposed",
+   "note": "Wiktionary gives only 'stick' with no reference and IDS has no match (its 'staff' is toko-toko). Concept pick is between stick-noun-plant (small thin branch, chosen) and stick-length-of-wood (a wooden implement); check the meaning in a Spanish source."
+  },
+  {
+   "candidate": "pepe",
+   "status": "accepted",
+   "note": "Wiktionary 'stool'; IDS 7-430 glosses pepe as 'chair' (exact form match). Kept as stool, the more specific Wiktionary sense; pepe noho is the chair."
+  },
+  {
+   "candidate": "pepe noho",
+   "status": "accepted",
+   "note": "Multiword compound, pepe 'stool' + noho 'stay'. Concept chair-one-person."
+  },
+  {
+   "candidate": "pukao",
+   "status": "accepted",
+   "note": "Culture noun: the topknots set on moai. Manual concept 'moai topknot' (does not touch the open moʻai concept). Spelling pukao as in Wiktionary; no IDS match."
+  },
+  {
+   "candidate": "pātia",
+   "status": "accepted",
+   "note": "Spear. Macron from Wiktionary (also Tahitian and Maori pātia). The loose IDS match patia is 'fork' (5-390), a different meaning, so IDS is not used as a source."
+  },
+  {
+   "candidate": "rei",
+   "status": "proposed",
+   "note": "Wiktionary: 'end of a boat (stern or prow)'; two lang-tools concepts, one each, both added. IDS has rei only as 'collarbone' (4-302) and 'law' (21-110, from Spanish ley), so the boat sense may be a separate word or an extension; check before accepting. Part of reimiro."
+  },
+  {
+   "candidate": "reimiro",
+   "status": "accepted",
+   "note": "Culture noun (rei + miro): the crescent-shaped pectoral ornament. Manual concept; no IDS match."
+  },
+  {
+   "candidate": "ruruki",
+   "status": "accepted",
+   "note": "Rare tool word, cited in Englert 1978 and the Diccionario etimologico (2000); level C1 as an older or rare word. Manual concept; topic objects. No IDS match."
+  },
+  {
+   "candidate": "taura",
+   "status": "accepted",
+   "note": "IDS 9-190 'rope, cord' taura, exact. Concept rope-noun-artifact."
+  },
+  {
+   "candidate": "vaka",
+   "status": "accepted",
+   "note": "Wiktionary 'canoe'; IDS 10-830 'boat' vaka, exact. A second 'boat' sense is left out on purpose: lang-tools' boat concept (c__boat-noun-artifact__9cf0070bed41) is already a new row in batch_3 (miro), so repeating it here would make the two batches clash; add the sense once batch_3 is merged."
+  },
+  {
+   "candidate": "veri",
+   "status": "accepted",
+   "note": "Tapa cloth, a craft word (B2). Wiktionary only, with no reference; IDS 'cloth' is kahu, so no IDS support."
+  },
+  {
+   "candidate": "ꞌao",
+   "status": "accepted",
+   "note": "Culture noun: the dance paddle. Glottal stop from Wiktionary (IPA /ˈʔa.o/, Kieviet 2017 p.29). IDS has ʔao only as 'rule, govern' (19-310) and the Spanish match is āo 'mundo': other words, not used. Manual concept."
+  },
+  {
+   "candidate": "Makemake",
+   "status": "accepted",
+   "note": "Proper noun kept under culture per the folder's decision. Manual concept 'creator god' (the lead gloss says what the name denotes); level C2 as a creation-story name."
+  },
+  {
+   "candidate": "Rapa Nui",
+   "status": "accepted",
+   "note": "Proper noun kept under culture per the folder's decision; three Wiktionary senses (island, people, language), each a manual concept. Spanish Wiktionary's match only repeats the name, so the Spanish glosses are AI."
+  },
+  {
+   "candidate": "Tapati",
+   "status": "accepted",
+   "note": "Proper noun kept under culture per the folder's decision (festival). IDS 14-610 has lowercase tapati as 'week' (bracketed, a loan): the festival is named after that word, which belongs to another batch if curated; not used here."
+  },
+  {
+   "candidate": "aꞌo",
+   "status": "accepted",
+   "note": "Formal speech. Glottal stop from Wiktionary (DERE, Kieviet 2017 p.29). The loose IDS match (ao 'world'; ʔao 'rule') and the Spanish match āo 'mundo' are other words, not used. Concept address-spoken-communication."
+  },
+  {
+   "candidate": "ingoa",
+   "status": "proposed",
+   "note": "Spelling disagreement: Wiktionary writes ingoa (ng for ŋ, no glottal stop), IDS 18-280 writes ʔiŋoa; the repo rule adds the IDS glottal stop (text ʻiŋoa, Wiktionary form kept as a variant), but since the sources disagree it stays proposed. Tahitian cognate iʻoa suggests the glottal stop is right."
+  },
+  {
+   "candidate": "kōhau",
+   "status": "accepted",
+   "note": "Rongorongo vocabulary (lines drawn to aid writing), from hau 'cord'; C2 by the rubric. Manual concept; no IDS match."
+  },
+  {
+   "candidate": "kōhau ika",
+   "status": "accepted",
+   "note": "Multiword (kōhau + ika, 'war casualty'): records of war casualties. Manual concept; C2 as rongorongo-tablet vocabulary."
+  },
+  {
+   "candidate": "kōhau roŋoroŋo",
+   "status": "accepted",
+   "note": "Multiword: the rongorongo script. Manual concept 'rongorongo' (slug rongorongo); a later batch adding roŋoroŋo should reuse it."
+  },
+  {
+   "candidate": "matapea",
+   "status": "accepted",
+   "note": "Culture noun (mata 'eye' + pea 'twig'): a tattoo below the eyes; three references (Englert 1978, Diccionario etimologico, Hernandez Salles). Manual concept."
+  },
+  {
+   "candidate": "matenga",
+   "status": "accepted",
+   "note": "to_standard of matenga. Wiktionary has an open etymology request; IDS 'die, dead' is mate (not matched, but likely the base). Concept death-noun-event."
+  },
+  {
+   "candidate": "paeŋa",
+   "status": "proposed",
+   "note": "Stones used for an ahu foundation (DERE 'paenga'). The loose IDS match is paʔeŋa 'side' (12-360), with a glottal stop that Wiktionary and its IPA lack; it may be the same word or another, so the spelling and meaning are to be checked. Manual concept, culture."
+  },
+  {
+   "candidate": "tapu",
+   "status": "accepted",
+   "note": "IDS 22-190 'holy, sacred' tapu, exact (alongside moʔa). Two senses, sacred and taboo; both concepts get topic culture (lang-tools gives none)."
+  },
+  {
+   "candidate": "taŋata manu",
+   "status": "accepted",
+   "note": "Multiword (taŋata 'person' + manu 'bird'): the birdman of the Orongo cult. Manual concept; culture."
+  },
+  {
+   "candidate": "taŋata roŋoroŋo",
+   "status": "accepted",
+   "note": "Multiword: rongorongo expert. Manual concept; C2."
+  },
+  {
+   "candidate": "Ŋoꞌe",
+   "status": "accepted",
+   "note": "Proper noun kept under culture per the folder's decision (DERE spells it Ngoꞌe). Reuses lang-tools' milky-way concept, with topics nature plus culture; C2 as an astronomical name."
+  },
+  {
+   "candidate": "agi",
+   "status": "skipped",
+   "note": "Excluded as loan_letters (g for ŋ). The IDS 'know' item (17-170) has ʔite and maʔa; aŋi appears only as Englert's form in its comment, and aŋi-aŋi is IDS 'understand' (17-160). No IDS form of 'know' with ŋ, so skipped; if aŋi is wanted it needs a source beyond Wiktionary's agi."
+  },
+  {
+   "candidate": "ama",
+   "status": "accepted",
+   "note": "IDS 10-832 'outrigger' ama, exact. Boat-part word, B2."
+  },
+  {
+   "candidate": "ao",
+   "status": "accepted",
+   "note": "Transitive verb 'to serve (food)' (Kieviet 2017 p.395). IDS has ao only as 'world' (1-100), a different word (also the Spanish match āo), so IDS is not used; a later batch adding the 'world/daylight' ao will share this lemma id."
+  },
+  {
+   "candidate": "ato",
+   "status": "accepted",
+   "note": "To roof (DERE 'ato'); IDS 'roof' is ruŋa (a noun), no match. Concept roof-verb-contact."
+  },
+  {
+   "candidate": "atu",
+   "status": "accepted",
+   "note": "Transitive 'to squeeze' (Du Feu 1996 p.206). IDS squeeze is haka hini / tatau, no match. Concept squeeze-verb-contact (press firmly); compress-squeeze-together is the alternative. atu has other known senses (e.g. directional particle) not in this entry."
+  },
+  {
+   "candidate": "haha'u",
+   "status": "proposed",
+   "note": "Spelling disagreement inside Wiktionary: the headword has an apostrophe (haha'u) but the IPA /ha.ˈha.u/ has no glottal stop; the loose IDS match hahau is 'air' (1-710), another word. Meaning 'to tie, tie up' is clear (IDS 'tie' is here); confirm the glottal stop."
+  },
+  {
+   "candidate": "hakapei",
+   "status": "accepted",
+   "note": "Culture verb: to slide down a slope as a sport (Englert 1978, DERE). Manual concept, topics sports and culture."
+  },
+  {
+   "candidate": "hakaꞌite",
+   "status": "accepted",
+   "note": "Teach; Wiktionary derives it from ʻite + haka (causative), spelled with the glottal stop. IDS 'teach' is hāpī / haka maʔa, so no IDS match. Concept teach-verb-communication."
+  },
+  {
+   "candidate": "haro",
+   "status": "accepted",
+   "note": "IDS 9-330 'pull' haro, exact; 9-320 'stretch' also haro (not added). Concept pull-cause-to-move; pull-apply-force is a close alternative."
+  },
+  {
+   "candidate": "hata",
+   "status": "proposed",
+   "note": "Wiktionary gives a bare 'to set, place, deposit' with no reference and IDS has no match. Close concepts: situate-verb-contact (chosen), put-abstract-location, lodge-verb-contact; check the real meaning and sense (it may also be 'set' as the sun)."
+  },
+  {
+   "candidate": "hatu",
+   "status": "accepted",
+   "note": "To weave (Du Feu 1996 p.191, DERE). IDS 19-410 has hatu as 'master, owner', a different sense; IDS 'weave' is hiro. Only the Wiktionary sense is added."
+  },
+  {
+   "candidate": "hatuhatu",
+   "status": "accepted",
+   "note": "Reduplication of hatu, 'to fold' (Du Feu, DERE). IDS 9-150 'fold' is ha-hatu, probably the same word with a different reduplication pattern; not used as a source since the form differs."
+  },
+  {
+   "candidate": "havahava",
+   "status": "accepted",
+   "note": "Stative verb 'to be muddy' (DERE); part of speech kept as Wiktionary's verb. Concept mucky (covered with mud); boggy-soil is the alternative. IDS 'mud' is rare-rare."
+  },
+  {
+   "candidate": "ha'ere",
+   "status": "accepted",
+   "note": "IDS 10-450 'walk' haʔere, exact (Maori haere is 'go'). Concept walk-advance-by-steps."
+  },
+  {
+   "candidate": "haꞌi",
+   "status": "proposed",
+   "note": "Three Wiktionary etymologies share one form. Kept: hug/embrace (best: IDS 16-300 'embrace' haʔi, exact), give/deliver, and the noun 'parcel'; dropped 'wrap up' and 'carry under the armpit'. Which sense is the everyday one (hug vs give) and the concept pick for give (give-transfer-possession vs pass-hands) need checking; part of speech is verb for the best sense."
+  },
+  {
+   "candidate": "heŋaheŋa",
+   "status": "accepted",
+   "note": "Stative verb 'to be reddish' (DERE 'henga'), reduplication of heŋa 'brightness'. Manual concept 'reddish' on purpose: lang-tools maps reddish to its red concept, whose lead gloss would clash with mea (red) from another batch. IDS 'red' is mea-mea / mea / ura-ura."
+  }
+ ]
+}
