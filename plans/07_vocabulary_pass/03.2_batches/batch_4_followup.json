@@ -1,0 +1,29 @@
+{
+ "batch": "07_vocabulary_pass/batch_4_followup",
+ "notes": [
+  {
+   "candidate": "vaka",
+   "status": "accepted",
+   "note": "the 'boat' sense batch_4 left out until batch_3 had added the boat concept"
+  }
+ ],
+ "rows": {
+  "senses": [
+   {
+    "id": "f2de2b0b9bea9cbe",
+    "lemma_id": "14290b6219f994ab",
+    "concept_id": "c__boat-noun-artifact__9cf0070bed41",
+    "is_best": false,
+    "cefr_level": "A2",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "ids"
+    ],
+    "ref": "Wiktionary 'vaka'; IDS 10-830 'boat'",
+    "status": "accepted"
+   }
+  ]
+ }
+}
