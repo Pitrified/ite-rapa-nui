@@ -16,7 +16,7 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | 1  | Data model and checker      | [`01_data_model.md`](01_data_model.md)       | done |
 | 2  | Spelling                    | [`02_spelling.md`](02_spelling.md)           | done |
 | 3  | The 20 words and the conversation | [`03_seed_words.md`](03_seed_words.md)       | done |
-| 4  | Build and flashcard page    | [`04_build_and_page.md`](04_build_and_page.md) | in progress |
+| 4  | Build and flashcard page    | [`04_build_and_page.md`](04_build_and_page.md) | done |
 
 Status values: draft / planned / in progress / done / superseded / discarded.
 
@@ -36,3 +36,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 3 seed proposal by a research subagent (5 requests, 10 s spacing): a 4-turn conversation, 20 lemmas, 23 senses, 59 glosses, 20 doubts; main agent spot-checked the attestations (translation tables, IDS forms); four doubts raised as Q7-Q10, phase 3 waits on them.
 - 2026-12-14 : Q7-Q10 answered (keep māuru-uru, confirmed by speakers on the island; POS on lemma; space for reduplication; accept the rest); phase 3 - seed rows written to data/, all accepted, data-check green.
 - 2026-12-14 : phase 4 - build and page committed (9a4d49c); waits on the user's check of the page in a browser.
+- 2026-12-14 : the user checked the page and approved it; phase 4 closed, folder done.

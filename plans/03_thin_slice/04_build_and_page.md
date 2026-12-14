@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 4 - Build and flashcard page
@@ -50,3 +50,4 @@ Context: [`00_start.md`](00_start.md); after [`03_seed_words.md`](03_seed_words.
 - A card is marked AI generated when its lemma, sense or any shown gloss is, so many cards carry the mark (an AI Spanish gloss or an AI synonym is enough).
 - One IPA value lacked the slashes the others have (`koe`); fixed in the data.
 - A headless browser run checked the page logic (flip, answer, direction, conversation, links); the look on a real screen waits for the user.
+- The user checked the page in a browser on 2026-12-14 and approved it. A word opened from the conversation lands on the Cards tab; the way back is the Conversation tab, which keeps the line reached. There is no back button on the card and no browser-history support.

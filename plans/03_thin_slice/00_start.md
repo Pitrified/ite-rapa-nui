@@ -1,6 +1,6 @@
 ---
-status: draft
-priority: 1
+status: done
+priority: 0
 description: |
   One thin slice end to end: a minimal JSONL data model with a checker, the standard spelling as code,
   about 20 Rapa Nui words curated from the open sources, one four-turn conversation, a JSON build, a flashcard drill and a conversation view on a static page.
