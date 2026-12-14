@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 3 - The 20 words and the conversation
@@ -42,3 +42,11 @@ Context: [`00_start.md`](00_start.md), Q3 and Q4; after [`01_data_model.md`](01_
 - Each word was reviewed by the main agent against its source entries.
 
 ## What the implementation found
+
+## What the implementation found
+
+- The proposal ([`03.1_seed_proposal.md`](03.1_seed_proposal.md), data in `03.2_seed/`) came from one research subagent in 5 requests; the main agent spot-checked the attestations and the user answered its doubts (`00_start.md` Q7-Q10).
+- Rows written by a script over `03.2_seed/proposal.json`, all `accepted`: 3 sources, 20 lemmas, 23 concepts, 23 senses, 59 glosses (20 AI generated), 4 sentences and 1 conversation (AI generated); `make data-check` passes.
+- Turn 2 says "fine", not "all is well": no open source gives "all" in this sense.
+- 22 of 23 concepts reuse a lang-tools id; `ia` has `manual:pronoun-he-she`.
+- English Wiktionary has no entry for ʻiorana or māuru-uru: both rest on translation tables, and māuru-uru on a speaker's confirmation too.

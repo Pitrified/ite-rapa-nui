@@ -75,6 +75,9 @@ The standard alphabet is `a e i o u ā ē ī ō ū h k m n ŋ p r t v ʻ`, with 
 A sentence also allows `. , ? !`.
 Rapa Nui has no g of its own, and the loan letters f, c, z and s are not standard in the slice.
 `Lemma.variants` forms are not checked: they keep the spelling of their source.
+Reduplication is written with a space (`riva riva`), as English Wiktionary writes it; IDS's hyphen (`riva-riva`) is kept as a variant.
+The choice is a convention of this repo, not a claim about which is correct, and the checker does not enforce it.
+A lemma holds one part of speech, as in lang-tools; a homonym such as `hā` (four, breathe) carries the label of its first sense, and its glosses carry the meanings.
 
 `to_standard` maps the marks a source wrote to the standard ones: `ꞌ` (U+A78C), `'`, `’` and `ʔ` to `ʻ`, `ng` to `ŋ`, and a vowel plus combining macron to the precomposed vowel.
 It never adds a glottal stop or a macron a source left out, and never strips a letter it does not know; restoring those is a curation step.

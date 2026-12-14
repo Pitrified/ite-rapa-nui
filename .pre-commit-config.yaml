@@ -44,7 +44,8 @@ repos:
     hooks:
       - id: detect-secrets
         args: ["--baseline", ".secrets.baseline"]
-        exclude: uv.lock
+        # data/*.jsonl holds public language data whose ids are sha1 hex, which the hex entropy check flags.
+        exclude: ^(uv\.lock|data/.*\.jsonl)$
   - repo: local
     hooks:
       - id: tool-pins
