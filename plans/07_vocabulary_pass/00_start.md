@@ -1,6 +1,6 @@
 ---
 status: in progress
-priority: 1
+priority: 0
 description: |
   A broad pass on new words: every usable Rapa Nui lemma of English Wiktionary, checked against IDS, with Spanish glosses, topics and CEFR levels, curated by agents in batches and reviewed by the main agent.
   Grows the 20-word slice to a few hundred words.
