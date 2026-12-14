@@ -7,6 +7,7 @@ from pydantic import field_validator
 
 from ite_rapa_nui.lexicon.gloss import GlossLanguage
 from ite_rapa_nui.lexicon.provenance import ProvenanceRow
+from ite_rapa_nui.lexicon.spelling import require_standard
 
 SentenceId = Annotated[str, Field(pattern=r"^s__[a-z0-9_-]+$")]
 
@@ -38,6 +39,12 @@ class Sentence(ProvenanceRow):
     text: str = Field(min_length=1)
     translations: dict[GlossLanguage, str] = Field(default_factory=dict)
     lemma_ids: list[str] = Field(default_factory=list)
+
+    @field_validator("text")
+    @classmethod
+    def _require_standard_text(cls, value: str) -> str:
+        """Reject a text outside the standard spelling, punctuation allowed."""
+        return require_standard(value, punctuation=True)
 
     @field_validator("translations")
     @classmethod

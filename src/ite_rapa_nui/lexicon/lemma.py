@@ -5,11 +5,13 @@ from typing import Literal
 from typing import Self
 
 from pydantic import Field
+from pydantic import field_validator
 from pydantic import model_validator
 
 from ite_rapa_nui.lexicon.ids import normalize_text
 from ite_rapa_nui.lexicon.provenance import ProvenanceRow
 from ite_rapa_nui.lexicon.provenance import StrictModel
+from ite_rapa_nui.lexicon.spelling import require_standard
 
 
 class PartOfSpeech(StrEnum):
@@ -76,6 +78,12 @@ class Lemma(ProvenanceRow):
     examples: list[LemmaExample] = Field(default_factory=list)
     variants: list[Variant] = Field(default_factory=list)
     ipa: str | None = None
+
+    @field_validator("text")
+    @classmethod
+    def _require_standard_text(cls, value: str) -> str:
+        """Reject a text outside the standard spelling; variants are not checked."""
+        return require_standard(value)
 
     @model_validator(mode="after")
     def _fill_normalized(self) -> Self:

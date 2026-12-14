@@ -67,12 +67,27 @@ A concept id taken as given from lang-tools, with no key to recover, leaves `sou
 
 The functions are in `ite_rapa_nui.lexicon.ids`.
 
+## Spelling
+
+Lemma and sentence text is in the standard spelling; the checker rejects a row that is not.
+The glottal stop is `ʻ` (U+02BB), long vowels are the precomposed `ā ē ī ō ū`, and the velar nasal is `ŋ` (U+014B).
+The standard alphabet is `a e i o u ā ē ī ō ū h k m n ŋ p r t v ʻ`, with space and hyphen for multiword and reduplicated forms, and capitals for proper nouns and sentence starts.
+A sentence also allows `. , ? !`.
+Rapa Nui has no g of its own, and the loan letters f, c, z and s are not standard in the slice.
+`Lemma.variants` forms are not checked: they keep the spelling of their source.
+
+`to_standard` maps the marks a source wrote to the standard ones: `ꞌ` (U+A78C), `'`, `’` and `ʔ` to `ʻ`, `ng` to `ŋ`, and a vowel plus combining macron to the precomposed vowel.
+It never adds a glottal stop or a macron a source left out, and never strips a letter it does not know; restoring those is a curation step.
+`is_standard` tells whether a text uses the standard alphabet only, with `punctuation=True` for sentences.
+The functions are in `ite_rapa_nui.lexicon.spelling`.
+
 ## Checks
 
 `make data-check` loads every table, prints the row count per table and the errors, and exits with 1 if there are any.
 The same check runs as a test over the real `data/`, so `make check` fails on a broken row.
 
 - Each line must be valid JSON and pass its model; the error names the file, the line and the row id.
+- Lemma and sentence text is in the standard spelling.
 - Ids are unique in their table.
 - The stored lemma, sense, gloss and concept ids match the recomputed ones.
 - Every reference resolves: sense to lemma and concept, gloss to concept, sentence to lemmas, conversation turn to sentence, and every source id (in `sources` and in lemma variants) to a source row.
