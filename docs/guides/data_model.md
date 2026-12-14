@@ -1,0 +1,103 @@
+# Data model
+
+The Rapa Nui data lives in `data/` as JSONL tables, one row per line.
+Each row is validated on read by a pydantic model in `src/ite_rapa_nui/lexicon/`.
+A missing file is an empty table.
+
+## Tables
+
+| File | Model | What a row is |
+| ---- | ----- | ------------- |
+| `sources.jsonl` | `Source` | a dictionary, database or page the data rests on |
+| `concepts.jsonl` | `Concept` | a meaning, independent of language |
+| `lemmas.jsonl` | `Lemma` | a Rapa Nui word in its standard spelling |
+| `senses.jsonl` | `Sense` | the link from a lemma to a concept |
+| `glosses.jsonl` | `Gloss` | a short English or Spanish answer for a concept, such as `house` or `casa` |
+| `sentences.jsonl` | `Sentence` | a Rapa Nui sentence with translations and the lemmas it uses |
+| `conversations.jsonl` | `Conversation` | an ordered dialogue, each turn a speaker and a sentence |
+
+Unknown fields are an error, so a typo in a hand-written row is caught.
+
+## Fields
+
+- `Source`: `id`, `title`, `url`, `license`, `retrieved`, `notes`.
+  The id `llm` is reserved.
+- `Concept`: `id`, `source_key`, `concepticon_id`, `definitions`, `definition_sources`, `lexfile`, `examples`, `topics`, provenance.
+- `Lemma`: `id`, `text`, `language` (always `rap`), `normalized`, `part_of_speech`, `topics`, `examples` (each `sentence` and `translation`), `variants` (each a `form` and the `source` that spells it so), `ipa`, provenance.
+  `normalized` is `text` with accents stripped and lowercased; it is filled when blank.
+  The glottal stop (U+02BB) is kept, macrons are stripped.
+- `Sense`: `id`, `lemma_id`, `concept_id`, `is_best`, `form_note`, provenance.
+- `Gloss`: `id`, `concept_id`, `language` (`en` or `es`), `text`, `is_lead`, provenance.
+  The flashcard shows the lead gloss; a concept has at most one lead per language.
+- `Sentence`: `id`, `text`, `translations` (`{"en": ..., "es": ...}`), `lemma_ids`, provenance.
+- `Conversation`: `id`, `title`, `turns` (each a `speaker` and a `sentence_id`), provenance.
+
+`part_of_speech` is one of `noun`, `verb`, `adjective`, `adverb`, `pronoun`, `numeral`, `particle`, `preposition`, `determiner`, `conjunction`, `interjection`, `proper noun`.
+
+## Provenance
+
+Every row except a source carries:
+
+- `origin`: `sourced` or `ai_generated`.
+- `sources`: the ids of the sources the row rests on.
+- `ref`: where in the source, such as an entry name.
+- `model` and `batch`: the generator of an `ai_generated` row.
+- `status`: `proposed` (the default), `accepted` or `rejected`; only accepted rows are meant to be built.
+
+A `sourced` row names at least one source and does not carry the tag `llm`.
+An `ai_generated` row carries the tag `llm` in `sources` and names a model and a batch.
+`llm` is a reserved tag, not a row of `sources.jsonl`.
+
+## Ids
+
+Ids are stored in the rows, and the checker recomputes them.
+
+| Row | Id |
+| --- | -- |
+| lemma | `sha1("rap::{NFC text}")[:16]` |
+| concept | `c__{slug}__{sha1(source_key)[:12]}` |
+| sense | `sha1("{lemma_id}::{concept_id}")[:16]` |
+| gloss | `sha1("{concept_id}::{language}::{NFC text}")[:16]` |
+| sentence | a readable slug starting `s__`, such as `s__iorana` |
+| conversation | a readable slug starting `v__`, such as `v__greeting` |
+| source | a short slug, such as `wiktionary-en` |
+
+A concept stores its `source_key` (`ili::i35545`, `manual:moai`) so the checker can verify the hash half of its id.
+A concept id taken as given from lang-tools, with no key to recover, leaves `source_key` null and is not hash checked.
+
+The functions are in `ite_rapa_nui.lexicon.ids`.
+
+## Checks
+
+`make data-check` loads every table, prints the row count per table and the errors, and exits with 1 if there are any.
+The same check runs as a test over the real `data/`, so `make check` fails on a broken row.
+
+- Each line must be valid JSON and pass its model; the error names the file, the line and the row id.
+- Ids are unique in their table.
+- The stored lemma, sense, gloss and concept ids match the recomputed ones.
+- Every reference resolves: sense to lemma and concept, gloss to concept, sentence to lemmas, conversation turn to sentence, and every source id (in `sources` and in lemma variants) to a source row.
+- A concept has at most one lead gloss per language, not counting rejected rows.
+
+Errors are `DataRowError` (a row wrong on its own) and `DataReferenceError` (a row wrong against others).
+Both carry `path`, `line` and `row_id`.
+
+## Compatibility with lang-tools
+
+The `lemmas`, `concepts` and `senses` tables use the table names, field names and id functions of lang-tools, so a row can be read by its models unchanged.
+lang-tools ignores fields it does not know, and an export of the accepted rows without the extra fields has its shape.
+The id functions are reimplemented here, not imported, and tests pin them to values computed by lang-tools.
+
+Divergences:
+
+- `language` is `rap`, an ISO 639-3 code; Rapa Nui has no ISO 639-1 code.
+- Provenance sits on the rows.
+  lang-tools keeps it on curated input rows applied by a build; here there is no bulk source to rebuild from, so the rows are the input.
+- `part_of_speech` takes more labels than lang-tools' four, because particles and pronouns matter for Rapa Nui.
+- `variants` and `ipa` are added to the lemma, so the source spellings behind a standard form are kept.
+- `source_key` and `concepticon_id` are added to the concept; lang-tools hashes the key into the id and keeps no copy.
+- `glosses`, `sources`, `sentences` and `conversations` are tables lang-tools does not have.
+  In lang-tools a card answer is the lead lemma of another language on the same concept, and example sentences live on the lemma with one translation.
+- Frequency, CEFR level, commonness, lookalikes and relations are not modeled: no corpus or graded list exists for Rapa Nui.
+
+A concept both projects know has the same id in each, so a join is an id match.
+A concept lang-tools lacks takes `manual:<slug>` as its key, the scheme lang-tools uses for its own additions.

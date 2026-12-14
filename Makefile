@@ -1,4 +1,4 @@
-.PHONY: help sync lint format typecheck test check nbstrip undev dev-fastapi-tools
+.PHONY: help sync lint format typecheck test check data-check nbstrip undev dev-fastapi-tools
 
 MAKEFLAGS += --no-print-directory
 .DEFAULT_GOAL := help
@@ -41,6 +41,9 @@ test:  ## Run the test suite
 	$(UV_RUN) pytest
 
 check: lint typecheck test  ## Run lint, typecheck and test
+
+data-check:  ## Validate data/*.jsonl: counts per table, errors, exit 1 on errors
+	$(UV_RUN) python -m ite_rapa_nui.lexicon.check
 
 nbstrip:  ## Strip notebook outputs (pre-commit only verifies, this fixes)
 	@files=$$(git ls-files '*.ipynb'); \

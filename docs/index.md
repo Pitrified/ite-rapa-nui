@@ -34,6 +34,7 @@ ite-rapa-nui/
 ├── src/ite_rapa_nui/     # Main application code
 │   ├── config/           # Pydantic models for typed settings
 │   ├── data_models/      # Pydantic base models
+│   ├── lexicon/          # Language data rows, loader and checks
 │   ├── metaclasses/      # Custom metaclasses
 │   ├── params/           # Parameters and paths
 │   └── webapp/           # FastAPI app, routers, services
@@ -51,5 +52,6 @@ ite-rapa-nui/
 - [Getting Started](getting-started.md) - Set up your development environment
 - [Guides](guides/uv.md) - Learn about the tools used in this project
 - [Params / Config pattern](guides/params_config.md) - The settings architecture; the reference code is `src/ite_rapa_nui/config/sample_config.py` and `src/ite_rapa_nui/params/sample_params.py`
+- [Data model](guides/data_model.md) - The language data tables, ids, provenance and the data check
 - [Webapp setup](guides/webapp_setup.md) - Run and extend the webapp
 - [Contributing](contributing.md) - How to contribute to this project
