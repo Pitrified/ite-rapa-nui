@@ -15,7 +15,7 @@ Publish the repo on GitHub: clean what should not be public, add CI and a Pages 
 | 1  | Public cleanup              | [`01_public_cleanup.md`](01_public_cleanup.md) | done |
 | 2  | CI workflow                 | [`02_ci.md`](02_ci.md)                         | done |
 | 3  | Pages workflow              | [`03_pages.md`](03_pages.md)                   | done |
-| 4  | First push and checks       | [`04_push.md`](04_push.md)                     | in progress |
+| 4  | First push and checks       | [`04_push.md`](04_push.md)                     | done |
 
 Status values: draft / planned / in progress / done / superseded / discarded.
 
@@ -30,3 +30,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 4 - main fast-forwarded to this branch with the user's go-ahead; waits for the user's push and the Pages setting.
 - 2026-12-14 : first push; CI failed on `tests/config/test_env_vars.py`, a template test that checked the developer's own `~/cred/ite-rapa-nui/.env` rather than code; replaced by `tests/params/test_load_env.py` (a temporary home with and without the file); the suite passes with an empty home, as on CI.
 - 2026-12-14 : second push (fff44d5): CI and Pages runs green; the live page answers 200 with the committed JSON, and a headless-Chromium run on the live URL loads 23 cards and the way back from a card; waits for the user to open it on their phone.
+- 2026-12-14 : the user checked the live page on their phone; phase 4 closed, folder done.

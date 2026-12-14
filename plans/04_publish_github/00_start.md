@@ -1,6 +1,6 @@
 ---
-status: in progress
-priority: 1
+status: done
+priority: 0
 description: |
   Publish the repo on GitHub as a public repo, with CI running the checks and the flashcard page on GitHub Pages.
   Before the first push: decide what personal details the history and the files carry, since a public history is permanent.

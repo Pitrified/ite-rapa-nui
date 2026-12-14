@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 4 - First push and checks
@@ -24,3 +24,9 @@ Context: [`00_start.md`](00_start.md); this box cannot push.
 ## Done when
 
 - CI and Pages runs green; the page returns 200 and the user has opened it on their phone.
+
+## What the implementation found
+
+- The first push failed CI on a template test that read the developer's own `~/cred` file; fixed in fff44d5 (a `load_env` test with a temporary home).
+- The first Pages run failed at `configure-pages` because Pages was not yet set to "GitHub Actions"; after the setting and the second push, it deployed.
+- The user opened the live page on their phone on 2026-12-14.
