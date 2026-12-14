@@ -28,6 +28,7 @@ Context: [`00_start.md`](00_start.md), after [`03_webapp_no_login.md`](03_webapp
 - `nokeys.env`: remove `SAMPLE_API_KEY` only if the sample params no longer read it; otherwise leave it with the sample.
 - `pyproject.toml`: a real description.
 - `scratch_space/` (Q5 a): delete the two sample folders, the post-rename checklist and the CPY001 issue draft.
+- Run `uv run --no-sync ruff format --check .` and format the Markdown files that remain, so the check is clean (phase 2 found 8 flagged).
 - Final grep for `template`, `Haystack`, `OpenAI`, `Render`, `Google`, `rename-project` outside `plans/`.
 
 ## Out of scope

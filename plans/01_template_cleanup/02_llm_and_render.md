@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 2 - Remove LLM extras and Render
@@ -36,3 +36,7 @@ Context: [`00_start.md`](00_start.md), after [`01_baseline.md`](01_baseline.md).
 - The grep finds no hit in `src/`, `tests/`, `pyproject.toml`, `nokeys.env`, or the top-level config files.
 
 ## What the implementation found
+
+- The two prod tests in `test_webapp_params.py` used the Render location only incidentally; they now run on `LOCAL`. Three Render-only tests went: 78 tests to 75.
+- `uv.lock` lost about 1250 lines with the LLM packages.
+- `ruff format --check .` reports 8 Markdown files (the agent files, the copilot instructions, three docs pages) that ruff 0.17 would reformat; `make check` and the pre-commit hook do not run that check on Markdown. Phase 4 rewrites or deletes all 8.
