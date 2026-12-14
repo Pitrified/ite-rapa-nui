@@ -14,7 +14,7 @@ A broad pass on new words from English Wiktionary, IDS and Spanish Wiktionary, c
 | 1  | Inventory of candidates        | [`01_inventory.md`](01_inventory.md)       | done |
 | 2  | Row writer                     | [`02_row_writer.md`](02_row_writer.md)     | done |
 | 3  | Curation batches               | [`03_batches.md`](03_batches.md)           | done |
-| 4  | Build, page and release        | [`04_release.md`](04_release.md)           | in progress |
+| 4  | Build, page and release        | [`04_release.md`](04_release.md)           | done |
 
 Status values: draft / planned / in progress / done / superseded / discarded.
 
@@ -37,3 +37,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 4 reviewed: the sources list on the page is built from `sources.jsonl`, which already names all three sources used; no page change needed for it.
 - 2026-12-14 : phase 4 - 0.4.0, README line, footer example in the web page guide; page checked locally on 382 cards; waits for the user's merge, push and look at the live page.
 - 2026-12-14 : Q1 answered (a): the proposed lemmas stay proposed; `03.3_held_back.md` records all 58, grouped by doubt (particles 6, spelling 17, one word or two 6, meaning 17, single source 10, adult 2), with how to resume them.
+- 2026-12-14 : the user pushed `a69521e`; CI and Pages green; the live page checked in headless Chromium (footer `v0.4.0 · a69521e`, 382 cards, level counts match) and by the user. Phase 4 and the folder done.

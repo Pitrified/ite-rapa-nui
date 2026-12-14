@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 priority: 0
 description: |
   A broad pass on new words: every usable Rapa Nui lemma of English Wiktionary, checked against IDS, with Spanish glosses, topics and CEFR levels, curated by agents in batches and reviewed by the main agent.
