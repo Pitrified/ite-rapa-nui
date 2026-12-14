@@ -1,6 +1,6 @@
 ---
-status: in progress
-priority: 1
+status: done
+priority: 0
 description: |
   Topics and CEFR levels back in the model, as lang-tools has them: topics on the concept, a CEFR level on the sense, marked estimated.
   The levels are an arbitrary, AI-assigned learner scale for Rapa Nui; the page filters cards by topic and level.
