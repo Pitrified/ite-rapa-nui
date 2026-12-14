@@ -1,5 +1,5 @@
 ---
-status: planned
+status: in progress
 ---
 
 # Phase 2 - Spelling
@@ -22,6 +22,9 @@ Context: [`00_start.md`](00_start.md), the "Spellings found" table in `02_source
 - Check the ng rule before writing it: confirm from the IDS data that no Rapa Nui form has an n followed by a g that is not ŋ (for example across a morpheme boundary); if one exists, the rule maps only where it is safe and the rest is left to curation.
 - The standard alphabet: the vowels a e i o u and ā ē ī ō ū, the consonants h k m n ŋ p r t v, ʻ, plus space and hyphen for multiword and reduplicated forms; capitals for proper nouns.
   Confirm the consonant list against IDS and Wiktionary before fixing it; record what was found.
+- Checked in the review (IDS forms of Rapa Nui, 1319, NFC): the letters are a e i o u, ā ē ī ō ū, h k m n ŋ p r t v, ʔ, space and hyphen; no form has "ng" (IDS writes ŋ), and the only n plus velar is "nk" in the loan `parankete` / `prankete` (blanket), which the rule does not touch.
+  Rapa Nui has no g of its own, so "ng" to ŋ is safe outside loanwords.
+  Four IDS forms carry f, c, z or s, all loans; the slice's `is_standard` rejects those letters, and loanwords get their own rule when the seed-vocabulary folder meets one.
 - Tests on the survey samples (`02_source_survey/01.2_samples/`): every Wiktionary and IDS sample form maps to a standard form, or the test lists why not.
 - Wire `is_standard` into the `Word` and `Sentence` model checks (a sentence also allows the punctuation it needs: `.,?!`).
 - Add the spelling rules to `docs/guides/data_model.md`.

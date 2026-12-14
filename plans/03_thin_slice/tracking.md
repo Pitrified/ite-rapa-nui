@@ -13,8 +13,8 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 
 | #  | Phase                       | Plan                                         | Status |
 | -- | --------------------------- | -------------------------------------------- | ------ |
-| 1  | Data model and checker      | [`01_data_model.md`](01_data_model.md)       | planned |
-| 2  | Spelling                    | [`02_spelling.md`](02_spelling.md)           | planned |
+| 1  | Data model and checker      | [`01_data_model.md`](01_data_model.md)       | done |
+| 2  | Spelling                    | [`02_spelling.md`](02_spelling.md)           | in progress |
 | 3  | The 20 words and the conversation | [`03_seed_words.md`](03_seed_words.md)       | planned |
 | 4  | Build and flashcard page    | [`04_build_and_page.md`](04_build_and_page.md) | planned |
 
@@ -28,3 +28,6 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : folded in Q1-Q5 as recommended; Q3 expanded and the model widened with Sentence and Conversation for one four-turn conversation, at the user's request; phases planned.
 - 2026-12-14 : compatibility check against lang-tools (8b8d086): aligned tables, field names and id functions; lang-tools' models load sample ite rows (checked in its venv); seven divergences written up with reasons; phase 2's function renamed `to_standard`; raised Q6 on the learner gloss.
 - 2026-12-14 : Q6 answered: a separate `glosses` table (several glosses per concept and language, one lead), recorded in the plans and the compatibility note.
+- 2026-12-14 : phase 1 reviewed: provenance uses lang-tools' `sources` field on every table (with the `llm` tag) instead of a second `source_ids` list; pinned lang-tools values for the id tests (lemma `hare` e42e5d21a26532fb, concept `manual:house-rap` c__house__762eda493121, their sense 6f0a83e83194f5f4, `normalized` of ʻāpī is ʻapi).
+- 2026-12-14 : phase 1 - data model and checker (f3401ea): seven tables, lang-tools ids pinned and round-tripped through lang-tools' models, make data-check; 124 tests green.
+- 2026-12-14 : phase 2 reviewed against IDS: letters confirmed, ng to ŋ safe outside loans, four loan forms with f/c/z/s left to a later rule.

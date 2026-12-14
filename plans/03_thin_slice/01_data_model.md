@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 1 - Data model and checker
@@ -13,7 +13,7 @@ Context: [`00_start.md`](00_start.md), Q1, Q2, Q5 and Q6; compatibility with lan
 
 1. Pydantic models for `Source`, `Concept`, `Lemma`, `Sense`, `Gloss`, `Sentence`, `Conversation`, with the provenance fields of Q2.
 2. A loader that reads `data/<table>.jsonl` and validates each row through its model, naming the file and line of a bad row.
-3. Cross-row checks: ids unique per table, every reference resolves (sense to lemma and concept, gloss to concept, sentence to lemmas, conversation turn to sentence, row to source), `sourced` rows name at least one source, `ai_generated` rows name a model and a batch.
+3. Cross-row checks: ids unique per table, every reference resolves (sense to lemma and concept, gloss to concept, sentence to lemmas, conversation turn to sentence, row to source), `sourced` rows name at least one source and no `llm`, `ai_generated` rows carry `llm` and name a model and a batch.
 4. The checks run in `make check`.
 
 ## Plan
@@ -28,7 +28,9 @@ Context: [`00_start.md`](00_start.md), Q1, Q2, Q5 and Q6; compatibility with lan
   - `sources.jsonl` (`Source`): `id`, `title`, `url`, `license`, `retrieved`, `notes`.
   - `sentences.jsonl` (`Sentence`): `id`, `text` (standard spelling), `translations` (`{"en": ..., "es": ...}`), `lemma_ids` (the lemmas it uses, in order, so a drill can point back to the vocabulary), provenance.
   - `conversations.jsonl` (`Conversation`): `id`, `title`, `turns` (ordered; each `speaker` and `sentence_id`), provenance.
-  - Provenance: `origin` (`sourced` / `ai_generated`), `source_ids`, `ref`, `model`, `batch`, `status` (`proposed` / `accepted` / `rejected`).
+  - Provenance: `origin` (`sourced` / `ai_generated`), `sources`, `ref`, `model`, `batch`, `status` (`proposed` / `accepted` / `rejected`).
+    `sources` is lang-tools' lemma field, used on every table: the ids of the sources a row rests on, plus the reserved tag `llm` on an `ai_generated` row (lang-tools tags generated content `llm`); `llm` is not a row of `sources.jsonl`.
+    One field rather than a separate `source_ids`, so a lemma does not carry the same list twice (review of 2026-12-14).
 - Ids are stored in the rows. The checker recomputes the lemma, sense and gloss ids and fails on a mismatch, so a row lang-tools loads keeps the id ite wrote.
   A concept row also stores its `source_key` (`ili::i35545` or `manual:moai`, an added field: lang-tools keeps it only inside the hash), so the checker can recompute the hash half of the concept id too.
   Sentence and conversation ids, which lang-tools has no function for, are readable slugs (`s__iorana`, `v__greeting`).
@@ -49,3 +51,13 @@ Context: [`00_start.md`](00_start.md), Q1, Q2, Q5 and Q6; compatibility with lan
 - `make data-check` runs on the empty tables.
 
 ## What the implementation found
+
+- Rows are plain pydantic with `extra="forbid"`, so a typo in a hand-written row fails; lang-tools ignores unknown fields instead, which is why ite's rows still load there.
+- The checker collects every error and reports them all (exit 1), instead of raising on the first; `DataRowError` is a row wrong on its own (including a wrong stored id), `DataReferenceError` a row wrong against others.
+- A rejected gloss does not count toward the one-lead rule, so a lead can be replaced without deleting history.
+- `Concept.source_key` is optional: `null` marks a reused lang-tools id whose ILI could not be recovered, and skips the hash check.
+- The default data folder comes from `IteRapaNuiPaths` built directly, because the params singleton needs `SAMPLE_API_KEY`.
+- `ruff.toml` allows ʻ as a confusable (RUF001/RUF002 flagged it); it is a letter here.
+- pydantic floor `>=2.12`, the first release supporting Python 3.14.
+- Round trip checked by the main agent: rows dumped by ite's models load in lang-tools' models (its venv) with the same lemma, concept and sense ids and the same `normalized`.
+- Tests: 53 to 124.
