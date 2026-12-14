@@ -45,7 +45,7 @@ The data model is ours to extend.
 - One standard spelling: glottal stop ʻ (U+02BB) and macrons; each source's spelling is kept as a variant (Q5).
 - Glosses in English and Spanish (Q6).
 - The FastAPI webapp from the template stays, without the Google login, for when the site stops being static (Q8).
-- Language data is CC BY-SA 4.0 (needed if Wiktionary content is used); the code keeps the template's license.
+- Language data is CC BY-SA 4.0 (needed if Wiktionary content is used), in `LICENSE-DATA`; the code is MIT, in `LICENSE` (Q9).
 - AI-generated content is allowed and marked as AI generated, until a source or a speaker confirms it.
 
 ## Sources found so far
@@ -147,4 +147,4 @@ To be spun off from this roadmap; order to be assessed.
   - b. CC BY-SA 4.0 for everything.
   - c. Another code license (Apache-2.0, GPL).
   - Recommended: a, because CC licenses are not meant for software, and MIT puts no extra terms on the code.
-  - NEW_ANS:
+  - ANS: a. Both files sit at the repo root (`LICENSE`, `LICENSE-DATA`), since the data folder is not chosen yet; the README says which covers what.

@@ -81,3 +81,9 @@ uv run pre-commit run --all-files
 ## Docs
 
 Guides live in [`docs/`](docs/index.md), as plain Markdown.
+
+## License
+
+The code is under the MIT License, in [`LICENSE`](LICENSE).
+The Rapa Nui language data (words, glosses, sentences, conversations) is under Creative Commons Attribution-ShareAlike 4.0 International, in [`LICENSE-DATA`](LICENSE-DATA), as the Wiktionary content it may draw on requires.
+Each data row records its source, for attribution.
