@@ -8,6 +8,8 @@ secrets/
 /cache/
 *.csv
 *.json
+# the built lexicon the static page loads
+!web/data/lexicon.json
 
 # ide
 .vscode/

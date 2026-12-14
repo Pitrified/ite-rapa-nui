@@ -4,7 +4,7 @@
 
 `ite-rapa-nui` (ʻite, Rapa Nui for "to know, to recognize, to see") is a public repo to learn very basic Rapa Nui.
 Today it holds a Python package, `ite_rapa_nui`, with a small FastAPI webapp (Jinja2 templates, HTMX, CORS, rate limiting, no login), a Singleton params system, and the dev tooling (uv, ruff, pyright, pytest, pre-commit).
-The Rapa Nui data and the site are not built yet.
+The Rapa Nui data lives in `data/*.jsonl` (model and checks in `src/ite_rapa_nui/lexicon/`, guide in `docs/guides/data_model.md`); `make build` writes `web/data/lexicon.json`, which the static flashcard page in `web/` loads (`make web` serves it).
 Python is 3.14 (`requires-python` in `pyproject.toml`), managed with **uv**.
 
 Each feature is planned in a numbered `plans/<NN_name>/` folder with a `00_start.md`, a `tracking.md` and numbered sub-plans.

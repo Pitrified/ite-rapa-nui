@@ -42,7 +42,7 @@ Every row except a source carries:
 - `sources`: the ids of the sources the row rests on.
 - `ref`: where in the source, such as an entry name.
 - `model` and `batch`: the generator of an `ai_generated` row.
-- `status`: `proposed` (the default), `accepted` or `rejected`; only accepted rows are meant to be built.
+- `status`: `proposed` (the default), `accepted` or `rejected`; only accepted rows are built into the web page.
 
 A `sourced` row names at least one source and does not carry the tag `llm`.
 An `ai_generated` row carries the tag `llm` in `sources` and names a model and a batch.

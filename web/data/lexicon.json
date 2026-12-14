@@ -1,0 +1,657 @@
+{
+ "cards": [
+  {
+   "glosses": {
+    "en": {
+     "lead": "one",
+     "others": []
+    },
+    "es": {
+     "lead": "uno",
+     "others": []
+    }
+   },
+   "id": "0111736aafbbe2be",
+   "ipa": "/ˈta.hi/",
+   "lemma_id": "5fa70bcc91217193",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tahi"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "fish",
+     "others": []
+    },
+    "es": {
+     "lead": "pez",
+     "others": [
+      "pescado"
+     ]
+    }
+   },
+   "id": "227f2cfd1842b71c",
+   "ipa": "/ˈi.ka/",
+   "lemma_id": "8f978090694fe416",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ika"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "eat",
+     "others": []
+    },
+    "es": {
+     "lead": "comer",
+     "others": []
+    }
+   },
+   "id": "30daab3908ec154d",
+   "ipa": null,
+   "lemma_id": "ce4599457b30b828",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kai"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "he, she",
+     "others": []
+    },
+    "es": {
+     "lead": "él, ella",
+     "others": []
+    }
+   },
+   "id": "372b984e92e89a1f",
+   "ipa": null,
+   "lemma_id": "9dc82ec0516b9f34",
+   "origin": "ai_generated",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ia"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "hello",
+     "others": [
+      "hi"
+     ]
+    },
+    "es": {
+     "lead": "hola",
+     "others": []
+    }
+   },
+   "id": "3beca916b870861e",
+   "ipa": null,
+   "lemma_id": "b8dad07629f1503e",
+   "origin": "ai_generated",
+   "part_of_speech": "interjection",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻiorana"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "how",
+     "others": []
+    },
+    "es": {
+     "lead": "cómo",
+     "others": []
+    }
+   },
+   "id": "4ed6357f2c52d8f7",
+   "ipa": null,
+   "lemma_id": "63023f6856d7e7fd",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "pe hē"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "person",
+     "others": [
+      "human being"
+     ]
+    },
+    "es": {
+     "lead": "persona",
+     "others": [
+      "ser humano"
+     ]
+    }
+   },
+   "id": "4f60f7ac1c060e6a",
+   "ipa": "/ta.ˈŋa.ta/",
+   "lemma_id": "7abea5aaf7c175b6",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "taŋata"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "five",
+     "others": []
+    },
+    "es": {
+     "lead": "cinco",
+     "others": []
+    }
+   },
+   "id": "62a6cd587fd840d9",
+   "ipa": "/ˈɾi.ma/",
+   "lemma_id": "57ff7bc14f4923b8",
+   "origin": "sourced",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "rima"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "see",
+     "others": []
+    },
+    "es": {
+     "lead": "ver",
+     "others": []
+    }
+   },
+   "id": "62d562f98c36ab72",
+   "ipa": null,
+   "lemma_id": "385e99ad13709a02",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tikeʻa"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "go",
+     "others": []
+    },
+    "es": {
+     "lead": "ir",
+     "others": []
+    }
+   },
+   "id": "63ae0efe8cb8bbf2",
+   "ipa": null,
+   "lemma_id": "4fbd57c8ed6df7bb",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids"
+   ],
+   "text": "oho"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "you",
+     "others": [
+      "you (one person)"
+     ]
+    },
+    "es": {
+     "lead": "tú",
+     "others": [
+      "usted",
+      "vos"
+     ]
+    }
+   },
+   "id": "78ac55b22881c402",
+   "ipa": "/ˈko.e/",
+   "lemma_id": "c9d69d00e4730f5f",
+   "origin": "sourced",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "koe"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "three",
+     "others": []
+    },
+    "es": {
+     "lead": "tres",
+     "others": []
+    }
+   },
+   "id": "900474c226dcd1a1",
+   "ipa": "/ˈto.ɾu/",
+   "lemma_id": "9805cb88fffa5882",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "toru"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "breathe",
+     "others": []
+    },
+    "es": {
+     "lead": "respirar",
+     "others": []
+    }
+   },
+   "id": "952df97278735380",
+   "ipa": "/ˈhaː/",
+   "lemma_id": "d2c5c4e1b7c62993",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hā"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "hand",
+     "others": [
+      "arm"
+     ]
+    },
+    "es": {
+     "lead": "mano",
+     "others": []
+    }
+   },
+   "id": "9d83fe74c41088d7",
+   "ipa": "/ˈɾi.ma/",
+   "lemma_id": "57ff7bc14f4923b8",
+   "origin": "sourced",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "rima"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "I",
+     "others": [
+      "me"
+     ]
+    },
+    "es": {
+     "lead": "yo",
+     "others": []
+    }
+   },
+   "id": "a7684a1b6f9b3d01",
+   "ipa": "/ˈau/",
+   "lemma_id": "31c5de80c9c7a7e6",
+   "origin": "sourced",
+   "part_of_speech": "pronoun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "au"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "two",
+     "others": []
+    },
+    "es": {
+     "lead": "dos",
+     "others": []
+    }
+   },
+   "id": "c3aca31a699bae4c",
+   "ipa": "/ˈɾu.a/",
+   "lemma_id": "178346c5bcca71b8",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rua"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "and",
+     "others": []
+    },
+    "es": {
+     "lead": "y",
+     "others": []
+    }
+   },
+   "id": "c477555fc08a7a10",
+   "ipa": null,
+   "lemma_id": "808dd794f7a8f6f6",
+   "origin": "ai_generated",
+   "part_of_speech": "conjunction",
+   "sources": [
+    "ids"
+   ],
+   "text": "ʻe"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "thank you",
+     "others": [
+      "thanks"
+     ]
+    },
+    "es": {
+     "lead": "gracias",
+     "others": []
+    }
+   },
+   "id": "d2a86396bd1cc4c7",
+   "ipa": null,
+   "lemma_id": "aa67cd85bdfc5bbb",
+   "origin": "ai_generated",
+   "part_of_speech": "interjection",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "māuru-uru"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "water",
+     "others": []
+    },
+    "es": {
+     "lead": "agua",
+     "others": []
+    }
+   },
+   "id": "d491e509530d0bf2",
+   "ipa": null,
+   "lemma_id": "a643e24a2e3109da",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "vai"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "goodbye",
+     "others": []
+    },
+    "es": {
+     "lead": "adiós",
+     "others": []
+    }
+   },
+   "id": "d789585f623d1895",
+   "ipa": null,
+   "lemma_id": "b8dad07629f1503e",
+   "origin": "ai_generated",
+   "part_of_speech": "interjection",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻiorana"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "house",
+     "others": [
+      "home"
+     ]
+    },
+    "es": {
+     "lead": "casa",
+     "others": []
+    }
+   },
+   "id": "e25be6136f7c12e5",
+   "ipa": "/ˈha.ɾe/",
+   "lemma_id": "e42e5d21a26532fb",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "hare"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "four",
+     "others": []
+    },
+    "es": {
+     "lead": "cuatro",
+     "others": []
+    }
+   },
+   "id": "e35982bc55b1aa03",
+   "ipa": "/ˈhaː/",
+   "lemma_id": "d2c5c4e1b7c62993",
+   "origin": "ai_generated",
+   "part_of_speech": "numeral",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hā"
+  },
+  {
+   "glosses": {
+    "en": {
+     "lead": "good",
+     "others": [
+      "fine"
+     ]
+    },
+    "es": {
+     "lead": "bueno",
+     "others": [
+      "bien"
+     ]
+    }
+   },
+   "id": "e9d65df78d904cf1",
+   "ipa": null,
+   "lemma_id": "13dba8e95657156b",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "riva"
+  }
+ ],
+ "conversations": [
+  {
+   "id": "v__greeting",
+   "origin": "ai_generated",
+   "title": "Greeting",
+   "turns": [
+    {
+     "sentence_id": "s__iorana_pe_he_koe",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__riva_riva_e_koe",
+     "speaker": "B"
+    },
+    {
+     "sentence_id": "s__riva_riva_mauru_uru",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__iorana_bye",
+     "speaker": "B"
+    }
+   ]
+  }
+ ],
+ "data_license": "CC BY-SA 4.0",
+ "sentences": [
+  {
+   "id": "s__iorana_bye",
+   "lemma_ids": [
+    "b8dad07629f1503e"
+   ],
+   "origin": "ai_generated",
+   "text": "ʻIorana!",
+   "translations": {
+    "en": "Goodbye!",
+    "es": "¡Adiós!"
+   },
+   "word_cards": {
+    "b8dad07629f1503e": "3beca916b870861e"
+   }
+  },
+  {
+   "id": "s__iorana_pe_he_koe",
+   "lemma_ids": [
+    "b8dad07629f1503e",
+    "63023f6856d7e7fd",
+    "c9d69d00e4730f5f"
+   ],
+   "origin": "ai_generated",
+   "text": "ʻIorana! Pe hē koe?",
+   "translations": {
+    "en": "Hi! How are you?",
+    "es": "¡Hola! ¿Cómo estás?"
+   },
+   "word_cards": {
+    "63023f6856d7e7fd": "4ed6357f2c52d8f7",
+    "b8dad07629f1503e": "3beca916b870861e",
+    "c9d69d00e4730f5f": "78ac55b22881c402"
+   }
+  },
+  {
+   "id": "s__riva_riva_e_koe",
+   "lemma_ids": [
+    "13dba8e95657156b",
+    "808dd794f7a8f6f6",
+    "c9d69d00e4730f5f"
+   ],
+   "origin": "ai_generated",
+   "text": "Riva riva, ʻe koe?",
+   "translations": {
+    "en": "Fine, and you?",
+    "es": "Bien, ¿y tú?"
+   },
+   "word_cards": {
+    "13dba8e95657156b": "e9d65df78d904cf1",
+    "808dd794f7a8f6f6": "c477555fc08a7a10",
+    "c9d69d00e4730f5f": "78ac55b22881c402"
+   }
+  },
+  {
+   "id": "s__riva_riva_mauru_uru",
+   "lemma_ids": [
+    "13dba8e95657156b",
+    "aa67cd85bdfc5bbb"
+   ],
+   "origin": "ai_generated",
+   "text": "Riva riva, māuru-uru.",
+   "translations": {
+    "en": "Fine, thanks.",
+    "es": "Bien, gracias."
+   },
+   "word_cards": {
+    "13dba8e95657156b": "e9d65df78d904cf1",
+    "aa67cd85bdfc5bbb": "d2a86396bd1cc4c7"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "ids",
+   "license": "CC BY 4.0",
+   "title": "IDS, Rapa Nui dictionary (Key, Weber & Weber 2007), lexibank/ids",
+   "url": "https://ids.clld.org/contributions/238"
+  },
+  {
+   "id": "wiktionary-en",
+   "license": "CC BY-SA 4.0",
+   "title": "English Wiktionary, Rapa Nui entries",
+   "url": "https://en.wiktionary.org/wiki/Category:Rapa_Nui_lemmas"
+  },
+  {
+   "id": "wiktionary-es",
+   "license": "CC BY-SA 4.0",
+   "title": "Spanish Wiktionary, Rapa Nui lemmas (Categoría:RAP:Lemas)",
+   "url": "https://es.wiktionary.org/wiki/Categor%C3%ADa:RAP:Lemas"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ʻite - learn a little Rapa Nui</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1><span lang="rap">ʻite</span></h1>
+      <p class="tagline">Learn a little Rapa Nui</p>
+      <nav aria-label="Sections" class="tabs">
+        <button type="button" class="tab" data-view="cards" aria-pressed="true">Cards</button>
+        <button type="button" class="tab" data-view="conversation" aria-pressed="false">Conversation</button>
+        <button type="button" class="tab" data-view="about" aria-pressed="false">Sources</button>
+      </nav>
+    </header>
+
+    <main>
+      <p id="status" role="status">Loading...</p>
+
+      <section id="view-cards" aria-labelledby="cards-title" hidden>
+        <h2 id="cards-title" class="visually-hidden">Flashcards</h2>
+        <div class="toolbar">
+          <button type="button" id="direction" class="secondary"></button>
+          <p id="stats" class="stats"></p>
+        </div>
+        <article id="card" class="card" aria-live="polite"></article>
+        <div class="actions">
+          <button type="button" id="flip" class="primary">Show answer</button>
+          <button type="button" id="again" class="secondary">Again</button>
+          <button type="button" id="knew" class="secondary">Knew it</button>
+        </div>
+        <p class="hint">Keyboard: space flips the card, left arrow is "again", right arrow is "knew it".</p>
+        <p><button type="button" id="reset" class="link">Reset my progress</button></p>
+      </section>
+
+      <section id="view-conversation" aria-labelledby="conv-title" hidden>
+        <h2 id="conv-title">Conversation</h2>
+        <div id="conv-picker"></div>
+        <ol id="conv-turns" class="turns"></ol>
+        <div class="actions">
+          <button type="button" id="conv-next" class="primary">Next line</button>
+          <button type="button" id="conv-restart" class="secondary">Start again</button>
+        </div>
+        <p class="hint">Tap a line to see its translation. Tap a word to open its card.</p>
+      </section>
+
+      <section id="view-about" aria-labelledby="about-title" hidden>
+        <h2 id="about-title">Sources and licenses</h2>
+        <div id="about"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

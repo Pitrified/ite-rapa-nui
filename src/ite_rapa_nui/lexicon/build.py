@@ -1,0 +1,256 @@
+"""Build ``web/data/lexicon.json``, the one file the static page loads.
+
+Only ``accepted`` rows are built; ``proposed`` and ``rejected`` rows are left out.
+A card is a sense (a lemma on a concept), not a lemma:
+the glosses hang on the concept.
+The build runs the data checker first and writes nothing when it reports errors.
+
+The output is deterministic: sorted keys, rows sorted by id, no ASCII escaping,
+a trailing newline.
+A test rebuilds from ``data/`` and compares with the committed file.
+
+Run with ``python -m ite_rapa_nui.lexicon.build``.
+"""
+
+import json
+from pathlib import Path
+import sys
+
+from loguru import logger as lg
+
+from ite_rapa_nui.lexicon.check import check_lexicon
+from ite_rapa_nui.lexicon.errors import DataError
+from ite_rapa_nui.lexicon.gloss import Gloss
+from ite_rapa_nui.lexicon.ids import LLM_SOURCE
+from ite_rapa_nui.lexicon.load import Lexicon
+from ite_rapa_nui.lexicon.load import default_data_fol
+from ite_rapa_nui.lexicon.load import load_lexicon
+from ite_rapa_nui.lexicon.provenance import Origin
+from ite_rapa_nui.lexicon.provenance import ProvenanceRow
+from ite_rapa_nui.lexicon.provenance import Status
+from ite_rapa_nui.params.env_type import EnvType
+from ite_rapa_nui.params.ite_rapa_nui_paths import IteRapaNuiPaths
+
+DATA_LICENSE = "CC BY-SA 4.0"
+LANGUAGES = ("en", "es")
+MAX_ERRORS_SHOWN = 20
+
+type Json = dict[str, object]
+
+
+class LexiconBuildError(Exception):
+    """Raised when the data has errors, so no JSON is written.
+
+    Attributes:
+        errors: The errors the checker reported.
+    """
+
+    def __init__(self, errors: list[DataError]) -> None:
+        """Build the message.
+
+        Args:
+            errors: The errors the checker reported.
+        """
+        self.errors = errors
+        super().__init__(f"Data has {len(errors)} errors, nothing built")
+
+
+def default_out_path() -> Path:
+    """Return the project's ``web/data/lexicon.json``."""
+    web_fol = IteRapaNuiPaths(env_type=EnvType.from_env_var()).web_fol
+    return web_fol / "data" / "lexicon.json"
+
+
+def _accepted[RowT: ProvenanceRow](rows: list[RowT]) -> list[RowT]:
+    """Return the accepted rows, in file order."""
+    return [row for row in rows if row.status is Status.ACCEPTED]
+
+
+def _shown_sources(rows: list[ProvenanceRow]) -> list[str]:
+    """Return the sorted source ids of rows, without the ``llm`` tag."""
+    return sorted({src for row in rows for src in row.sources if src != LLM_SOURCE})
+
+
+def _origin(rows: list[ProvenanceRow]) -> str:
+    """Return ``ai_generated`` if any row is, else ``sourced``."""
+    if any(row.origin is Origin.AI_GENERATED for row in rows):
+        return Origin.AI_GENERATED.value
+    return Origin.SOURCED.value
+
+
+def _gloss_entry(glosses: list[Gloss], language: str) -> Json:
+    """Return ``{"lead": text or None, "others": [texts]}`` for one language."""
+    in_language = [g for g in glosses if g.language == language]
+    lead = next((g.text for g in in_language if g.is_lead), None)
+    others = sorted(g.text for g in in_language if not g.is_lead)
+    return {"lead": lead, "others": others}
+
+
+def _build_cards(lexicon: Lexicon) -> tuple[list[Json], dict[str, str]]:
+    """Return the cards sorted by id and the card each lemma links to.
+
+    The link of a lemma is the card of its ``is_best`` sense, else its first.
+    """
+    concepts = {row.id for row in _accepted(lexicon.concepts.rows)}
+    lemmas = {row.id: row for row in _accepted(lexicon.lemmas.rows)}
+    glosses: dict[str, list[Gloss]] = {}
+    for gloss in _accepted(lexicon.glosses.rows):
+        glosses.setdefault(gloss.concept_id, []).append(gloss)
+
+    cards: list[Json] = []
+    link: dict[str, str] = {}
+    link_is_best: dict[str, bool] = {}
+    for sense in _accepted(lexicon.senses.rows):
+        lemma = lemmas.get(sense.lemma_id)
+        if lemma is None or sense.concept_id not in concepts:
+            continue
+        shown = glosses.get(sense.concept_id, [])
+        if not shown:
+            lg.warning(f"Sense {sense.id} has no accepted gloss, no card built")
+            continue
+        provenance: list[ProvenanceRow] = [lemma, sense, *shown]
+        cards.append(
+            {
+                "id": sense.id,
+                "lemma_id": lemma.id,
+                "text": lemma.text,
+                "part_of_speech": lemma.part_of_speech,
+                "ipa": lemma.ipa,
+                "glosses": {lang: _gloss_entry(shown, lang) for lang in LANGUAGES},
+                "origin": _origin(provenance),
+                "sources": _shown_sources(provenance),
+            },
+        )
+        if lemma.id not in link or (sense.is_best and not link_is_best[lemma.id]):
+            link[lemma.id] = sense.id
+            link_is_best[lemma.id] = sense.is_best
+    cards.sort(key=lambda card: str(card["id"]))
+    return cards, link
+
+
+def _build_sentences(lexicon: Lexicon, link: dict[str, str]) -> list[Json]:
+    """Return the accepted sentences sorted by id, each word linked to its card."""
+    sentences = [
+        {
+            "id": row.id,
+            "text": row.text,
+            "translations": dict(row.translations),
+            "lemma_ids": row.lemma_ids,
+            "word_cards": {lid: link[lid] for lid in row.lemma_ids if lid in link},
+            "origin": _origin([row]),
+        }
+        for row in _accepted(lexicon.sentences.rows)
+    ]
+    sentences.sort(key=lambda sentence: str(sentence["id"]))
+    return sentences
+
+
+def _build_conversations(lexicon: Lexicon, sentences: list[Json]) -> list[Json]:
+    """Return the accepted conversations whose sentences were all built."""
+    built = {sentence["id"] for sentence in sentences}
+    conversations: list[Json] = []
+    for row in _accepted(lexicon.conversations.rows):
+        if any(turn.sentence_id not in built for turn in row.turns):
+            lg.warning(f"Conversation {row.id} uses a sentence not built, left out")
+            continue
+        conversations.append(
+            {
+                "id": row.id,
+                "title": row.title,
+                "turns": [
+                    {"speaker": turn.speaker, "sentence_id": turn.sentence_id}
+                    for turn in row.turns
+                ],
+                "origin": _origin([row]),
+            },
+        )
+    conversations.sort(key=lambda conversation: str(conversation["id"]))
+    return conversations
+
+
+def build_lexicon(lexicon: Lexicon) -> Json:
+    """Return the page data built from the accepted rows of a lexicon.
+
+    The data is not checked here; ``build`` checks first.
+
+    Args:
+        lexicon: The loaded tables.
+
+    Returns:
+        A dict with ``data_license``, ``sources``, ``cards``, ``sentences``
+        and ``conversations``.
+    """
+    cards, link = _build_cards(lexicon)
+    sentences = _build_sentences(lexicon, link)
+    sources = [
+        {"id": row.id, "title": row.title, "url": row.url, "license": row.license}
+        for row in sorted(lexicon.sources.rows, key=lambda row: row.id)
+    ]
+    return {
+        "data_license": DATA_LICENSE,
+        "sources": sources,
+        "cards": cards,
+        "sentences": sentences,
+        "conversations": _build_conversations(lexicon, sentences),
+    }
+
+
+def dump_lexicon(data: Json) -> str:
+    """Return the page data as deterministic JSON text with a trailing newline."""
+    return json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+
+
+def build(data_fol: Path | None = None, out_path: Path | None = None) -> Path:
+    """Check the data, then write the page data.
+
+    Args:
+        data_fol: The folder holding the tables. Defaults to the project's ``data/``.
+        out_path: The file to write. Defaults to ``web/data/lexicon.json``.
+
+    Returns:
+        The file written.
+
+    Raises:
+        LexiconBuildError: If the checker reports errors; nothing is written.
+    """
+    data_fol = default_data_fol() if data_fol is None else data_fol
+    out_path = default_out_path() if out_path is None else out_path
+    lexicon = load_lexicon(data_fol)
+    errors = check_lexicon(lexicon)
+    if errors:
+        raise LexiconBuildError(errors)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(dump_lexicon(build_lexicon(lexicon)), encoding="utf-8")
+    return out_path
+
+
+def main(data_fol: Path | None = None, out_path: Path | None = None) -> int:
+    """Build the page data, print what was written; return the exit code.
+
+    Args:
+        data_fol: The folder holding the tables. Defaults to the project's ``data/``.
+        out_path: The file to write. Defaults to ``web/data/lexicon.json``.
+
+    Returns:
+        0 when the file was written, 1 when the data has errors.
+    """
+    try:
+        path = build(data_fol, out_path)
+    except LexiconBuildError as exc:
+        sys.stdout.write(f"{exc}\n")
+        for error in exc.errors[:MAX_ERRORS_SHOWN]:
+            sys.stdout.write(f"  {error}\n")
+        if len(exc.errors) > MAX_ERRORS_SHOWN:
+            sys.stdout.write(f"  ... and {len(exc.errors) - MAX_ERRORS_SHOWN} more\n")
+        return 1
+    data = json.loads(path.read_text(encoding="utf-8"))
+    sys.stdout.write(
+        f"Wrote {path}: {len(data['cards'])} cards, "
+        f"{len(data['sentences'])} sentences, "
+        f"{len(data['conversations'])} conversations\n",
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

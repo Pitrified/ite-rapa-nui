@@ -1,4 +1,4 @@
-.PHONY: help sync lint format typecheck test check data-check nbstrip undev dev-fastapi-tools
+.PHONY: help sync lint format typecheck test check data-check build web nbstrip undev dev-fastapi-tools
 
 MAKEFLAGS += --no-print-directory
 .DEFAULT_GOAL := help
@@ -44,6 +44,12 @@ check: lint typecheck test  ## Run lint, typecheck and test
 
 data-check:  ## Validate data/*.jsonl: counts per table, errors, exit 1 on errors
 	$(UV_RUN) python -m ite_rapa_nui.lexicon.check
+
+build:  ## Check data/*.jsonl, then write web/data/lexicon.json from the accepted rows
+	$(UV_RUN) python -m ite_rapa_nui.lexicon.build
+
+web:  ## Serve the static page at http://localhost:8000 (run make build first)
+	python3 -m http.server -d web 8000
 
 nbstrip:  ## Strip notebook outputs (pre-commit only verifies, this fixes)
 	@files=$$(git ls-files '*.ipynb'); \

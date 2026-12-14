@@ -3,8 +3,7 @@
 ʻite is Rapa Nui for "to know, to recognize, to see".
 This repo is for learning very basic Rapa Nui, with something a little more interactive than a word list.
 
-Today it holds a Python package, `ite_rapa_nui`, and a small FastAPI webapp.
-The Rapa Nui data and the learning site are not built yet.
+Today it holds a Python package, `ite_rapa_nui`, a small FastAPI webapp, a first slice of Rapa Nui data and a static flashcard page built from it.
 
 ## Features
 
@@ -38,6 +37,8 @@ ite-rapa-nui/
 │   ├── metaclasses/      # Custom metaclasses
 │   ├── params/           # Parameters and paths
 │   └── webapp/           # FastAPI app, routers, services
+├── data/                 # Rapa Nui language data, JSONL tables
+├── web/                  # Static flashcard page and its built data
 ├── templates/            # Jinja2 pages and partials
 ├── static/               # Project CSS and images
 ├── tests/                # Test suite
@@ -53,5 +54,6 @@ ite-rapa-nui/
 - [Guides](guides/uv.md) - Learn about the tools used in this project
 - [Params / Config pattern](guides/params_config.md) - The settings architecture; the reference code is `src/ite_rapa_nui/config/sample_config.py` and `src/ite_rapa_nui/params/sample_params.py`
 - [Data model](guides/data_model.md) - The language data tables, ids, provenance and the data check
+- [Web page](guides/web_page.md) - Build the lexicon JSON and open the static flashcard page
 - [Webapp setup](guides/webapp_setup.md) - Run and extend the webapp
 - [Contributing](contributing.md) - How to contribute to this project

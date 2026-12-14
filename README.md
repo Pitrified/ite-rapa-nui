@@ -2,7 +2,7 @@
 
 ʻite is Rapa Nui for "to know, to recognize, to see".
 This repo is for learning very basic Rapa Nui, with something a little more interactive than a word list.
-Today it holds a Python package, `ite_rapa_nui`, and a small FastAPI webapp; the Rapa Nui data and the learning site are not built yet.
+Today it holds a Python package, `ite_rapa_nui`, a small FastAPI webapp, a first slice of Rapa Nui data in `data/` and a static flashcard page in `web/`.
 
 ## Installation
 
@@ -30,6 +30,19 @@ uv run ruff format .
 uv run pyright
 uv run pytest
 ```
+
+## Flashcard page
+
+Build the page data from `data/` and serve the page:
+
+```bash
+make build
+make web
+```
+
+Then open `http://localhost:8000`.
+`make build` checks the data first and writes `web/data/lexicon.json` from the accepted rows only; the file is committed.
+See [`docs/guides/web_page.md`](docs/guides/web_page.md) for the JSON and the page.
 
 ## Environment variables
 

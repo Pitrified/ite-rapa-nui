@@ -42,6 +42,8 @@ class IteRapaNuiPaths:
         self.static_fol = self.root_fol / "static"
         # templates
         self.templates_fol = self.root_fol / "templates"
+        # static learning page and its built data
+        self.web_fol = self.root_fol / "web"
 
     def load_local_config(self) -> None:
         """Load the config for local environment."""
@@ -55,4 +57,5 @@ class IteRapaNuiPaths:
         s += f"     data_fol: {self.data_fol}\n"
         s += f"   static_fol: {self.static_fol}\n"
         s += f"templates_fol: {self.templates_fol}\n"
+        s += f"      web_fol: {self.web_fol}\n"
         return s.rstrip()
