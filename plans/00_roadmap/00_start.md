@@ -142,3 +142,9 @@ To be spun off from this roadmap; order to be assessed.
   - Recommended: a, because a static site does not use them and a smaller repo is easier for agents to read.
   - ANS: keep the FastAPI webapp, without the Google login; remove the Render config and the LLM extras.
     AI-generated content is made through the Claude Code harness (agents in a session), not by LLM calls from the repo's code.
+- Q9: The repo has no `LICENSE` file, and neither has `python-project-template`, so "the code keeps the template's license" names nothing. The repo is public, and Q2 picked CC BY-SA 4.0 for the language data.
+  - a. MIT for the code, CC BY-SA 4.0 for the data, as two files (`LICENSE` and `data/LICENSE` or wherever the data lands).
+  - b. CC BY-SA 4.0 for everything.
+  - c. Another code license (Apache-2.0, GPL).
+  - Recommended: a, because CC licenses are not meant for software, and MIT puts no extra terms on the code.
+  - NEW_ANS:
