@@ -35,7 +35,6 @@ class EnvLocationType(Enum):
     """Deployment environment location type."""
 
     LOCAL = "local"
-    RENDER = "render"
 
     @classmethod
     def from_env_var(cls, default_env: str = "local") -> EnvLocationType:

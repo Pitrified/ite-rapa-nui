@@ -7,9 +7,7 @@ from ite_rapa_nui.params.env_type import EnvType
 from ite_rapa_nui.params.sample_params import SampleParams
 
 _DEV_LOCAL = EnvType(stage=EnvStageType.DEV, location=EnvLocationType.LOCAL)
-_DEV_RENDER = EnvType(stage=EnvStageType.DEV, location=EnvLocationType.RENDER)
 _PROD_LOCAL = EnvType(stage=EnvStageType.PROD, location=EnvLocationType.LOCAL)
-_PROD_RENDER = EnvType(stage=EnvStageType.PROD, location=EnvLocationType.RENDER)
 
 
 def test_sample_params_dev_local() -> None:
@@ -20,25 +18,11 @@ def test_sample_params_dev_local() -> None:
     assert params.custom_kwargs == {"key1": "value1", "key2": "value2"}
 
 
-def test_sample_params_dev_render() -> None:
-    """Test DEV + RENDER overrides."""
-    params = SampleParams(env_type=_DEV_RENDER)
-    assert params.some_int == 7
-    assert params.nested_model_some_str == "Hello from Render (dev)!"
-
-
 def test_sample_params_prod_local() -> None:
     """Test PROD + LOCAL defaults."""
     params = SampleParams(env_type=_PROD_LOCAL)
     assert params.some_int == 42
     assert params.nested_model_some_str == "Hello, Params!"
-
-
-def test_sample_params_prod_render() -> None:
-    """Test PROD + RENDER overrides."""
-    params = SampleParams(env_type=_PROD_RENDER)
-    assert params.some_int == 42
-    assert params.nested_model_some_str == "Hello from Render (prod)!"
 
 
 def test_sample_params_secret_loaded() -> None:

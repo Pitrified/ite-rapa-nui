@@ -28,7 +28,7 @@ Pattern rules:
    a. ``_load_common_params()`` - attributes shared across **all** envs.
    b. Dispatch on ``env_type.stage`` (DEV / PROD) via ``match``; each
       branch sets or overrides stage-specific attributes and then
-      dispatches further on ``env_type.location`` (LOCAL / RENDER).
+      dispatches further on ``env_type.location`` (LOCAL).
 
 4. ``_load_common_params()`` writes values as **Python literals**, not
    ``os.getenv()`` calls.  If a value is the same in every environment,
@@ -153,8 +153,6 @@ class SampleParams:
         match self.env_type.location:
             case EnvLocationType.LOCAL:
                 self._load_dev_local_params()
-            case EnvLocationType.RENDER:
-                self._load_dev_render_params()
             case _:
                 raise UnknownEnvLocationError(self.env_type.location)
 
@@ -164,18 +162,12 @@ class SampleParams:
         No overrides needed beyond DEV stage defaults in this sample.
         """
 
-    def _load_dev_render_params(self) -> None:
-        """Set DEV + RENDER overrides."""
-        self.nested_model_some_str = "Hello from Render (dev)!"
-
     def _load_prod_params(self) -> None:
         """Set PROD-stage attributes, then dispatch on location."""
         self.some_int = 42
         match self.env_type.location:
             case EnvLocationType.LOCAL:
                 self._load_prod_local_params()
-            case EnvLocationType.RENDER:
-                self._load_prod_render_params()
             case _:
                 raise UnknownEnvLocationError(self.env_type.location)
 
@@ -184,10 +176,6 @@ class SampleParams:
 
         No overrides needed beyond PROD stage defaults in this sample.
         """
-
-    def _load_prod_render_params(self) -> None:
-        """Set PROD + RENDER overrides."""
-        self.nested_model_some_str = "Hello from Render (prod)!"
 
     def to_config(self) -> SampleConfig:
         """Assemble and return the typed config model.

@@ -1,7 +1,7 @@
 """Webapp parameters with environment-aware loading.
 
 Parameters are actual values loaded from environment variables.
-Supports ENV_STAGE_TYPE (dev/prod) and ENV_LOCATION_TYPE (local/render).
+Supports ENV_STAGE_TYPE (dev/prod) and ENV_LOCATION_TYPE (local).
 """
 
 import os
@@ -30,7 +30,7 @@ class WebappParams:
 
         Args:
             stage: Environment stage (dev/prod). Loaded from env if None.
-            location: Environment location (local/render). Loaded from env if None.
+            location: Environment location (local). Loaded from env if None.
         """
         lg.info("Loading WebappParams")
 
@@ -95,16 +95,12 @@ class WebappParams:
         return secrets.token_hex(32)
 
     def _get_default_redirect_uri(self) -> str:
-        """Get default redirect URI based on location."""
-        if self.location == EnvLocationType.RENDER:
-            # Will be overridden by GOOGLE_REDIRECT_URI env var in production
-            return "https://your-app.onrender.com/auth/google/callback"
+        """Get default redirect URI for the local server."""
         return f"http://localhost:{self.port}/auth/google/callback"
 
     def _apply_overrides(self) -> None:
         """Apply environment-specific configuration overrides."""
         is_prod = self.stage == EnvStageType.PROD
-        is_render = self.location == EnvLocationType.RENDER
 
         # Production overrides
         if is_prod:
@@ -118,13 +114,6 @@ class WebappParams:
                 raise ValueError(msg)
         else:
             self.session_https_only = False
-
-        # Render-specific overrides
-        if is_render:
-            # Render provides PORT env var
-            render_port = os.getenv("PORT")
-            if render_port:
-                self.port = int(render_port)
 
     def to_config(self) -> WebappConfig:
         """Convert params to WebappConfig."""

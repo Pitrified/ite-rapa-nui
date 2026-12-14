@@ -25,8 +25,6 @@ class IteRapaNuiPaths:
         match self.env_type.location:
             case EnvLocationType.LOCAL:
                 self.load_local_config()
-            case EnvLocationType.RENDER:
-                self.load_render_config()
             case _:
                 raise UnknownEnvLocationError(self.env_type.location)
 
@@ -47,9 +45,6 @@ class IteRapaNuiPaths:
 
     def load_local_config(self) -> None:
         """Load the config for local environment."""
-
-    def load_render_config(self) -> None:
-        """Load the config for Render environment."""
 
     def __str__(self) -> str:
         """Return the string representation of the object."""

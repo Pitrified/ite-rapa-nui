@@ -87,7 +87,7 @@ def test_webapp_params_prod_requires_secrets(clean_env: None) -> None:
     with pytest.raises(ValueError, match="SESSION_SECRET_KEY"):
         WebappParams(
             stage=EnvStageType.PROD,
-            location=EnvLocationType.RENDER,
+            location=EnvLocationType.LOCAL,
         )
 
 
@@ -98,7 +98,7 @@ def test_webapp_params_prod_with_secrets(clean_env: None) -> None:
 
     params = WebappParams(
         stage=EnvStageType.PROD,
-        location=EnvLocationType.RENDER,
+        location=EnvLocationType.LOCAL,
     )
 
     assert params.debug is False  # Forced in prod
@@ -121,21 +121,6 @@ def test_webapp_params_to_config(clean_env: None) -> None:
     assert config.port == params.port
     assert config.session.secret_key == params.session_secret_key
     assert config.google_oauth.client_id == params.google_client_id
-
-
-def test_webapp_params_render_port_override(clean_env: None) -> None:
-    """Test Render PORT environment variable overrides WEBAPP_PORT."""
-    os.environ["WEBAPP_PORT"] = "8000"
-    os.environ["PORT"] = "10000"  # Render sets this
-    os.environ["SESSION_SECRET_KEY"] = "test_secret"  # noqa: S105 # pragma: allowlist secret
-    os.environ["GOOGLE_CLIENT_ID"] = "test_client"
-
-    params = WebappParams(
-        stage=EnvStageType.PROD,
-        location=EnvLocationType.RENDER,
-    )
-
-    assert params.port == 10000
 
 
 def test_webapp_params_str(clean_env: None) -> None:
