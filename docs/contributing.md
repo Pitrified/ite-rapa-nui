@@ -5,7 +5,7 @@ Thank you for your interest in contributing to this project!
 ## Development Setup
 
 1. Fork and clone the repository
-2. Install dependencies: `uv sync --group dev`
+2. Install dependencies: `make sync`
 3. Install pre-commit hooks: `uv run pre-commit install`
 
 ## Code Style
@@ -19,8 +19,9 @@ This project uses:
 ### Style Guidelines
 
 ```python
-# ✅ Good: Clear typing, early returns, descriptive names
+# Good: Clear typing, early returns, descriptive names
 from loguru import logger as lg
+
 
 def fetch_entity(table: str, entity_id: str | None) -> dict:
     if entity_id is None:
@@ -35,8 +36,8 @@ def fetch_entity(table: str, entity_id: str | None) -> dict:
 
 1. Create a feature branch from `main`
 2. Make your changes with clear, focused commits
-3. Ensure all tests pass: `uv run pytest`
-4. Ensure code quality checks pass: `uv run ruff check . && uv run pyright`
+3. Ensure all checks pass: `make check` (lint, type check and tests)
+4. Ensure the hooks pass: `uv run pre-commit run --all-files`
 5. Update documentation if needed
 6. Submit a pull request
 
@@ -69,9 +70,8 @@ uv run pytest --cov=src/ite_rapa_nui
 
 ## Documentation
 
-- Update docs when adding new features
+- Update the Markdown guides in `docs/` when adding new features
 - Include usage examples in docstrings
-- Build and preview locally: `uv run mkdocs serve`
 
 ## Questions?
 

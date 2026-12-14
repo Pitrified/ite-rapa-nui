@@ -6,7 +6,6 @@ The `Makefile` is the task runner: one place to find every command, discoverable
 make help        # list every target with its description
 make sync        # install all dependencies (extras and groups)
 make check       # lint, typecheck and test
-make docs        # serve the docs locally
 make nbstrip     # strip notebook outputs
 ```
 
@@ -26,20 +25,20 @@ Run project code through `$(UV_RUN)`, not a bare `uv run`. The reason is below.
 `uv run` syncs the environment against `uv.lock` before it runs anything. That is usually what you
 want, and it is exactly wrong when you have deliberately installed something else into the venv.
 
-Internal libraries are pinned by git tag:
+Internal libraries are pinned by git tag, here in the `webapp` extra:
 
 ```toml
-dependencies = ["sample-lib @ git+https://github.com/Pitrified/sample-lib@v0.1.0"]
+webapp = ["fastapi-tools @ git+https://github.com/Pitrified/fastapi-tools@v0.1.0"]
 ```
 
-When you need to work on the library and its consumer at the same time, `make dev-sample-lib` runs
-`uv pip install -e ../sample-lib`. That install exists only in `.venv` - it is not in `uv.lock` -
+When you need to work on the library and its consumer at the same time, `make dev-fastapi-tools` runs
+`uv pip install -e ../fastapi-tools` (override the path with `FASTAPI_TOOLS_PATH=...`). That install exists only in `.venv` - it is not in `uv.lock` -
 so the next plain `uv run` reinstalls the pinned tag over it, with no warning:
 
 | step                             | what resolves      |
 | -------------------------------- | ------------------ |
 | `uv sync`                        | the pinned tag     |
-| `uv pip install -e ../sample-lib`| the local checkout |
+| `uv pip install -e ../fastapi-tools` | the local checkout |
 | one plain `uv run` anything      | the pinned tag     |
 
 Passing `--no-sync` keeps the editable install in place, which is why every target that runs
@@ -62,7 +61,7 @@ versions, and re-running `make dev-<lib>` is cheap when something has clobbered 
 If you want an override that cannot be reverted, run the command directly with an overlay instead:
 
 ```bash
-uv run --with-editable ../sample-lib pytest
+uv run --with-editable ../fastapi-tools pytest
 ```
 
 That layers the local checkout on top for that one command. It never touches `.venv`, so there is

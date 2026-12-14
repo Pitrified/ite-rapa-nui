@@ -11,7 +11,7 @@ a file passes one and fails the other, or the formatter rewrites what the other 
 
 The common way to get there is a range in `pyproject.toml`, such as `ruff>=0.9.6`.
 The hook stays at its `rev` while every `uv lock --upgrade` moves the environment to the newest release,
-so the two drift apart a little more with each lock update, and a new project made from this template starts drifted.
+so the two drift apart a little more with each lock update.
 
 ### The rule
 
@@ -60,9 +60,9 @@ A new ruff often brings new rules under `select = ["ALL"]`. Read what fails befo
 
 ### Bringing a drifted repository in line
 
-For a repository made from this template before the pins existed:
+For a repository that has no pins yet:
 
-1. Copy `scripts/check_tool_pins.py` and the `tool-pins` hook from this template.
+1. Copy `scripts/check_tool_pins.py` and the `tool-pins` hook from this repo.
 2. Run the script. It lists every tool whose hook and lock disagree.
 3. For each one, choose a version, usually the one in `uv.lock` since that is what the project environment has been running,
    and follow "Moving a tool to a new version" above.

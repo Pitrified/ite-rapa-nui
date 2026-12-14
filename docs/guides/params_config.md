@@ -23,8 +23,8 @@ They expose the assembled settings as a typed Config model.
 
 The reference implementations are:
 
-- [`SampleConfig`](../../reference/ite_rapa_nui/config/sample_config/) - config side
-- [`SampleParams`](../../reference/ite_rapa_nui/params/sample_params/) - params side
+- `SampleConfig` in `src/ite_rapa_nui/config/sample_config.py` - config side
+- `SampleParams` in `src/ite_rapa_nui/params/sample_params.py` - params side
 
 ---
 
@@ -86,7 +86,7 @@ client = SomeClient(api_key=config.secret_api_key.get_secret_value())
    - Call `_load_common_params()` first.
    - Dispatch on `env_type.stage` (DEV / PROD) via `match`.
    - Each stage method dispatches further on `env_type.location`
-     (LOCAL / RENDER) for fine-grained overrides.
+     (LOCAL) for fine-grained overrides.
 
 4. **Literals, not `os.getenv()`**: write non-secret values as Python
    literals in the appropriate loading method.  Use the stage / location
@@ -107,8 +107,11 @@ client = SomeClient(api_key=config.secret_api_key.get_secret_value())
 import os
 from pydantic import SecretStr
 from ite_rapa_nui.params.env_type import (
-    EnvLocationType, EnvStageType, EnvType,
-    UnknownEnvLocationError, UnknownEnvStageError,
+    EnvLocationType,
+    EnvStageType,
+    EnvType,
+    UnknownEnvLocationError,
+    UnknownEnvStageError,
 )
 from ite_rapa_nui.config.sample_config import NestedModel, SampleConfig
 
@@ -140,36 +143,26 @@ class SampleParams:
         self.secret_api_key: SecretStr = _load_secret("SAMPLE_API_KEY")
 
     def _load_dev_params(self) -> None:
-        self.some_int: int = 7   # smaller value in dev
+        self.some_int: int = 7  # smaller value in dev
         match self.env_type.location:
             case EnvLocationType.LOCAL:
                 self._load_dev_local_params()
-            case EnvLocationType.RENDER:
-                self._load_dev_render_params()
             case _:
                 raise UnknownEnvLocationError(self.env_type.location)
 
     def _load_dev_local_params(self) -> None:
         pass  # no local-specific overrides needed
 
-    def _load_dev_render_params(self) -> None:
-        self.nested_model_some_str = "Hello from Render (dev)!"
-
     def _load_prod_params(self) -> None:
         self.some_int = 42
         match self.env_type.location:
             case EnvLocationType.LOCAL:
                 self._load_prod_local_params()
-            case EnvLocationType.RENDER:
-                self._load_prod_render_params()
             case _:
                 raise UnknownEnvLocationError(self.env_type.location)
 
     def _load_prod_local_params(self) -> None:
         pass
-
-    def _load_prod_render_params(self) -> None:
-        self.nested_model_some_str = "Hello from Render (prod)!"
 
     def to_config(self) -> SampleConfig:
         return SampleConfig(
@@ -201,11 +194,13 @@ class SampleParams:
 # Wrong - do not read non-secrets from os.getenv()
 self.host: str = os.getenv("WEBAPP_HOST", "0.0.0.0")
 
+
 # Right - write the literal; use stage/location dispatch for differences
 def _load_common_params(self) -> None:
     self.host: str = "0.0.0.0"
 
-def _load_prod_render_params(self) -> None:
+
+def _load_prod_local_params(self) -> None:
     self.host = "0.0.0.0"  # same here; only override what actually changes
 ```
 
@@ -227,9 +222,10 @@ self._token = _load_secret("BOT_TOKEN")
 # Wrong - logic in __init__
 def __init__(self, env_type: EnvType) -> None:
     self.env_type = env_type
-    self.host = "0.0.0.0"   # should be in _load_common_params
+    self.host = "0.0.0.0"  # should be in _load_common_params
     if env_type.stage == EnvStageType.PROD:
         self.host = "server.example.com"
+
 
 # Right - __init__ only delegates
 def __init__(self, env_type: EnvType | None = None) -> None:
@@ -268,6 +264,7 @@ from ite_rapa_nui.params.sample_params import SampleParams
 
 DEV_LOCAL = EnvType(stage=EnvStageType.DEV, location=EnvLocationType.LOCAL)
 
+
 def test_dev_local_defaults() -> None:
     params = SampleParams(env_type=DEV_LOCAL)
     assert params.some_int == 7
@@ -280,5 +277,6 @@ this with `os.environ.setdefault(...)`:
 ```python
 # tests/conftest.py
 import os
+
 os.environ.setdefault("SAMPLE_API_KEY", "test-api-key-do-not-use-in-prod")
 ```

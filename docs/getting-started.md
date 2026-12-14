@@ -4,7 +4,7 @@ This guide will help you set up your development environment and get started wit
 
 ## Prerequisites
 
-- Python 3.13+
+- Python 3.14
 - [uv](https://docs.astral.sh/uv/) package manager
 
 ## Installation
@@ -12,36 +12,31 @@ This guide will help you set up your development environment and get started wit
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ite-rapa-nui.git
+git clone https://github.com/Pitrified/ite-rapa-nui.git
 cd ite-rapa-nui
 ```
 
 ### 2. Install Dependencies
 
 ```bash
-# Install all dependencies (including dev tools)
-uv sync --group dev
+# Install all dependencies (extras and groups)
+make sync
 
 # Or install specific groups
 uv sync --group test    # Testing only
 uv sync --group lint    # Linting only
-uv sync --group docs    # Documentation only
 ```
 
 ### 3. Verify Installation
 
 ```bash
-# Run tests
-uv run pytest
-
-# Check code style
-uv run ruff check .
-
-# Type checking
-uv run pyright
+# Lint, type check and test
+make check
 ```
 
 ## Development Workflow
+
+`make help` lists every target; see the [Makefile guide](guides/makefile.md).
 
 ### Running Tests
 
@@ -76,30 +71,15 @@ uv run pre-commit run --all-files
 
 ## Environment Configuration
 
-The project expects environment variables to be stored in `~/cred/ite_rapa_nui/.env`.
+The project expects environment variables to be stored in `~/cred/ite-rapa-nui/.env`.
+`nokeys.env` lists them with sample values; the webapp needs `SAMPLE_API_KEY` to start.
 
-!!! warning "Security"
-    Never commit `.env` files or secrets to the repository.
+Never commit `.env` files or secrets to the repository.
 
-## Building Documentation
-
-```bash
-# Install docs dependencies
-uv sync --group docs
-
-# Start local server with hot reload
-uv run mkdocs serve
-
-# Build static site
-uv run mkdocs build
-```
-
-## Renaming the Project
-
-Use the included renaming utility to customize the project for your needs:
+## Running the Webapp
 
 ```bash
-uv run rename-project
+uv run uvicorn ite_rapa_nui.webapp.app:app --reload
 ```
 
-See the [meta README](https://github.com/YOUR_USERNAME/ite-rapa-nui/blob/main/meta/README.md) for detailed instructions.
+See the [webapp setup guide](guides/webapp_setup.md) for the endpoints and settings.

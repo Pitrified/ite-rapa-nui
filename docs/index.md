@@ -1,33 +1,30 @@
-# Ite Rapa Nui
+# ʻite
 
-Welcome to the **Ite Rapa Nui** documentation.
+ʻite is Rapa Nui for "to know, to recognize, to see".
+This repo is for learning very basic Rapa Nui, with something a little more interactive than a word list.
 
-This is a Python project template designed to help you quickly bootstrap new Python projects with best practices baked in.
+Today it holds a Python package, `ite_rapa_nui`, and a small FastAPI webapp.
+The Rapa Nui data and the learning site are not built yet.
 
 ## Features
 
-- **Modern Python**: Built for Python 3.13+
-- **Dependency Management**: Uses [uv](https://docs.astral.sh/uv/) for fast, reliable dependency management
-- **Code Quality**: Pre-configured with Ruff, Pyright, and pre-commit hooks
-- **Testing**: Pytest setup with sensible defaults
-- **Documentation**: MkDocs with Material theme and auto-generated API docs
+- **Modern Python**: Python 3.14, managed with [uv](https://docs.astral.sh/uv/)
+- **Code quality**: Ruff, Pyright and pre-commit hooks
+- **Testing**: Pytest
+- **Webapp**: FastAPI on top of `fastapi-tools`, with Jinja2 templates and HTMX, without a login
+- **Params**: a Singleton params system that separates the shape of settings from their values
 
 ## Quick Start
 
 ```bash
-# Clone the template
-git clone https://github.com/YOUR_USERNAME/ite-rapa-nui.git
+git clone https://github.com/Pitrified/ite-rapa-nui.git
 cd ite-rapa-nui
 
 # Install dependencies
-uv sync
+make sync
 
-# Run tests
-uv run pytest
-
-# Start documentation server
-uv sync --group docs
-uv run mkdocs serve
+# Run lint, type check and tests
+make check
 ```
 
 ## Project Structure
@@ -35,19 +32,24 @@ uv run mkdocs serve
 ```
 ite-rapa-nui/
 ├── src/ite_rapa_nui/     # Main application code
-│   ├── config/           # Configuration management
-│   ├── data_models/      # Pydantic models
+│   ├── config/           # Pydantic models for typed settings
+│   ├── data_models/      # Pydantic base models
 │   ├── metaclasses/      # Custom metaclasses
-│   └── params/           # Parameters and paths
+│   ├── params/           # Parameters and paths
+│   └── webapp/           # FastAPI app, routers, services
+├── templates/            # Jinja2 pages and partials
+├── static/               # Project CSS and images
 ├── tests/                # Test suite
-├── docs/                 # Documentation (you are here)
+├── docs/                 # Guides (you are here)
+├── scripts/              # Helper scripts
 ├── scratch_space/        # Experimental notebooks
-└── meta/                 # Project renaming utilities
+└── plans/                # Numbered feature plans
 ```
 
 ## Next Steps
 
 - [Getting Started](getting-started.md) - Set up your development environment
 - [Guides](guides/uv.md) - Learn about the tools used in this project
-- [API Reference](reference/) - Explore the codebase
+- [Params / Config pattern](guides/params_config.md) - The settings architecture; the reference code is `src/ite_rapa_nui/config/sample_config.py` and `src/ite_rapa_nui/params/sample_params.py`
+- [Webapp setup](guides/webapp_setup.md) - Run and extend the webapp
 - [Contributing](contributing.md) - How to contribute to this project

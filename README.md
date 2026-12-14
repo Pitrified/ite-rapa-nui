@@ -1,84 +1,83 @@
-# Ite rapa nui
+# ʻite
+
+ʻite is Rapa Nui for "to know, to recognize, to see".
+This repo is for learning very basic Rapa Nui, with something a little more interactive than a word list.
+Today it holds a Python package, `ite_rapa_nui`, and a small FastAPI webapp; the Rapa Nui data and the learning site are not built yet.
 
 ## Installation
 
-### Setup `uv`
-
-To install the package:
-
-Setup [`uv`](https://docs.astral.sh/uv/getting-started/installation/).
-
-### Install the package
-
-Run the following command:
+Install [`uv`](https://docs.astral.sh/uv/getting-started/installation/), then install the package with all extras and dependency groups:
 
 ```bash
-uv sync --all-extras --all-groups
+make sync
+```
+
+`make help` lists every target.
+
+## Checks
+
+Run lint, type check and tests:
+
+```bash
+make check
+```
+
+Or one at a time:
+
+```bash
+uv run ruff check .
+uv run ruff format .
+uv run pyright
+uv run pytest
+```
+
+## Environment variables
+
+Create a `.env` file at `~/cred/ite-rapa-nui/.env`; `nokeys.env` lists the variables with sample values:
+
+```bash
+# standard env var to check for env vars loading
+ITE_RAPA_NUI_SAMPLE_ENV_VAR=sample
+
+# read by SampleParams; the app does not start without it
+SAMPLE_API_KEY=sample
+
+# required in production, generated at startup in dev
+SESSION_SECRET_KEY=some-secret-value
+```
+
+Never commit the `.env` file.
+For VSCode to recognize the environment file, add the following line to the workspace settings file (`.vscode/settings.json`), with an absolute path:
+
+```json
+"python.envFile": "/home/<user>/cred/ite-rapa-nui/.env"
+```
+
+## Webapp
+
+Start the development server:
+
+```bash
+uv run uvicorn ite_rapa_nui.webapp.app:app --reload
+```
+
+The app has no login.
+See [`docs/guides/webapp_setup.md`](docs/guides/webapp_setup.md) for the endpoints and settings.
+
+## Pre-commit
+
+Install the hooks:
+
+```bash
+uv run pre-commit install
+```
+
+Run them against all the files:
+
+```bash
+uv run pre-commit run --all-files
 ```
 
 ## Docs
 
-Docs are available at [https://pitrified.github.io/ite-rapa-nui/](https://pitrified.github.io/ite-rapa-nui/).
-
-## Setup
-
-### Environment Variables
-
-To setup the package, create a `.env` file in `~/cred/ite_rapa_nui/.env` with the following content:
-
-```bash
-ITE_RAPA_NUI_SAMPLE_ENV_VAR=sample
-```
-
-And for VSCode to recognize the environment file, add the following line to the
-workspace [settings file](.vscode/settings.json):
-
-```json
-"python.envFile": "/home/pmn/cred/ite_rapa_nui/.env"
-```
-
-Note that the path to the `.env` file should be absolute.
-
-### Pre-commit
-
-To install the pre-commit hooks, run the following command:
-
-```bash
-pre-commit install
-```
-
-Run against all the files:
-
-```bash
-pre-commit run --all-files
-```
-
-### Linting
-
-Use pyright for type checking:
-
-```bash
-uv run pyright
-```
-
-Use ruff for linting:
-
-```bash
-uv run ruff check --fix
-uv run ruff format
-```
-
-### Testing
-
-To run the tests, use the following command:
-
-```bash
-uv run pytest
-```
-
-or use the VSCode interface.
-
-## IDEAs
-
-- [x] too
-- [ ] many
+Guides live in [`docs/`](docs/index.md), as plain Markdown.
