@@ -38,3 +38,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 4 - build and page committed (9a4d49c); waits on the user's check of the page in a browser.
 - 2026-12-14 : the user checked the page and approved it; phase 4 closed, folder done.
 - 2026-12-14 : follow-up asked by the user after the page check: a card opened from a conversation word gets a "Back to the conversation" link, and the browser back button and Escape return there too (history entry per opened card); tested by a headless-Chrome click-through on a scratch copy.
+- 2026-12-14 : follow-up: Playwright 1.63.0 in the test group (matches the cached Chromium 1243; 1.66 would have needed a new build), and tests/web/test_page.py drives the page in headless Chromium (2c27bba); 198 tests.
