@@ -133,3 +133,27 @@ def test_answering_hides_the_back_link(page: Page) -> None:
     page.locator("#knew").click()
     expect(page.locator("#view-cards")).to_be_visible()
     expect(page.locator("#back-row")).to_be_hidden()
+
+
+def test_footer_shows_version_and_local(page: Page) -> None:
+    """Without build.json the footer shows the built version and ``local``."""
+    version = page.evaluate("state.data.app_version")
+    expect(page.locator("#version")).to_have_text(f"v{version} · local")
+
+
+def test_footer_shows_the_deployed_commit(browser: Browser, base_url: str) -> None:
+    """With the build.json a deploy writes, the footer shows the short commit."""
+    context = browser.new_context()
+    tab = context.new_page()
+    tab.route(
+        "**/build.json",
+        lambda route: route.fulfill(
+            json={"commit": "0123456789abcdef", "deployed": "2026-12-14T00:00:00Z"}
+        ),
+    )
+    tab.goto(base_url)
+    expect(tab.locator("#version")).to_contain_text("· 0123456")
+    expect(tab.locator("#version")).to_have_attribute(
+        "title", "Deployed 2026-12-14T00:00:00Z"
+    )
+    context.close()

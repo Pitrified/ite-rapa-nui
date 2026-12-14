@@ -449,6 +449,24 @@ function wire() {
   document.addEventListener("keydown", onKeydown);
 }
 
+// The version comes from the built data; the deployed commit from build.json,
+// which only the Pages deploy writes, fetched past the cache on every load.
+async function renderVersion() {
+  const line = $("version");
+  let deploy = "local";
+  try {
+    const response = await fetch("build.json", { cache: "no-store" });
+    if (response.ok) {
+      const build = await response.json();
+      deploy = String(build.commit ?? "").slice(0, 7) || "local";
+      line.title = `Deployed ${build.deployed ?? "at an unknown time"}`;
+    }
+  } catch {
+    // no build.json: a local copy
+  }
+  line.textContent = `v${state.data.app_version ?? "?"} · ${deploy}`;
+}
+
 async function start() {
   const status = $("status");
   try {
@@ -481,6 +499,7 @@ async function start() {
   }
   renderConversation();
   renderAbout();
+  renderVersion();
   history.replaceState({ view: "cards" }, "");
   setView("cards");
 }

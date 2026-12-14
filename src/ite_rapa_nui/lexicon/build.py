@@ -15,6 +15,7 @@ Run with ``python -m ite_rapa_nui.lexicon.build``.
 import json
 from pathlib import Path
 import sys
+import tomllib
 
 from loguru import logger as lg
 
@@ -53,6 +54,18 @@ class LexiconBuildError(Exception):
         """
         self.errors = errors
         super().__init__(f"Data has {len(errors)} errors, nothing built")
+
+
+def project_version() -> str:
+    """Return the project version, read from ``pyproject.toml``.
+
+    The page shows it, so a reload tells a new build from a cached one.
+    It is read from the file, not from the installed package's metadata,
+    which only follows a bump after the next ``uv sync``.
+    """
+    root_fol = IteRapaNuiPaths(env_type=EnvType.from_env_var()).root_fol
+    with (root_fol / "pyproject.toml").open("rb") as f:
+        return tomllib.load(f)["project"]["version"]
 
 
 def default_out_path() -> Path:
@@ -177,8 +190,8 @@ def build_lexicon(lexicon: Lexicon) -> Json:
         lexicon: The loaded tables.
 
     Returns:
-        A dict with ``data_license``, ``sources``, ``cards``, ``sentences``
-        and ``conversations``.
+        A dict with ``app_version``, ``data_license``, ``sources``, ``cards``,
+        ``sentences`` and ``conversations``.
     """
     cards, link = _build_cards(lexicon)
     sentences = _build_sentences(lexicon, link)
@@ -187,6 +200,7 @@ def build_lexicon(lexicon: Lexicon) -> Json:
         for row in sorted(lexicon.sources.rows, key=lambda row: row.id)
     ]
     return {
+        "app_version": project_version(),
         "data_license": DATA_LICENSE,
         "sources": sources,
         "cards": cards,

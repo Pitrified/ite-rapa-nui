@@ -4,6 +4,7 @@ from collections.abc import Callable
 import copy
 import json
 from pathlib import Path
+import re
 
 import pytest
 
@@ -13,6 +14,7 @@ from ite_rapa_nui.lexicon.build import build_lexicon
 from ite_rapa_nui.lexicon.build import default_out_path
 from ite_rapa_nui.lexicon.build import dump_lexicon
 from ite_rapa_nui.lexicon.build import main
+from ite_rapa_nui.lexicon.build import project_version
 from ite_rapa_nui.lexicon.ids import concept_id
 from ite_rapa_nui.lexicon.ids import gloss_id
 from ite_rapa_nui.lexicon.ids import lemma_id
@@ -99,6 +101,7 @@ def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
     """The fixture set builds one card, one sentence linked to it, one conversation."""
     data = build_lexicon(load_lexicon(write_data(accepted)))
     assert data["data_license"] == "CC BY-SA 4.0"
+    assert data["app_version"] == project_version()
     assert data["sources"] == [
         {"id": "wikt", "title": "Wiktionary", "url": None, "license": "CC BY-SA 4.0"},
     ]
@@ -289,3 +292,17 @@ def test_committed_build_is_fresh() -> None:
     lexicon = load_lexicon(default_data_fol())
     expected = dump_lexicon(build_lexicon(lexicon))
     assert default_out_path().read_text(encoding="utf-8") == expected
+
+
+def test_project_version_matches_pyproject() -> None:
+    """The version is ``pyproject.toml``'s, in MAJOR.MINOR.PATCH form."""
+    version = project_version()
+    assert re.fullmatch(r"\d+\.\d+\.\d+", version)
+    pyproject = Path(__file__).resolve().parents[2] / "pyproject.toml"
+    assert f'version = "{version}"' in pyproject.read_text(encoding="utf-8")
+
+
+def test_committed_build_has_the_current_version() -> None:
+    """A version bump without a rebuild fails here, with a clear message."""
+    committed = json.loads(default_out_path().read_text(encoding="utf-8"))
+    assert committed["app_version"] == project_version(), "run make build"
