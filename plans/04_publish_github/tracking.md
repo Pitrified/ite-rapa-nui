@@ -28,3 +28,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 2 - CI workflow (checks, data check, pre-commit, Playwright Chromium), badge and guide; YAML parsed, actionlint not run (blocked), first run waits for the push.
 - 2026-12-14 : phase 3 - Pages workflow deploying web/ as it is; README and guide link the live URL; waits for the push.
 - 2026-12-14 : phase 4 - main fast-forwarded to this branch with the user's go-ahead; waits for the user's push and the Pages setting.
+- 2026-12-14 : first push; CI failed on `tests/config/test_env_vars.py`, a template test that checked the developer's own `~/cred/ite-rapa-nui/.env` rather than code; replaced by `tests/params/test_load_env.py` (a temporary home with and without the file); the suite passes with an empty home, as on CI.
