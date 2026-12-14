@@ -12,16 +12,17 @@ Context: [`00_start.md`](00_start.md), the "Spellings found" table in `02_source
 
 ## Goals
 
-1. `normalize(form) -> str` mapping ꞌ (U+A78C), ' (U+0027), ’ (U+2019), ʔ (U+0294) to ʻ; ng to ŋ; a vowel plus combining macron (U+0304) to the precomposed vowel (NFC).
+1. `to_standard(form) -> str` mapping ꞌ (U+A78C), ' (U+0027), ’ (U+2019), ʔ (U+0294) to ʻ; ng to ŋ; a vowel plus combining macron (U+0304) to the precomposed vowel (NFC).
 2. `is_standard(form) -> bool` over the standard alphabet, used by the phase 1 checker on `Word.form`.
 
 ## Plan
 
 - Module `src/ite_rapa_nui/lexicon/spelling.py`.
+  Not named `normalize`: `Lemma.normalized` keeps lang-tools' meaning (accents stripped, lowercased), see `01.1_langtools_compat.md`.
 - Check the ng rule before writing it: confirm from the IDS data that no Rapa Nui form has an n followed by a g that is not ŋ (for example across a morpheme boundary); if one exists, the rule maps only where it is safe and the rest is left to curation.
 - The standard alphabet: the vowels a e i o u and ā ē ī ō ū, the consonants h k m n ŋ p r t v, ʻ, plus space and hyphen for multiword and reduplicated forms; capitals for proper nouns.
   Confirm the consonant list against IDS and Wiktionary before fixing it; record what was found.
-- Tests on the survey samples (`02_source_survey/01.2_samples/`): every Wiktionary and IDS sample form normalizes to a standard form, or the test lists why not.
+- Tests on the survey samples (`02_source_survey/01.2_samples/`): every Wiktionary and IDS sample form maps to a standard form, or the test lists why not.
 - Wire `is_standard` into the `Word` and `Sentence` model checks (a sentence also allows the punctuation it needs: `.,?!`).
 - Add the spelling rules to `docs/guides/data_model.md`.
 

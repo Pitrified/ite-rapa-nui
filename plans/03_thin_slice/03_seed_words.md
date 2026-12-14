@@ -21,8 +21,9 @@ Context: [`00_start.md`](00_start.md), Q3 and Q4; after [`01_data_model.md`](01_
 - Pick the rest of the list (Q3, expanded): from English Wiktionary's Rapa Nui lemmas, a spread of everyday nouns (house, water, fish, person, ...), a few verbs (eat, go, see), pronouns, numerals 1 to 5, and a greeting, preferring entries with references and IPA; at least one homonym (`hā`).
   Show the list in this sub-plan before writing rows.
 - For each word: fetch its English Wiktionary entry (and Spanish Wiktionary where it exists) through the API, 10 s between requests to one site; find its IDS form in the survey's downloaded IDS data or a fresh download.
-- Write the standard form through `normalize`; add a missing glottal stop or macron only where IDS has it, and record the source spellings as variants.
-- English glosses from Wiktionary, shortened for a flashcard where needed, keeping the meaning; Spanish glosses from Spanish Wiktionary or AI generated per Q4.
+- Concepts: look each meaning up in lang-tools' built lexicon (`~/repos/lang-tools/data/lexicon/`, through the English lemma and its senses) and reuse its concept id; a meaning lang-tools lacks gets a `manual:<slug>` key.
+- Write the standard form through `to_standard`; add a missing glottal stop or macron only where IDS has it, and record the source spellings as variants.
+- Glosses as rows of `glosses.jsonl`: English from Wiktionary, shortened for a flashcard where needed, keeping the meaning; Spanish from Spanish Wiktionary or AI generated per Q4; one lead per concept and language.
 - Skip an entry whose only reference is the kohaumotu copy of Englert (survey provenance note).
 - Every row carries its provenance; curated choices that are the agent's (a shortened gloss, a picked form) are recorded in `ref` or a note.
 - The curation runs as a subagent on the main model at high effort, writing to the scratchpad; the main agent reviews every row before it goes into `data/`.

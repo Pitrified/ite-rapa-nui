@@ -80,3 +80,12 @@ Four phases, each ending with `make check` green:
   - b. Only as a separate command.
   - Recommended: a, because a broken data row should fail the same gate as broken code.
   - ANS: a, as recommended.
+- Q6: Raised by the lang-tools compatibility check (`01.1_langtools_compat.md`). Where does the short learner gloss ("house", "casa") live?
+  In lang-tools a card's answer is the lead lemma of the other language on the same concept, and `Concept.definitions` holds a dictionary definition; ite stores no English or Spanish lemmas.
+  - a. A `glosses` field on the concept (per language, like `definitions`), added by ite; `definitions` filled only where a definition-style text exists. Joined with lang-tools, `glosses` maps to its lead translations.
+  - b. Put the short gloss in `definitions` and accept that it reads differently from lang-tools' definitions.
+  - c. Store English and Spanish lemmas and senses too, as lang-tools does, and derive the card answer from them.
+  - Recommended: a, because it keeps `definitions` meaning what it means in lang-tools at the cost of one added field, while c doubles the rows of the slice for no learner gain yet.
+  - ANS: d, a separate `glosses` table, after the user asked for one so a concept can hold more than one gloss per language.
+    A row is `id`, `concept_id`, `language`, `text`, `is_lead`, provenance; the id is `sha1("{concept_id}::{language}::{text}")[:16]`, in the style of lang-tools' sense id; at most one lead per concept and language; the flashcard takes the accepted lead.
+    It is closer to lang-tools than a: there a concept has several lemmas per language linked by senses, and `is_lead` picks the card's answer; a gloss row maps to one English or Spanish lemma plus its sense on a join, so c stays reachable without storing full lemmas now.

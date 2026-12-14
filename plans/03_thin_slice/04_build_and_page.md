@@ -18,7 +18,7 @@ Context: [`00_start.md`](00_start.md); after [`03_seed_words.md`](03_seed_words.
 
 ## Plan
 
-- Build module `src/ite_rapa_nui/lexicon/build.py` and a `make build` target; the JSON holds the cards (word, form, pos, glosses, origin, sources), the conversation with its sentences, and a sources list; a test checks its shape and that non-accepted rows are left out.
+- Build module `src/ite_rapa_nui/lexicon/build.py` and a `make build` target; the JSON holds the cards (lemma, text, part of speech, the accepted lead gloss per language of each concept with the other glosses beside it, origin, sources), the conversation with its sentences, and a sources list; a test checks its shape and that non-accepted rows are left out.
   Whether the built JSON is committed: yes for now, so the page works from a plain checkout and later from GitHub Pages without a build step.
 - `web/index.html`, `web/app.js`, `web/style.css`: one card at a time, flip on tap, "knew it" / "again", direction toggle, a count of cards seen; progress keyed by word id in `localStorage` (it may be lost, nothing important lives there).
   Fonts must render ʻ, ŋ and the macrons: check on the page.
