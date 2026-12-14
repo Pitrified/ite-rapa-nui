@@ -78,8 +78,6 @@ def test_strict_csp_on_app_pages(client: TestClient) -> None:
     assert "script-src 'self' 'unsafe-inline'" not in csp
     # style-src allows 'unsafe-inline' (required by HTMX swap transitions)
     assert "style-src 'self' 'unsafe-inline'" in csp
-    # Google profile images allowed
-    assert "lh3.googleusercontent.com" in csp
 
 
 def test_strict_csp_on_api_routes(client: TestClient) -> None:

@@ -18,8 +18,6 @@ def clean_env() -> Generator[None]:
         "WEBAPP_PORT",
         "WEBAPP_DEBUG",
         "SESSION_SECRET_KEY",
-        "GOOGLE_CLIENT_ID",
-        "GOOGLE_CLIENT_SECRET",
         "CORS_ALLOWED_ORIGINS",
     ]
     original = {k: os.environ.get(k) for k in webapp_vars}
@@ -55,7 +53,6 @@ def test_webapp_params_from_env(clean_env: None) -> None:
     os.environ["WEBAPP_PORT"] = "9000"
     os.environ["WEBAPP_DEBUG"] = "true"
     os.environ["SESSION_SECRET_KEY"] = "test_secret_key"  # noqa: S105 # pragma: allowlist secret
-    os.environ["GOOGLE_CLIENT_ID"] = "test_client_id"
 
     params = WebappParams(
         stage=EnvStageType.DEV,
@@ -66,7 +63,6 @@ def test_webapp_params_from_env(clean_env: None) -> None:
     assert params.port == 9000
     assert params.debug is True
     assert params.session_secret_key == "test_secret_key"  # noqa: S105 # pragma: allowlist secret
-    assert params.google_client_id == "test_client_id"
 
 
 def test_webapp_params_cors_from_env(clean_env: None) -> None:
@@ -94,7 +90,6 @@ def test_webapp_params_prod_requires_secrets(clean_env: None) -> None:
 def test_webapp_params_prod_with_secrets(clean_env: None) -> None:
     """Test WebappParams works in prod with required secrets."""
     os.environ["SESSION_SECRET_KEY"] = "production_secret_key"  # noqa: S105 # pragma: allowlist secret
-    os.environ["GOOGLE_CLIENT_ID"] = "production_client_id"
 
     params = WebappParams(
         stage=EnvStageType.PROD,
@@ -108,7 +103,6 @@ def test_webapp_params_prod_with_secrets(clean_env: None) -> None:
 def test_webapp_params_to_config(clean_env: None) -> None:
     """Test WebappParams.to_config() creates valid WebappConfig."""
     os.environ["SESSION_SECRET_KEY"] = "test_secret"  # noqa: S105 # pragma: allowlist secret
-    os.environ["GOOGLE_CLIENT_ID"] = "test_client"
 
     params = WebappParams(
         stage=EnvStageType.DEV,
@@ -120,7 +114,6 @@ def test_webapp_params_to_config(clean_env: None) -> None:
     assert config.host == params.host
     assert config.port == params.port
     assert config.session.secret_key == params.session_secret_key
-    assert config.google_oauth.client_id == params.google_client_id
 
 
 def test_webapp_params_str(clean_env: None) -> None:

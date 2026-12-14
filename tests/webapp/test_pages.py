@@ -1,7 +1,6 @@
-"""Tests for HTML page routes (landing, dashboard, error, partials)."""
+"""Tests for HTML page routes (landing, error, static assets)."""
 
 from fastapi.testclient import TestClient
-from fastapi_tools.schemas.auth import SessionData
 
 
 class TestLandingPage:
@@ -13,111 +12,10 @@ class TestLandingPage:
         assert response.status_code == 200
         assert "text/html" in response.headers["content-type"]
 
-    def test_landing_contains_login_link(self, client: TestClient) -> None:
-        """Landing page contains a Google login link."""
-        response = client.get("/")
-        assert response.status_code == 200
-        assert "/auth/google/login" in response.text
-
     def test_landing_contains_app_name(self, client: TestClient) -> None:
         """Landing page renders the application name."""
         response = client.get("/")
         assert "Test API" in response.text
-
-    def test_landing_with_error_param(self, client: TestClient) -> None:
-        """Landing page displays flash message for OAuth error."""
-        response = client.get("/?error=auth_failed")
-        assert response.status_code == 200
-        assert "Authentication failed" in response.text
-
-    def test_landing_with_unknown_error(self, client: TestClient) -> None:
-        """Landing page handles unknown error codes gracefully."""
-        response = client.get("/?error=something_weird")
-        assert response.status_code == 200
-        assert "something_weird" in response.text
-
-    def test_landing_redirects_when_authenticated(
-        self,
-        authenticated_client: TestClient,
-    ) -> None:
-        """Authenticated users are redirected to /dashboard."""
-        response = authenticated_client.get("/", follow_redirects=False)
-        assert response.status_code == 302
-        assert response.headers["location"] == "/dashboard"
-
-
-class TestDashboardPage:
-    """Tests for GET /dashboard."""
-
-    def test_dashboard_authenticated(
-        self,
-        authenticated_client: TestClient,
-        mock_session_data: SessionData,
-    ) -> None:
-        """Authenticated users see the dashboard with their info."""
-        response = authenticated_client.get("/dashboard")
-        assert response.status_code == 200
-        assert "text/html" in response.headers["content-type"]
-        assert mock_session_data.name in response.text
-
-    def test_dashboard_unauthenticated_redirects(
-        self,
-        client: TestClient,
-    ) -> None:
-        """Unauthenticated users are redirected to landing page."""
-        response = client.get(
-            "/dashboard",
-            follow_redirects=False,
-            headers={"accept": "text/html"},
-        )
-        assert response.status_code == 302
-        assert response.headers["location"] == "/"
-
-    def test_dashboard_contains_logout(
-        self,
-        authenticated_client: TestClient,
-    ) -> None:
-        """Dashboard contains a logout form/button."""
-        response = authenticated_client.get("/dashboard")
-        assert response.status_code == 200
-        assert "/auth/logout" in response.text
-
-    def test_dashboard_contains_htmx_partial(
-        self,
-        authenticated_client: TestClient,
-    ) -> None:
-        """Dashboard loads user card via HTMX partial."""
-        response = authenticated_client.get("/dashboard")
-        assert response.status_code == 200
-        assert "hx-get" in response.text
-        assert "/pages/partials/user-card" in response.text
-
-
-class TestUserCardPartial:
-    """Tests for GET /pages/partials/user-card."""
-
-    def test_user_card_authenticated(
-        self,
-        authenticated_client: TestClient,
-        mock_session_data: SessionData,
-    ) -> None:
-        """Partial returns user card HTML fragment (no full page)."""
-        response = authenticated_client.get("/pages/partials/user-card")
-        assert response.status_code == 200
-        assert "text/html" in response.headers["content-type"]
-        assert mock_session_data.name in response.text
-        assert mock_session_data.email in response.text
-        # Should be a fragment, not a full page
-        assert "<!DOCTYPE html>" not in response.text
-
-    def test_user_card_unauthenticated(self, client: TestClient) -> None:
-        """Unauthenticated request to partial returns 401 or redirect."""
-        response = client.get(
-            "/pages/partials/user-card",
-            follow_redirects=False,
-        )
-        # API client gets 401, browser would get redirect
-        assert response.status_code in {302, 401}
 
 
 class TestErrorPage:

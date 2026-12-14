@@ -72,16 +72,8 @@ class WebappParams:
             os.getenv("RATE_LIMIT_AUTH_REQUESTS_PER_MINUTE", "10")
         )
 
-        # Public base URL for building absolute links (not used for OAuth)
+        # Public base URL for building absolute links
         self.public_base_url: str | None = os.getenv("PUBLIC_BASE_URL") or None
-
-        # Google OAuth settings
-        self.google_client_id: str = os.getenv("GOOGLE_CLIENT_ID", "")
-        self.google_client_secret: str = os.getenv("GOOGLE_CLIENT_SECRET", "")
-        # Avoid eager evaluation of _get_default_redirect_uri()
-        self.google_redirect_uri: str = (
-            os.getenv("GOOGLE_REDIRECT_URI") or self._get_default_redirect_uri()
-        )
 
         # Apply environment-specific overrides
         self._apply_overrides()
@@ -94,10 +86,6 @@ class WebappParams:
         )
         return secrets.token_hex(32)
 
-    def _get_default_redirect_uri(self) -> str:
-        """Get default redirect URI for the local server."""
-        return f"http://localhost:{self.port}/auth/google/callback"
-
     def _apply_overrides(self) -> None:
         """Apply environment-specific configuration overrides."""
         is_prod = self.stage == EnvStageType.PROD
@@ -108,9 +96,6 @@ class WebappParams:
             self.session_https_only = True
             if not self.session_secret_key:
                 msg = "SESSION_SECRET_KEY is required in production"
-                raise ValueError(msg)
-            if not self.google_client_id:
-                msg = "GOOGLE_CLIENT_ID is required in production"
                 raise ValueError(msg)
         else:
             self.session_https_only = False
@@ -139,11 +124,9 @@ class WebappParams:
                 burst_size=self.rate_limit_burst_size,
                 auth_requests_per_minute=self.rate_limit_auth_requests_per_minute,
             ),
-            google_oauth=GoogleOAuthConfig(
-                client_id=self.google_client_id,
-                client_secret=self.google_client_secret,
-                redirect_uri=self.google_redirect_uri,
-            ),
+            # fastapi-tools v0.1.0 requires a Google config and always mounts
+            # its /auth routes; the placeholder keeps them inert (no login).
+            google_oauth=GoogleOAuthConfig(client_id=""),
         )
 
     def __str__(self) -> str:
@@ -154,7 +137,4 @@ class WebappParams:
         s += f"\n  host: {self.host}"
         s += f"\n  port: {self.port}"
         s += f"\n  debug: {self.debug}"
-        s += (
-            f"\n  google_client_id: {'[SET]' if self.google_client_id else '[NOT SET]'}"
-        )
         return s
