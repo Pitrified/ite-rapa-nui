@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 2 - Spelling
@@ -39,3 +39,8 @@ Context: [`00_start.md`](00_start.md), the "Spellings found" table in `02_source
 - `make check` green; the sample test passes or documents each exception.
 
 ## What the implementation found
+
+- API: `to_standard`, `is_standard(text, *, punctuation=False)`, `non_standard_chars`, `require_standard` raising `NonStandardSpellingError`; `Lemma.text` and `Sentence.text` (with `. , ? !`) are checked, variants are not.
+- The 52 sampled survey forms all map to standard forms; the main agent ran all 1319 IDS forms: only the four loans (`tafate`, `fata`, `sea`, `ʔava cerveza`) fail, on f, s, c and z, as the review predicted.
+- ruff flags ꞌ, ’ and ʔ as confusables; silenced per line in `spelling.py` and per file in the test.
+- Tests: 124 to 180.

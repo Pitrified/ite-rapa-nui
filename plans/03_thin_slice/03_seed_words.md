@@ -1,5 +1,5 @@
 ---
-status: planned
+status: in progress
 ---
 
 # Phase 3 - The 20 words and the conversation
@@ -21,7 +21,10 @@ Context: [`00_start.md`](00_start.md), Q3 and Q4; after [`01_data_model.md`](01_
 - Pick the rest of the list (Q3, expanded): from English Wiktionary's Rapa Nui lemmas, a spread of everyday nouns (house, water, fish, person, ...), a few verbs (eat, go, see), pronouns, numerals 1 to 5, and a greeting, preferring entries with references and IPA; at least one homonym (`hā`).
   Show the list in this sub-plan before writing rows.
 - For each word: fetch its English Wiktionary entry (and Spanish Wiktionary where it exists) through the API, 10 s between requests to one site; find its IDS form in the survey's downloaded IDS data or a fresh download.
-- Concepts: look each meaning up in lang-tools' built lexicon (`~/repos/lang-tools/data/lexicon/`, through the English lemma and its senses) and reuse its concept id; a meaning lang-tools lacks gets a `manual:<slug>` key.
+- Concepts: look each meaning up in lang-tools' built lexicon, read only: `~/repos/lang-tools/data/lexicon/_store.sqlite` (open with `mode=ro`), English lemma (`lemmas.language = 'en'`) to `senses` to `concepts`, and pick the concept whose English definition matches the Rapa Nui sense (house: `c__house-living-quarters__e08dbea5a94f`, not the verb).
+  Reuse its id verbatim with `source_key` null: the store keeps no ILI, so the hash cannot be recomputed (checked in the review).
+  A meaning lang-tools lacks gets a `manual:<slug>` key.
+  `definitions` stays empty in the slice: the glosses carry the learner meaning, and the reused id carries the link to lang-tools' definitions.
 - Write the standard form through `to_standard`; add a missing glottal stop or macron only where IDS has it, and record the source spellings as variants.
 - Glosses as rows of `glosses.jsonl`: English from Wiktionary, shortened for a flashcard where needed, keeping the meaning; Spanish from Spanish Wiktionary or AI generated per Q4; one lead per concept and language.
 - Skip an entry whose only reference is the kohaumotu copy of Englert (survey provenance note).

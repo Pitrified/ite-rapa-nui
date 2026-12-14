@@ -14,8 +14,8 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | #  | Phase                       | Plan                                         | Status |
 | -- | --------------------------- | -------------------------------------------- | ------ |
 | 1  | Data model and checker      | [`01_data_model.md`](01_data_model.md)       | done |
-| 2  | Spelling                    | [`02_spelling.md`](02_spelling.md)           | in progress |
-| 3  | The 20 words and the conversation | [`03_seed_words.md`](03_seed_words.md)       | planned |
+| 2  | Spelling                    | [`02_spelling.md`](02_spelling.md)           | done |
+| 3  | The 20 words and the conversation | [`03_seed_words.md`](03_seed_words.md)       | in progress |
 | 4  | Build and flashcard page    | [`04_build_and_page.md`](04_build_and_page.md) | planned |
 
 Status values: draft / planned / in progress / done / superseded / discarded.
@@ -31,3 +31,5 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 1 reviewed: provenance uses lang-tools' `sources` field on every table (with the `llm` tag) instead of a second `source_ids` list; pinned lang-tools values for the id tests (lemma `hare` e42e5d21a26532fb, concept `manual:house-rap` c__house__762eda493121, their sense 6f0a83e83194f5f4, `normalized` of ʻāpī is ʻapi).
 - 2026-12-14 : phase 1 - data model and checker (f3401ea): seven tables, lang-tools ids pinned and round-tripped through lang-tools' models, make data-check; 124 tests green.
 - 2026-12-14 : phase 2 reviewed against IDS: letters confirmed, ng to ŋ safe outside loans, four loan forms with f/c/z/s left to a later rule.
+- 2026-12-14 : phase 2 - to_standard and is_standard, wired into lemma and sentence text (19999b9); all IDS forms pass except four loans; 180 tests green.
+- 2026-12-14 : phase 3 reviewed: concept lookup in lang-tools' store works read only (house, water, fish, eat, four, hello, goodbye, thanks, good, you all found); the store keeps no ILI, so reused ids carry source_key null; definitions stay empty in the slice.
