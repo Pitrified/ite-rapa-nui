@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 2 - Tag the existing rows
@@ -23,3 +23,27 @@ Context: [`00_start.md`](00_start.md); after [`01_model.md`](01_model.md).
 ## Done when
 
 - No sense without a level; the checker green; the page shows levels after a rebuild.
+
+## What the implementation found
+
+| Sense | Gloss | Level | Topics | lang-tools |
+| ----- | ----- | ----- | ------ | ---------- |
+| ʻiorana | hello, goodbye | A1 | communication | same |
+| pe hē | how | A1 | none | none |
+| koe, au, ia | you, I, he/she | A1 | none | none (ia not in lang-tools) |
+| riva | good | A1 | none | none |
+| ʻe | and | A1 | none | none |
+| māuru-uru | thank you | A1 | communication | same |
+| hare | house | A1 | objects | same |
+| vai | water | A1 | nature | materials, changed: a learner looks for water under nature |
+| ika | fish | A1 | animals | same |
+| taŋata | person | A1 | people | none, added |
+| kai | eat | A1 | food | none, added |
+| oho | go | A1 | movement | same |
+| tikeʻa | see | A1 | senses | same |
+| tahi ... rima | one ... five | A1 | numbers | same |
+| hā | breathe | A2 | body | same |
+| rima | hand | A1 | body | same |
+
+- Every level is `cefr_is_estimated: true`; the greeting conversation is A1.
+- Pronouns, "how", "good" and "and" stay without a topic, as in lang-tools.

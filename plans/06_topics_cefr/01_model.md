@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 1 - Model, checker and build
@@ -24,3 +24,8 @@ Context: [`00_start.md`](00_start.md).
 ## Done when
 
 - `make check` and `make data-check` green; the rebuilt JSON has the new keys (null / empty until phase 2).
+
+## What the implementation found
+
+- Topic and stored-lemma-topic rules sit in the model validators, so they surface as row errors through the loader like the other single-row rules.
+- Tests: 219 to 223 (concept topics, lemma topics, sense level, card and conversation fields); committed in c4f3796.

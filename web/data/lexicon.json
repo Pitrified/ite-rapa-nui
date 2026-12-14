@@ -2,7 +2,7 @@
  "app_version": "0.2.0",
  "cards": [
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "one",
@@ -23,10 +23,12 @@
     "wiktionary-en"
    ],
    "text": "tahi",
-   "topics": []
+   "topics": [
+    "numbers"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "fish",
@@ -49,10 +51,12 @@
     "wiktionary-en"
    ],
    "text": "ika",
-   "topics": []
+   "topics": [
+    "animals"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "eat",
@@ -73,10 +77,12 @@
     "wiktionary-en"
    ],
    "text": "kai",
-   "topics": []
+   "topics": [
+    "food"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "he, she",
@@ -100,7 +106,7 @@
    "topics": []
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "hello",
@@ -123,10 +129,12 @@
     "wiktionary-es"
    ],
    "text": "ʻiorana",
-   "topics": []
+   "topics": [
+    "communication"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "how",
@@ -150,7 +158,7 @@
    "topics": []
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "person",
@@ -176,10 +184,12 @@
     "wiktionary-es"
    ],
    "text": "taŋata",
-   "topics": []
+   "topics": [
+    "people"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "five",
@@ -201,10 +211,12 @@
     "wiktionary-es"
    ],
    "text": "rima",
-   "topics": []
+   "topics": [
+    "numbers"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "see",
@@ -225,10 +237,12 @@
     "wiktionary-en"
    ],
    "text": "tikeʻa",
-   "topics": []
+   "topics": [
+    "senses"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "go",
@@ -248,10 +262,12 @@
     "ids"
    ],
    "text": "oho",
-   "topics": []
+   "topics": [
+    "movement"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "you",
@@ -281,7 +297,7 @@
    "topics": []
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "three",
@@ -302,10 +318,12 @@
     "wiktionary-en"
    ],
    "text": "toru",
-   "topics": []
+   "topics": [
+    "numbers"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A2",
    "glosses": {
     "en": {
      "lead": "breathe",
@@ -326,10 +344,12 @@
     "wiktionary-en"
    ],
    "text": "hā",
-   "topics": []
+   "topics": [
+    "body"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "hand",
@@ -353,10 +373,12 @@
     "wiktionary-es"
    ],
    "text": "rima",
-   "topics": []
+   "topics": [
+    "body"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "I",
@@ -383,7 +405,7 @@
    "topics": []
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "two",
@@ -404,10 +426,12 @@
     "wiktionary-en"
    ],
    "text": "rua",
-   "topics": []
+   "topics": [
+    "numbers"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "and",
@@ -430,7 +454,7 @@
    "topics": []
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "thank you",
@@ -452,10 +476,12 @@
     "wiktionary-en"
    ],
    "text": "māuru-uru",
-   "topics": []
+   "topics": [
+    "communication"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "water",
@@ -477,10 +503,12 @@
     "wiktionary-es"
    ],
    "text": "vai",
-   "topics": []
+   "topics": [
+    "nature"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "goodbye",
@@ -501,10 +529,12 @@
     "wiktionary-es"
    ],
    "text": "ʻiorana",
-   "topics": []
+   "topics": [
+    "communication"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "house",
@@ -528,10 +558,12 @@
     "wiktionary-es"
    ],
    "text": "hare",
-   "topics": []
+   "topics": [
+    "objects"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "four",
@@ -552,10 +584,12 @@
     "wiktionary-en"
    ],
    "text": "hā",
-   "topics": []
+   "topics": [
+    "numbers"
+   ]
   },
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "glosses": {
     "en": {
      "lead": "good",
@@ -585,7 +619,7 @@
  ],
  "conversations": [
   {
-   "cefr_level": null,
+   "cefr_level": "A1",
    "id": "v__greeting",
    "origin": "ai_generated",
    "title": "Greeting",
