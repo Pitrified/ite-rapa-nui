@@ -38,3 +38,4 @@ Context: [`00_start.md`](00_start.md); the inventory and the writer before it.
 - Parallel batches collided twice, both on a shared concept (boat, cut); the prompt telling the later batch to add the sense only and leave the glosses to the other worked, and one sense went in as a follow-up batch (`batch_4_followup.json`).
 - The spec said nothing about adult vocabulary: the main agent held back ʻai and komari as proposed; later prompts said so.
 - `.gitignore`'s `*.json` and `*.log` had kept the plans' side data out of git since folder 03; `plans/` is excepted now.
+- The 58 proposed lemmas are recorded, grouped by doubt with how to resume them, in [`03.3_held_back.md`](03.3_held_back.md).

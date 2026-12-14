@@ -36,3 +36,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 3 done: 279 accepted, 58 proposed, 2 skipped over 339 candidates; 382 cards. Q1 raised in `00_start.md` on the proposed rows.
 - 2026-12-14 : phase 4 reviewed: the sources list on the page is built from `sources.jsonl`, which already names all three sources used; no page change needed for it.
 - 2026-12-14 : phase 4 - 0.4.0, README line, footer example in the web page guide; page checked locally on 382 cards; waits for the user's merge, push and look at the live page.
+- 2026-12-14 : Q1 answered (a): the proposed lemmas stay proposed; `03.3_held_back.md` records all 58, grouped by doubt (particles 6, spelling 17, one word or two 6, meaning 17, single source 10, adult 2), with how to resume them.

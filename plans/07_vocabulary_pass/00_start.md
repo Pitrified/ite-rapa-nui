@@ -56,4 +56,4 @@ Taken by the main agent under the user's request; each is reversible.
   - b. Go through them now, one by one, before the release.
   - c. Accept a group wholesale (say which), leave the rest.
   - Recommended: a, because each needs a judgment the sources here cannot settle, and the release does not depend on them.
-  - NEW_ANS:
+  - ANS: a. Leave them proposed; the record to resume them is [`03.3_held_back.md`](03.3_held_back.md), grouped by the kind of doubt with each curator's note.
