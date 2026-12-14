@@ -14,7 +14,7 @@ Publish the repo on GitHub: clean what should not be public, add CI and a Pages 
 | -- | --------------------------- | ---------------------------------------------- | ------- |
 | 1  | Public cleanup              | [`01_public_cleanup.md`](01_public_cleanup.md) | done |
 | 2  | CI workflow                 | [`02_ci.md`](02_ci.md)                         | done |
-| 3  | Pages workflow              | [`03_pages.md`](03_pages.md)                   | in progress |
+| 3  | Pages workflow              | [`03_pages.md`](03_pages.md)                   | done |
 | 4  | First push and checks       | [`04_push.md`](04_push.md)                     | planned |
 
 Status values: draft / planned / in progress / done / superseded / discarded.
@@ -26,3 +26,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : drafted the folder, Q1-Q7 raised and answered (keep the email, reword the trip, main only, Pages by Actions, full CI); `origin` set to the new empty GitHub repo over SSH, identity set in the repo config.
 - 2026-12-14 : phase 1 - trip wording removed from the data and the plans, scratch path dropped, merged branches deleted; checks green.
 - 2026-12-14 : phase 2 - CI workflow (checks, data check, pre-commit, Playwright Chromium), badge and guide; YAML parsed, actionlint not run (blocked), first run waits for the push.
+- 2026-12-14 : phase 3 - Pages workflow deploying web/ as it is; README and guide link the live URL; waits for the push.

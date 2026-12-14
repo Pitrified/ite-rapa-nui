@@ -26,6 +26,13 @@ make web
 This serves `web/` at `http://localhost:8000`.
 The page fetches its data, so it does not work when `index.html` is opened from disk.
 
+## Deploy
+
+`.github/workflows/pages.yml` publishes `web/` as it is to GitHub Pages on every push to `main`, at `https://pitrified.github.io/ite-rapa-nui/`.
+There is no build step in the deploy: the committed `web/data/lexicon.json` is served, and the CI workflow fails when it differs from a fresh build (see [ci.md](ci.md)).
+Every path in the page is relative, so it works under the `/ite-rapa-nui/` subpath.
+The repo's Pages source is set to "GitHub Actions" in its settings.
+
 ## The JSON
 
 - `data_license`: the license of the data, `CC BY-SA 4.0`.

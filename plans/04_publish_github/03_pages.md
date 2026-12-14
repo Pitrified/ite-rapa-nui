@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 3 - Pages workflow
@@ -27,3 +27,10 @@ Context: [`00_start.md`](00_start.md) Q5.
 ## Done when
 
 - The workflow file is committed and parses; the live page loads on the user's phone (phase 4).
+
+## What the implementation found
+
+- The page's three paths (`style.css`, `app.js`, `data/lexicon.json`) are relative: it works under the subpath.
+- The deploy runs beside CI, not after it, as planned: a stale JSON fails CI on the same push.
+- YAML parsed; the action inputs (`path`, the `page_url` output) checked against each action's `action.yml`.
+- README and `docs/guides/web_page.md` link the live URL, which answers only after phase 4.

@@ -35,7 +35,8 @@ uv run pytest
 
 ## Flashcard page
 
-Build the page data from `data/` and serve the page:
+The page is live at <https://pitrified.github.io/ite-rapa-nui/>.
+To run it locally, build the page data from `data/` and serve the page:
 
 ```bash
 make build
