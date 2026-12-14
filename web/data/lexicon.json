@@ -28,6 +28,264 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "claw",
+     "others": []
+    },
+    "es": {
+     "lead": "garra",
+     "others": []
+    }
+   },
+   "id": "032644aea5cadc94",
+   "ipa": "/ˌma.ʔi.ˈku.ku/",
+   "lemma_id": "d4abb9527ebff8af",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maʻikuku",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "girl",
+     "others": []
+    },
+    "es": {
+     "lead": "niña",
+     "others": []
+    }
+   },
+   "id": "04a4c6cea503d0fb",
+   "ipa": null,
+   "lemma_id": "e9d02375e42257a7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "poki tamahahine",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "friend",
+     "others": []
+    },
+    "es": {
+     "lead": "amigo",
+     "others": []
+    }
+   },
+   "id": "09bcd76aff4c5417",
+   "ipa": null,
+   "lemma_id": "70af48eaac3072d7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hoa",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "salt on the skin",
+     "others": []
+    },
+    "es": {
+     "lead": "sal en la piel",
+     "others": []
+    }
+   },
+   "id": "0b3ba89ef6233bce",
+   "ipa": null,
+   "lemma_id": "a125b1ad11292945",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "huŋa",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "foot",
+     "others": []
+    },
+    "es": {
+     "lead": "pie",
+     "others": []
+    }
+   },
+   "id": "0daf1b337bdc0512",
+   "ipa": null,
+   "lemma_id": "d644d5cda7354f85",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "vaʻe",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "king",
+     "others": []
+    },
+    "es": {
+     "lead": "rey",
+     "others": []
+    }
+   },
+   "id": "10a2c9c78e069103",
+   "ipa": null,
+   "lemma_id": "eb8bc63430362d33",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻariki mau",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "wooden statuette",
+     "others": [
+      "moai kavakava"
+     ]
+    },
+    "es": {
+     "lead": "estatuilla de madera",
+     "others": []
+    }
+   },
+   "id": "13b8b965f1cdba70",
+   "ipa": null,
+   "lemma_id": "d14d74cc8def4e65",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "moʻai kavakava",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "navel",
+     "others": []
+    },
+    "es": {
+     "lead": "ombligo",
+     "others": []
+    }
+   },
+   "id": "140362e5fbbf68a9",
+   "ipa": null,
+   "lemma_id": "859e3c90e827a1f2",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "pito",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "boy",
+     "others": []
+    },
+    "es": {
+     "lead": "niño",
+     "others": []
+    }
+   },
+   "id": "196dc20e2fb0de6d",
+   "ipa": null,
+   "lemma_id": "72fde032078826fd",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "poki tamaaroa",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "child",
+     "others": []
+    },
+    "es": {
+     "lead": "niño",
+     "others": []
+    }
+   },
+   "id": "1a527c88d2b1aa73",
+   "ipa": null,
+   "lemma_id": "508a36ff012db992",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "poki",
+   "topics": [
+    "people"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -53,6 +311,85 @@
    "text": "ika",
    "topics": [
     "animals"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "blood",
+     "others": []
+    },
+    "es": {
+     "lead": "sangre",
+     "others": []
+    }
+   },
+   "id": "2800b90958ceb93f",
+   "ipa": null,
+   "lemma_id": "3cd1c52742600769",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "toto",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "chief",
+     "others": []
+    },
+    "es": {
+     "lead": "jefe",
+     "others": []
+    }
+   },
+   "id": "285b100663a1d79c",
+   "ipa": "/ʔa.ˈɾi.ki/",
+   "lemma_id": "665680a0e0aba3f7",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻariki",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "armpit",
+     "others": []
+    },
+    "es": {
+     "lead": "axila",
+     "others": []
+    }
+   },
+   "id": "2c40f77b71bb600b",
+   "ipa": null,
+   "lemma_id": "686c0ec1987a0694",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "haʻiŋa",
+   "topics": [
+    "body"
    ]
   },
   {
@@ -106,6 +443,59 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "neck",
+     "others": []
+    },
+    "es": {
+     "lead": "cuello",
+     "others": []
+    }
+   },
+   "id": "374d5d8ecc218557",
+   "ipa": null,
+   "lemma_id": "811dbbeaca6f082e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋao",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "skin",
+     "others": []
+    },
+    "es": {
+     "lead": "piel",
+     "others": []
+    }
+   },
+   "id": "376ddf6f7ec0f8fa",
+   "ipa": null,
+   "lemma_id": "91637bfabeaab08b",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kiri",
+   "topics": [
+    "body"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -131,6 +521,217 @@
    "text": "ʻiorana",
    "topics": [
     "communication"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "mother",
+     "others": []
+    },
+    "es": {
+     "lead": "madre",
+     "others": []
+    }
+   },
+   "id": "3cd20a07d7c83630",
+   "ipa": null,
+   "lemma_id": "02e6da0e0a0a428c",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matuʻa vahine",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "ear",
+     "others": []
+    },
+    "es": {
+     "lead": "oreja",
+     "others": []
+    }
+   },
+   "id": "3d5e88f46d7a480f",
+   "ipa": null,
+   "lemma_id": "f36ef2f93ff18410",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "tariŋa",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "stomach",
+     "others": []
+    },
+    "es": {
+     "lead": "estómago",
+     "others": []
+    }
+   },
+   "id": "41bf2d988360b8d9",
+   "ipa": null,
+   "lemma_id": "6ce373d6d5d34512",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "manava",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "marrow",
+     "others": [
+      "bone marrow"
+     ]
+    },
+    "es": {
+     "lead": "médula",
+     "others": []
+    }
+   },
+   "id": "434c3fd3b738f60f",
+   "ipa": null,
+   "lemma_id": "e4e4e11ec540785f",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "nako",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "intestines",
+     "others": []
+    },
+    "es": {
+     "lead": "intestino",
+     "others": []
+    }
+   },
+   "id": "448058c595b80176",
+   "ipa": null,
+   "lemma_id": "eba72ee591df00c0",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kokoma",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "daughter",
+     "others": []
+    },
+    "es": {
+     "lead": "hija",
+     "others": []
+    }
+   },
+   "id": "46a10883b7a85aea",
+   "ipa": null,
+   "lemma_id": "872fbf4230488784",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "poki vahine",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "mouth",
+     "others": []
+    },
+    "es": {
+     "lead": "boca",
+     "others": []
+    }
+   },
+   "id": "4a55abf94cdb6a6f",
+   "ipa": "/ˈha.ha/",
+   "lemma_id": "18e60eee920f2f7f",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "haha",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "coconut",
+     "others": []
+    },
+    "es": {
+     "lead": "coco",
+     "others": []
+    }
+   },
+   "id": "4e1945a85bef4976",
+   "ipa": null,
+   "lemma_id": "7ec1dba4773088f5",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "niu",
+   "topics": [
+    "food"
    ]
   },
   {
@@ -192,6 +793,83 @@
    "cefr_level": "A1",
    "glosses": {
     "en": {
+     "lead": "body",
+     "others": []
+    },
+    "es": {
+     "lead": "cuerpo",
+     "others": []
+    }
+   },
+   "id": "52f61259a68c3279",
+   "ipa": null,
+   "lemma_id": "3c81d4960249d10a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hakari",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "leg",
+     "others": []
+    },
+    "es": {
+     "lead": "pierna",
+     "others": []
+    }
+   },
+   "id": "56008d2dd56c9116",
+   "ipa": null,
+   "lemma_id": "2fec464882dfe8e3",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "horeko vaʻe",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "earlobe",
+     "others": []
+    },
+    "es": {
+     "lead": "lóbulo de la oreja",
+     "others": []
+    }
+   },
+   "id": "60f4898766214310",
+   "ipa": null,
+   "lemma_id": "452fe1487c58e518",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻepe",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
      "lead": "five",
      "others": []
     },
@@ -242,6 +920,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "son",
+     "others": []
+    },
+    "es": {
+     "lead": "hijo",
+     "others": []
+    }
+   },
+   "id": "633b8d5cff5dfdf3",
+   "ipa": null,
+   "lemma_id": "d58ebb4cc6c0df4d",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "poki tane",
+   "topics": [
+    "people"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -264,6 +968,215 @@
    "text": "oho",
    "topics": [
     "movement"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "woman",
+     "others": []
+    },
+    "es": {
+     "lead": "mujer",
+     "others": []
+    }
+   },
+   "id": "65eb4ebcca827c37",
+   "ipa": null,
+   "lemma_id": "174a7f3b02419739",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "viʻe",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "lake",
+     "others": []
+    },
+    "es": {
+     "lead": "lago",
+     "others": []
+    }
+   },
+   "id": "6649f471c170d29d",
+   "ipa": null,
+   "lemma_id": "42171d61cdeae129",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rano",
+   "topics": [
+    "nature"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "tired",
+     "others": []
+    },
+    "es": {
+     "lead": "cansado",
+     "others": []
+    }
+   },
+   "id": "69388fc15400a23d",
+   "ipa": null,
+   "lemma_id": "cb0f58c424fc03d4",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rohirohi",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "offspring",
+     "others": [
+      "son or daughter"
+     ]
+    },
+    "es": {
+     "lead": "hijo",
+     "others": []
+    }
+   },
+   "id": "6d9a26f4666964bc",
+   "ipa": null,
+   "lemma_id": "508a36ff012db992",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "poki",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "tendon",
+     "others": []
+    },
+    "es": {
+     "lead": "tendón",
+     "others": []
+    }
+   },
+   "id": "6e4783f1f901a164",
+   "ipa": null,
+   "lemma_id": "bacbab27e782de43",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "uaua",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "bark",
+     "others": []
+    },
+    "es": {
+     "lead": "corteza",
+     "others": []
+    }
+   },
+   "id": "7007629b51bf9306",
+   "ipa": null,
+   "lemma_id": "91637bfabeaab08b",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kiri",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "father",
+     "others": []
+    },
+    "es": {
+     "lead": "padre",
+     "others": []
+    }
+   },
+   "id": "70fa6d3383290bc2",
+   "ipa": null,
+   "lemma_id": "6b9249a42570ef44",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matuʻa tane",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "parent",
+     "others": []
+    },
+    "es": {
+     "lead": "padre o madre",
+     "others": [
+      "progenitor"
+     ]
+    }
+   },
+   "id": "7430f969b6bd823b",
+   "ipa": null,
+   "lemma_id": "51d1fb9c574024af",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matuʻa",
+   "topics": [
+    "people"
    ]
   },
   {
@@ -297,6 +1210,137 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "coconut palm",
+     "others": []
+    },
+    "es": {
+     "lead": "cocotero",
+     "others": []
+    }
+   },
+   "id": "7b811189e8560715",
+   "ipa": null,
+   "lemma_id": "7ec1dba4773088f5",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "niu",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "husband",
+     "others": []
+    },
+    "es": {
+     "lead": "marido",
+     "others": [
+      "esposo"
+     ]
+    }
+   },
+   "id": "84616acf8b107a89",
+   "ipa": null,
+   "lemma_id": "7749df3a4bb5070c",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kenu",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "leather",
+     "others": []
+    },
+    "es": {
+     "lead": "cuero",
+     "others": []
+    }
+   },
+   "id": "84f780cf0a6b79c1",
+   "ipa": null,
+   "lemma_id": "91637bfabeaab08b",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kiri",
+   "topics": [
+    "materials"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "father",
+     "others": []
+    },
+    "es": {
+     "lead": "padre",
+     "others": []
+    }
+   },
+   "id": "89c600c574eb865f",
+   "ipa": null,
+   "lemma_id": "3101376a275e7d2c",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matuʻa tamaaroa",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "muscle",
+     "others": []
+    },
+    "es": {
+     "lead": "músculo",
+     "others": []
+    }
+   },
+   "id": "8f3baee7efc51633",
+   "ipa": null,
+   "lemma_id": "bacbab27e782de43",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "uaua",
+   "topics": [
+    "body"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -323,6 +1367,59 @@
    ]
   },
   {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "king",
+     "others": []
+    },
+    "es": {
+     "lead": "rey",
+     "others": []
+    }
+   },
+   "id": "9052649622b0a855",
+   "ipa": "/ʔa.ˈɾi.ki/",
+   "lemma_id": "665680a0e0aba3f7",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "ʻariki",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "leg",
+     "others": []
+    },
+    "es": {
+     "lead": "pierna",
+     "others": []
+    }
+   },
+   "id": "91328889dd1af684",
+   "ipa": null,
+   "lemma_id": "d644d5cda7354f85",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "vaʻe",
+   "topics": [
+    "body"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -344,6 +1441,89 @@
     "wiktionary-en"
    ],
    "text": "hā",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "tail",
+     "others": []
+    },
+    "es": {
+     "lead": "cola",
+     "others": []
+    }
+   },
+   "id": "981e78aebe4c6a8b",
+   "ipa": null,
+   "lemma_id": "144d76178dd98c71",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hiku",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "nose",
+     "others": []
+    },
+    "es": {
+     "lead": "nariz",
+     "others": []
+    }
+   },
+   "id": "982d795fd35a90a4",
+   "ipa": null,
+   "lemma_id": "f1d9dacf03b4145e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ihu",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "guts",
+     "others": [
+      "innards"
+     ]
+    },
+    "es": {
+     "lead": "vísceras",
+     "others": [
+      "tripas"
+     ]
+    }
+   },
+   "id": "993f8afb1d670cfb",
+   "ipa": null,
+   "lemma_id": "eba72ee591df00c0",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kokoma",
    "topics": [
     "body"
    ]
@@ -381,6 +1561,109 @@
    "cefr_level": "A1",
    "glosses": {
     "en": {
+     "lead": "eye",
+     "others": []
+    },
+    "es": {
+     "lead": "ojo",
+     "others": []
+    }
+   },
+   "id": "a16f5b4577dd07cb",
+   "ipa": null,
+   "lemma_id": "f970ff2e9cb190f4",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "mata",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "dust",
+     "others": []
+    },
+    "es": {
+     "lead": "polvo",
+     "others": []
+    }
+   },
+   "id": "a279fc81945332a2",
+   "ipa": null,
+   "lemma_id": "a125b1ad11292945",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "huŋa",
+   "topics": [
+    "materials"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "mother",
+     "others": []
+    },
+    "es": {
+     "lead": "madre",
+     "others": []
+    }
+   },
+   "id": "a368c03cec05fdd7",
+   "ipa": null,
+   "lemma_id": "272a1fac68605aff",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matuʻa poreko",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "penis",
+     "others": []
+    },
+    "es": {
+     "lead": "pene",
+     "others": []
+    }
+   },
+   "id": "a4dfd6e3dc4ceb95",
+   "ipa": null,
+   "lemma_id": "26c1e46480a185dd",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻure",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
      "lead": "I",
      "others": [
       "me"
@@ -403,6 +1686,166 @@
    ],
    "text": "au",
    "topics": []
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "ceremonial plaza",
+     "others": [
+      "marae"
+     ]
+    },
+    "es": {
+     "lead": "plaza ceremonial",
+     "others": []
+    }
+   },
+   "id": "b1f5ae657e19ae59",
+   "ipa": null,
+   "lemma_id": "7fdbd9d58f320ff2",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "marae",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "boy",
+     "others": []
+    },
+    "es": {
+     "lead": "niño",
+     "others": []
+    }
+   },
+   "id": "b40be9c964353868",
+   "ipa": null,
+   "lemma_id": "d58ebb4cc6c0df4d",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "poki tane",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "hair",
+     "others": []
+    },
+    "es": {
+     "lead": "pelo",
+     "others": [
+      "cabello"
+     ]
+    }
+   },
+   "id": "b82e3c879760c279",
+   "ipa": null,
+   "lemma_id": "393e08d5ced313f5",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rauoho",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "baby",
+     "others": []
+    },
+    "es": {
+     "lead": "bebé",
+     "others": []
+    }
+   },
+   "id": "bd8721ddced5cab4",
+   "ipa": null,
+   "lemma_id": "508a36ff012db992",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "poki",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "girl",
+     "others": []
+    },
+    "es": {
+     "lead": "niña",
+     "others": []
+    }
+   },
+   "id": "c207beadac83aa50",
+   "ipa": null,
+   "lemma_id": "872fbf4230488784",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "poki vahine",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "wife",
+     "others": []
+    },
+    "es": {
+     "lead": "esposa",
+     "others": []
+    }
+   },
+   "id": "c3203cef970f4fb5",
+   "ipa": null,
+   "lemma_id": "174a7f3b02419739",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "viʻe",
+   "topics": [
+    "people"
+   ]
   },
   {
    "cefr_level": "A1",
@@ -457,6 +1900,87 @@
    "cefr_level": "A1",
    "glosses": {
     "en": {
+     "lead": "head",
+     "others": []
+    },
+    "es": {
+     "lead": "cabeza",
+     "others": []
+    }
+   },
+   "id": "c65484c56cc6e682",
+   "ipa": null,
+   "lemma_id": "778e6de7e7719ba7",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "puʻoko",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "bone",
+     "others": []
+    },
+    "es": {
+     "lead": "hueso",
+     "others": []
+    }
+   },
+   "id": "c6ad5e7da2e9dd4c",
+   "ipa": null,
+   "lemma_id": "7e9b7c99867dd307",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ivi",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "fingernail",
+     "others": [
+      "nail"
+     ]
+    },
+    "es": {
+     "lead": "uña",
+     "others": []
+    }
+   },
+   "id": "d154060d19e17715",
+   "ipa": "/ˌma.ʔi.ˈku.ku/",
+   "lemma_id": "d4abb9527ebff8af",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maʻikuku",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
      "lead": "thank you",
      "others": [
       "thanks"
@@ -505,6 +2029,31 @@
    "text": "vai",
    "topics": [
     "nature"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "mother",
+     "others": []
+    },
+    "es": {
+     "lead": "madre",
+     "others": []
+    }
+   },
+   "id": "d5591f48a77689b1",
+   "ipa": null,
+   "lemma_id": "5ba42ba52f9e2974",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "nua",
+   "topics": [
+    "people"
    ]
   },
   {
@@ -615,6 +2164,141 @@
    ],
    "text": "riva",
    "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "knee",
+     "others": []
+    },
+    "es": {
+     "lead": "rodilla",
+     "others": []
+    }
+   },
+   "id": "edb0d95a0a57648a",
+   "ipa": null,
+   "lemma_id": "c677d6b7c2bc6df6",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "turi vaʻe",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "father",
+     "others": []
+    },
+    "es": {
+     "lead": "padre",
+     "others": []
+    }
+   },
+   "id": "f1701545f7b1e4d5",
+   "ipa": null,
+   "lemma_id": "bf7185e63366773b",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "koro",
+   "topics": [
+    "people"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "tooth",
+     "others": []
+    },
+    "es": {
+     "lead": "diente",
+     "others": [
+      "muela"
+     ]
+    }
+   },
+   "id": "f835dad22c921d52",
+   "ipa": null,
+   "lemma_id": "35d10cee61569021",
+   "origin": "sourced",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "niho",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "center",
+     "others": []
+    },
+    "es": {
+     "lead": "centro",
+     "others": []
+    }
+   },
+   "id": "fb97b26dca5d4763",
+   "ipa": null,
+   "lemma_id": "859e3c90e827a1f2",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "pito",
+   "topics": [
+    "places"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "belly",
+     "others": []
+    },
+    "es": {
+     "lead": "barriga",
+     "others": [
+      "vientre"
+     ]
+    }
+   },
+   "id": "ffe71b57dca542f7",
+   "ipa": null,
+   "lemma_id": "6ce373d6d5d34512",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "manava",
+   "topics": [
+    "body"
+   ]
   }
  ],
  "conversations": [

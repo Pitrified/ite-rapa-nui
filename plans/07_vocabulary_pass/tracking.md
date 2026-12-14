@@ -26,3 +26,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 1 - inventory: 1003 usable candidates; this pass takes the 332 English Wiktionary pages, the 671 IDS-only concepts are the next pass's reserve; curation spec written (`03.1_curation_spec.md`).
 - 2026-12-14 : phase 2 reviewed: the writer goes in the package (`ite_rapa_nui.lexicon.merge`) with a thin script, since it validates, merges and checks.
 - 2026-12-14 : phase 2 - row writer with conflict refusal and a pre-write check; 243 tests.
+- 2026-12-14 : batch 2 (body, people; claude-sonnet-5-5) reviewed: 15 accepted senses sampled against the entries, the 7 proposed read; merged: 55 lemmas, 62 concepts (58 from lang-tools), 73 senses, 137 glosses; 87 cards. A page test that counted the one A2 card now reads the counts from the data.

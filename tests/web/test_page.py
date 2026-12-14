@@ -417,21 +417,20 @@ def test_settings_list_every_level_and_topic_with_counts(page: Page) -> None:
     )
 
 
-def test_unchecking_a1_leaves_only_the_a2_card(page: Page) -> None:
-    """With A1 off, the drill keeps showing the one A2 card."""
+def test_unchecking_a1_keeps_only_other_levels(page: Page) -> None:
+    """With A1 off, the count drops by the A1 cards and no A1 card is drilled."""
     cards = built_data()["cards"]
-    a2_cards = [card for card in cards if card["cefr_level"] == "A2"]
-    assert len(a2_cards) == 1
+    others = {card["id"] for card in cards if card["cefr_level"] != "A1"}
+    assert others, "the data needs a card above A1 for this test"
     open_settings(page)
     level_box(page, "A1").uncheck()
-    expect(page.locator("#match-count")).to_have_text(f"1 of {len(cards)} cards match")
+    expect(page.locator("#match-count")).to_have_text(
+        f"{len(others)} of {len(cards)} cards match"
+    )
     page.locator('.tab[data-view="cards"]').click()
-    for _ in range(4):
-        assert page.evaluate("state.currentId") == a2_cards[0]["id"]
+    for _ in range(8):
+        assert page.evaluate("state.currentId") in others
         page.locator("#knew").click()
-    assert page.evaluate("state.currentId") == a2_cards[0]["id"]
-    page.locator("#flip").click()
-    expect(page.locator("#card .lead").first).to_have_text("breathe")
 
 
 def test_no_level_selected_shows_the_empty_message(page: Page) -> None:
