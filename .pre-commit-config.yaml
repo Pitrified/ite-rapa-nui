@@ -1,0 +1,55 @@
+fail_fast: true
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    # use the ref you want to point at
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+      - id: check-merge-conflict
+      - id: detect-private-key
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    # uv version. run `uv self update` and match it
+    rev: 0.9.16
+    hooks:
+      - id: uv-lock
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    # Same version as the ruff pin in pyproject.toml; bump both together.
+    rev: v0.15.6
+    hooks:
+      # Run the linter.
+      - id: ruff-check
+        types_or: [python, pyi]
+        args: [--fix]
+      # Run the formatter.
+      - id: ruff-format
+        types_or: [python, pyi]
+  - repo: https://github.com/RobertCraigie/pyright-python
+    # Same version as the pyright pin in pyproject.toml; bump both together.
+    rev: v1.1.408
+    hooks:
+      - id: pyright
+  - repo: https://github.com/kynan/nbstripout
+    # Same version as the nbstripout pin in pyproject.toml; bump both together.
+    rev: 0.9.1
+    hooks:
+      - id: nbstripout
+        name: Check for Jupyter notebook output
+        args: [--verify]
+  - repo: https://github.com/Yelp/detect-secrets
+    # Same version as the detect-secrets pin in pyproject.toml; bump both together.
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets
+        args: ["--baseline", ".secrets.baseline"]
+        exclude: uv.lock
+  - repo: local
+    hooks:
+      - id: tool-pins
+        name: hook revs match uv.lock
+        entry: uv run --no-project python scripts/check_tool_pins.py
+        language: system
+        pass_filenames: false
+        files: ^(\.pre-commit-config\.yaml|uv\.lock|pyproject\.toml)$
