@@ -1,0 +1,25 @@
+# implementation tracking
+
+A broad pass on new words from English Wiktionary, IDS and Spanish Wiktionary, curated by agents in batches with topics and levels. Analysis and decisions in [`00_start.md`](00_start.md).
+
+## Key decisions
+
+- About 300 new lemmas; loans outside the alphabet and doubtful rows are left out (counted, or `proposed`).
+- Batches of about 50 by subagents; the main agent reviews every doubt and a sample of the rest.
+
+## Phases
+
+| #  | Phase                          | Plan                                       | Status  |
+| -- | ------------------------------ | ------------------------------------------ | ------- |
+| 1  | Inventory of candidates        | [`01_inventory.md`](01_inventory.md)       | planned |
+| 2  | Row writer                     | [`02_row_writer.md`](02_row_writer.md)     | planned |
+| 3  | Curation batches               | [`03_batches.md`](03_batches.md)           | planned |
+| 4  | Build, page and release        | [`04_release.md`](04_release.md)           | planned |
+
+Status values: draft / planned / in progress / done / superseded / discarded.
+
+## Log
+
+Append-only. Newest at the bottom.
+
+- 2026-12-14 : planned with 05_page_polish and 06_topics_cefr.

@@ -1,0 +1,41 @@
+---
+status: planned
+priority: 1
+description: |
+  A broad pass on new words: every usable Rapa Nui lemma of English Wiktionary, checked against IDS, with Spanish glosses, topics and CEFR levels, curated by agents in batches and reviewed by the main agent.
+  Grows the 20-word slice to a few hundred words.
+depends_on: [06_topics_cefr]
+comment: |
+  Asked by the user on 2026-12-14: "a broad pass on new terms to learn". The roadmap's "Seed vocabulary" candidate.
+---
+
+# Vocabulary pass
+
+## Idea
+
+The roadmap's seed vocabulary: the first few hundred words from the openly licensed sources, curated by agents.
+The survey (`02_source_survey/04.1_summary.md`) ranks English Wiktionary first, IDS second (to confirm forms and fill gaps), Spanish Wiktionary for Spanish glosses.
+
+## Current state
+
+- 20 lemmas, 23 senses, 59 glosses in `data/`; the seed's proposal and its write script (`03_thin_slice/03.1_seed_proposal.md`, `03.2_seed/`) show the row shape the curation produces.
+- English Wiktionary's Rapa Nui lemma category held 366 pages at the survey; Spanish Wiktionary's 85; IDS 1319 forms over 1075 concepts (CC BY 4.0, a local copy from the survey).
+- The checker, the spelling functions, and (after 06) the topic vocabulary and the CEFR rubric exist.
+- Requests to a site are spaced by at least 10 s (the survey's rule).
+
+## Decisions
+
+Taken by the main agent under the user's request; each is reversible.
+
+- Scope: the English Wiktionary Rapa Nui lemmas, every one usable, plus IDS forms for the core concepts English Wiktionary lacks, up to about 300 new lemmas in this folder.
+  Proper nouns are kept only for the island's own places and figures a learner meets (`culture`), at most a handful.
+- Excluded, counted, and left to a later folder: loanwords that need letters outside the standard alphabet (f, s, c, z, g, ...; the spelling rule has no place for them yet), entries whose only reference is the kohaumotu copy of Englert's dictionary, and senses the curator cannot pin to one meaning.
+- Each new row: the lemma in the standard spelling (`to_standard` plus marks IDS attests), its senses on lang-tools' concepts where they exist (else `manual:<slug>`), English glosses from Wiktionary, Spanish from Spanish Wiktionary or AI generated (marked), topics and a CEFR level by 06's rubric.
+- Status: a row the curator and the checks are sure of is `accepted`; a row with a doubt stays `proposed`, so the build leaves it out, and its doubt is written in the batch notes.
+- Curation in batches of about 50 lemmas, each by a subagent, then reviewed by the main agent: the checker, a read of every doubt, and a read of a sample of the accepted rows (at least one in five) against the raw entry.
+- A script turns a reviewed batch into rows (`scripts/add_rows.py`, from the seed's write script): it refuses an id that already exists with different content, so a batch cannot overwrite earlier rows.
+- No new sentences or conversations in this folder.
+
+## Out of scope
+
+- Loanword spelling, audio, sentences, frequency.

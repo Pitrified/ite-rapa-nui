@@ -110,6 +110,7 @@ To be spun off from this roadmap; order to be assessed.
   Spun off as [`03_thin_slice`](../03_thin_slice/00_start.md).
 - Seed vocabulary: the first few hundred words from the openly licensed sources, curated by agents.
   The survey ranks English Wiktionary first, IDS second (to confirm forms and fill gaps), Spanish Wiktionary for Spanish glosses.
+  Spun off as [`07_vocabulary_pass`](../07_vocabulary_pass/00_start.md), after [`05_page_polish`](../05_page_polish/00_start.md) and [`06_topics_cefr`](../06_topics_cefr/00_start.md).
 - Sentences and conversations: sourced where possible, AI generated and marked otherwise.
 - Build and static site: the JSON build, the drills, GitHub Pages deploy.
   The GitHub Pages deploy, with CI and the repo going public, is spun off as [`04_publish_github`](../04_publish_github/00_start.md).
