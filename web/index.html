@@ -4,6 +4,15 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>ʻite - learn a little Rapa Nui</title>
+    <script>
+      // Set the stored theme before the first paint; app.js owns the settings from then on.
+      try {
+        const theme = JSON.parse(localStorage.getItem("ite-rapa-nui:settings:v1")).theme;
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+        }
+      } catch {}
+    </script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -14,6 +23,7 @@
         <button type="button" class="tab" data-view="cards" aria-pressed="true">Cards</button>
         <button type="button" class="tab" data-view="conversation" aria-pressed="false">Conversation</button>
         <button type="button" class="tab" data-view="about" aria-pressed="false">Sources</button>
+        <button type="button" class="tab" data-view="settings" aria-pressed="false">Settings</button>
       </nav>
     </header>
 
@@ -34,7 +44,6 @@
           <button type="button" id="knew" class="secondary">Knew it</button>
         </div>
         <p class="hint">Keyboard: space flips the card, left arrow is "again", right arrow is "knew it", Escape goes back to the conversation when you came from it.</p>
-        <p><button type="button" id="reset" class="link">Reset my progress</button></p>
       </section>
 
       <section id="view-conversation" aria-labelledby="conv-title" hidden>
@@ -51,6 +60,27 @@
       <section id="view-about" aria-labelledby="about-title" hidden>
         <h2 id="about-title">Sources and licenses</h2>
         <div id="about"></div>
+      </section>
+
+      <section id="view-settings" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title">Settings</h2>
+        <fieldset id="theme-options">
+          <legend>Theme</legend>
+          <label><input type="radio" name="theme" value="system" /> System</label>
+          <label><input type="radio" name="theme" value="light" /> Light</label>
+          <label><input type="radio" name="theme" value="dark" /> Dark</label>
+        </fieldset>
+        <fieldset id="direction-options">
+          <legend>Card direction</legend>
+          <label><input type="radio" name="direction" value="rap-to-gloss" /> Rapa Nui to the glosses</label>
+          <label><input type="radio" name="direction" value="gloss-to-rap" /> The glosses to Rapa Nui</label>
+        </fieldset>
+        <fieldset id="language-options">
+          <legend>Glosses to show</legend>
+        </fieldset>
+        <p class="hint">At least one language stays on.</p>
+        <p><button type="button" id="reset" class="secondary">Reset my progress</button></p>
+        <p id="settings-version" class="hint"></p>
       </section>
     </main>
 

@@ -69,8 +69,34 @@ The repo's Pages source is set to "GitHub Actions" in its settings.
 - Sources: each source with its license and link, the count of rows carrying the "AI generated" mark, the data license (CC BY-SA 4.0) and the code license (MIT).
   The mark is also shown on the cards and lines it applies to.
 
+- Settings: the theme, the card direction, the gloss languages and "Reset my progress", then the version line (the footer text again).
+  See the Settings part below.
+
 Progress is stored in `localStorage` under one key, keyed by sense id: how often a card was seen and known, and the last answer.
-It lives in the browser only and may be lost; "Reset my progress" clears it.
+It lives in the browser only and may be lost; "Reset my progress" in Settings clears it.
+
+## Settings
+
+The Settings tab is the last of the four.
+Its choices are stored in `localStorage` under `ite-rapa-nui:settings:v1`, apart from the progress key, so resetting progress keeps them.
+The controls are native radio buttons and checkboxes with labels.
+
+- Theme: System (the default), Light or Dark.
+  The choice sets `data-theme` on `<html>`; System leaves it off, and the CSS follows `prefers-color-scheme` only when `data-theme` is absent.
+  `web/style.css` holds the light palette, the dark palette under `:root[data-theme="dark"]`, and the dark palette again inside the media query for System.
+  `color-scheme` is set with each palette so form controls match.
+  A small inline script in the `<head>` of `web/index.html`, before the stylesheet, sets `data-theme` from the stored value, so the page does not flash the wrong theme.
+- Card direction: Rapa Nui to the glosses, or the glosses to Rapa Nui.
+  The toggle on the cards writes the same setting as the radio buttons, and it is kept across reloads.
+- Glosses to show: English and Spanish.
+  A language switched off disappears from the card answer and from the prompt of the glosses-to-Rapa Nui direction, which then shows the languages left on.
+  At least one language stays on: the last checked box is disabled.
+  The conversation translations are not affected.
+- Reset my progress: asks for confirmation, then clears the progress key.
+- Version: the same line as the footer, from the same single fetch of `build.json`.
+
+A stored value that cannot be parsed, or holds an unknown theme, direction or language, falls back to the default of that field, so an old or damaged value never breaks the page.
+The colors are checked against WCAG AA: 4.5:1 for text pairs and 3:1 for the accent borders, in both palettes.
 
 Rapa Nui text is marked `lang="rap"`.
 The font stack is `system-ui`, Noto Sans, then the platform defaults; check that the glottal stop `ʻ`, `ŋ` and the macron vowels render on a new device.
@@ -78,6 +104,6 @@ The font stack is `system-ui`, Noto Sans, then the platform defaults; check that
 ## Tests
 
 `tests/web/test_page.py` serves `web/` on a free local port and drives the page in headless Chromium through Playwright, as part of `make check`.
-It covers loading a card, flipping it, and every way back from a card opened in the conversation.
+It covers loading a card, flipping it, every way back from a card opened in the conversation, the footer version, and the settings (theme, direction, languages, reset and bad stored values).
 Playwright is pinned in the `test` dependency group, and its browser build comes from the shared cache in `~/.cache/ms-playwright`.
 After changing the pin, run `uv run playwright install chromium` to fetch the build the new version needs.

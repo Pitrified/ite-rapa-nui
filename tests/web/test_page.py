@@ -1,4 +1,4 @@
-"""Drive the static page in headless Chromium: cards and the way back.
+"""Drive the static page in headless Chromium: cards, the way back and settings.
 
 The page in ``web/`` is served from a local port for the module,
 and each test opens it in a fresh browser page.
@@ -21,6 +21,8 @@ from playwright.sync_api import sync_playwright
 import pytest
 
 WEB_FOL = Path(__file__).resolve().parents[2] / "web"
+SETTINGS_KEY = "ite-rapa-nui:settings:v1"
+PROGRESS_KEY = "ite-rapa-nui:progress:v1"
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -76,6 +78,17 @@ def open_word_from_conversation(page: Page) -> None:
     page.locator("#view-conversation .words button").first.click()
     expect(page.locator("#view-cards")).to_be_visible()
     expect(page.locator("#back-row")).to_be_visible()
+
+
+def open_settings(page: Page) -> None:
+    """Open the Settings tab."""
+    page.locator('.tab[data-view="settings"]').click()
+    expect(page.locator("#view-settings")).to_be_visible()
+
+
+def current_theme(page: Page) -> str | None:
+    """Return the ``data-theme`` of the page, or None when it is absent."""
+    return page.evaluate("document.documentElement.dataset.theme ?? null")
 
 
 def lines_shown(page: Page) -> int:
@@ -156,4 +169,195 @@ def test_footer_shows_the_deployed_commit(browser: Browser, base_url: str) -> No
     expect(tab.locator("#version")).to_have_attribute(
         "title", "Deployed 2026-12-14T00:00:00Z"
     )
+    context.close()
+
+
+def test_theme_switch_sets_data_theme_and_survives_reload(page: Page) -> None:
+    """Choosing Dark sets ``data-theme`` on the page, and a reload keeps it."""
+    open_settings(page)
+    page.locator('input[name="theme"][value="dark"]').check()
+    assert current_theme(page) == "dark"
+    page.locator('input[name="theme"][value="light"]').check()
+    assert current_theme(page) == "light"
+    page.locator('input[name="theme"][value="dark"]').check()
+    page.reload()
+    assert current_theme(page) == "dark"
+    open_settings(page)
+    expect(page.locator('input[name="theme"][value="dark"]')).to_be_checked()
+
+
+def test_stored_theme_applies_before_the_page_script(page: Page) -> None:
+    """The inline head script sets the theme, even when ``app.js`` never runs."""
+    open_settings(page)
+    page.locator('input[name="theme"][value="dark"]').check()
+    page.route("**/app.js", lambda route: route.abort())
+    page.reload()
+    assert current_theme(page) == "dark"
+
+
+def test_system_theme_leaves_no_data_theme(page: Page) -> None:
+    """System removes ``data-theme`` so the system colors decide, after a reload too."""
+    assert current_theme(page) is None
+    open_settings(page)
+    page.locator('input[name="theme"][value="light"]').check()
+    assert current_theme(page) == "light"
+    page.locator('input[name="theme"][value="system"]').check()
+    assert current_theme(page) is None
+    page.reload()
+    assert current_theme(page) is None
+
+
+def test_turning_off_english_hides_english_glosses(page: Page) -> None:
+    """With English off, a flipped card shows the Spanish gloss only."""
+    page.locator("#flip").click()
+    expect(page.locator('#card p[lang="en"]').first).to_be_visible()
+    open_settings(page)
+    page.locator('input[name="lang"][value="en"]').uncheck()
+    page.locator('.tab[data-view="cards"]').click()
+    expect(page.locator('#card p[lang="en"]')).to_have_count(0)
+    expect(page.locator('#card p[lang="es"]').first).to_be_visible()
+    expect(page.locator("#direction")).to_have_text("Rapa Nui to Español")
+
+
+def test_turning_off_english_hides_it_in_the_gloss_prompt(page: Page) -> None:
+    """In the gloss-to-Rapa Nui direction, the prompt uses the shown languages."""
+    open_settings(page)
+    page.locator('input[name="lang"][value="en"]').uncheck()
+    page.locator('input[name="direction"][value="gloss-to-rap"]').check()
+    page.locator('.tab[data-view="cards"]').click()
+    expect(page.locator('#card .prompt[lang="en"]')).to_have_count(0)
+    expect(page.locator('#card .prompt[lang="es"]')).to_have_count(1)
+
+
+def test_last_language_cannot_be_turned_off(page: Page) -> None:
+    """The one language left on stays checked and disabled."""
+    open_settings(page)
+    english = page.locator('input[name="lang"][value="en"]')
+    spanish = page.locator('input[name="lang"][value="es"]')
+    english.uncheck()
+    expect(spanish).to_be_checked()
+    expect(spanish).to_be_disabled()
+    english.check()
+    expect(spanish).to_be_enabled()
+    assert page.evaluate("state.settings.languages") == ["en", "es"]
+
+
+def test_direction_survives_reload(page: Page) -> None:
+    """The direction toggle on the cards writes the setting, and a reload keeps it."""
+    page.locator("#direction").click()
+    assert page.evaluate("state.settings.direction") == "gloss-to-rap"
+    page.reload()
+    assert page.evaluate("state.settings.direction") == "gloss-to-rap"
+    expect(page.locator("#direction")).to_have_text("English / Español to Rapa Nui")
+    open_settings(page)
+    expect(
+        page.locator('input[name="direction"][value="gloss-to-rap"]')
+    ).to_be_checked()
+
+
+def test_direction_radio_and_toggle_agree(page: Page) -> None:
+    """The Settings radio drives the cards toggle and the other way round."""
+    open_settings(page)
+    page.locator('input[name="direction"][value="gloss-to-rap"]').check()
+    page.locator('.tab[data-view="cards"]').click()
+    expect(page.locator("#direction")).to_have_text("English / Español to Rapa Nui")
+    page.locator("#direction").click()
+    open_settings(page)
+    expect(
+        page.locator('input[name="direction"][value="rap-to-gloss"]')
+    ).to_be_checked()
+
+
+def test_reset_clears_progress(page: Page) -> None:
+    """Reset my progress in Settings forgets the answered cards."""
+    page.locator("#knew").click()
+    stored = page.evaluate(f"JSON.parse(localStorage.getItem('{PROGRESS_KEY}'))")
+    assert len(stored) == 1
+    expect(page.locator("#reset")).to_be_hidden()
+    open_settings(page)
+    page.once("dialog", lambda dialog: dialog.accept())
+    page.locator("#reset").click()
+    stored = page.evaluate(
+        f"JSON.parse(localStorage.getItem('{PROGRESS_KEY}') ?? '{{}}')"
+    )
+    assert stored == {}
+    assert page.evaluate("state.progress") == {}
+
+
+def test_reset_declined_keeps_progress(page: Page) -> None:
+    """Dismissing the confirmation keeps the progress."""
+    page.locator("#knew").click()
+    open_settings(page)
+    page.once("dialog", lambda dialog: dialog.dismiss())
+    page.locator("#reset").click()
+    assert len(page.evaluate("state.progress")) == 1
+
+
+@pytest.mark.parametrize(
+    ("stored", "theme", "direction", "languages"),
+    [
+        ("{not json", "system", "rap-to-gloss", ["en", "es"]),
+        ("null", "system", "rap-to-gloss", ["en", "es"]),
+        (
+            '{"theme": "neon", "direction": 3, "languages": ["xx"]}',
+            "system",
+            "rap-to-gloss",
+            ["en", "es"],
+        ),
+        (
+            '{"theme": "dark", "languages": []}',
+            "dark",
+            "rap-to-gloss",
+            ["en", "es"],
+        ),
+        (
+            '{"theme":"light","direction":"gloss-to-rap","languages":["es","xx"]}',
+            "light",
+            "gloss-to-rap",
+            ["es"],
+        ),
+    ],
+)
+def test_bad_stored_settings_fall_back_per_field(
+    page: Page,
+    stored: str,
+    theme: str,
+    direction: str,
+    languages: list[str],
+) -> None:
+    """A corrupt or old stored value falls back to the default of each bad field."""
+    page.evaluate(f"localStorage.setItem('{SETTINGS_KEY}', {stored!r})")
+    page.reload()
+    expect(page.locator("#view-cards")).to_be_visible()
+    assert page.evaluate("state.settings") == {
+        "theme": theme,
+        "direction": direction,
+        "languages": languages,
+    }
+    assert current_theme(page) == (None if theme == "system" else theme)
+
+
+def test_theme_colors_follow_system_unless_chosen(
+    browser: Browser, base_url: str
+) -> None:
+    """In a dark system, System is dark and Light overrides it; the reverse for Dark."""
+    context = browser.new_context(color_scheme="dark")
+    tab = context.new_page()
+    tab.goto(base_url)
+    expect(tab.locator("#view-cards")).to_be_visible()
+    read_bg = "getComputedStyle(document.body).backgroundColor"
+    assert tab.evaluate(read_bg) == "rgb(20, 24, 27)"
+    open_settings(tab)
+    tab.locator('input[name="theme"][value="light"]').check()
+    assert tab.evaluate(read_bg) == "rgb(251, 250, 247)"
+    tab.locator('input[name="theme"][value="system"]').check()
+    assert tab.evaluate(read_bg) == "rgb(20, 24, 27)"
+    context.close()
+    context = browser.new_context(color_scheme="light")
+    tab = context.new_page()
+    tab.goto(base_url)
+    assert tab.evaluate(read_bg) == "rgb(251, 250, 247)"
+    open_settings(tab)
+    tab.locator('input[name="theme"][value="dark"]').check()
+    assert tab.evaluate(read_bg) == "rgb(20, 24, 27)"
     context.close()

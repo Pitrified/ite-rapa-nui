@@ -4,20 +4,28 @@
 // Progress lives in localStorage, keyed by sense (card) id; it may be lost.
 
 const STORAGE_KEY = "ite-rapa-nui:progress:v1";
+const SETTINGS_KEY = "ite-rapa-nui:settings:v1";
 const LANGUAGES = [
   ["en", "English"],
   ["es", "Español"],
 ];
+const THEMES = ["system", "light", "dark"];
+const DIRECTIONS = ["rap-to-gloss", "gloss-to-rap"];
+const DEFAULT_SETTINGS = {
+  theme: "system",
+  direction: "rap-to-gloss",
+  languages: LANGUAGES.map(([code]) => code), // the glosses shown, at least one
+};
 
 const state = {
   data: null,
   cardsById: new Map(),
   sentencesById: new Map(),
   view: "cards",
-  direction: "rap-to-gloss", // or "gloss-to-rap"
   currentId: null,
   flipped: false,
   progress: loadProgress(),
+  settings: loadSettings(),
   conversationId: null,
   shown: 1, // lines of the conversation shown so far
   translated: new Set(), // sentence ids whose translation is open
@@ -61,6 +69,50 @@ function saveProgress() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
   } catch {
     // storage may be full or blocked; progress is not important
+  }
+}
+
+// Each field of the stored settings falls back to its default when missing or unknown.
+function loadSettings() {
+  let stored = null;
+  try {
+    stored = JSON.parse(localStorage.getItem(SETTINGS_KEY));
+  } catch {
+    // unreadable or blocked: use the defaults
+  }
+  if (stored === null || typeof stored !== "object") {
+    stored = {};
+  }
+  const known = LANGUAGES.map(([code]) => code);
+  const languages = Array.isArray(stored.languages)
+    ? known.filter((code) => stored.languages.includes(code))
+    : [];
+  return {
+    theme: THEMES.includes(stored.theme) ? stored.theme : DEFAULT_SETTINGS.theme,
+    direction: DIRECTIONS.includes(stored.direction) ? stored.direction : DEFAULT_SETTINGS.direction,
+    languages: languages.length > 0 ? languages : [...DEFAULT_SETTINGS.languages],
+  };
+}
+
+function saveSettings() {
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify(state.settings));
+  } catch {
+    // storage may be full or blocked; the settings last until the page closes
+  }
+}
+
+// The languages whose glosses are shown, in the order of LANGUAGES.
+function shownLanguages() {
+  return LANGUAGES.filter(([code]) => state.settings.languages.includes(code));
+}
+
+// No data-theme means follow the system: the CSS media query decides.
+function applyTheme() {
+  if (state.settings.theme === "system") {
+    delete document.documentElement.dataset.theme;
+  } else {
+    document.documentElement.dataset.theme = state.settings.theme;
   }
 }
 
@@ -121,7 +173,7 @@ function flip() {
 
 function glossBlock(card) {
   const block = el("div", { class: "answer" });
-  for (const [code, label] of LANGUAGES) {
+  for (const [code, label] of shownLanguages()) {
     const entry = card.glosses[code];
     if (!entry.lead && entry.others.length === 0) {
       continue;
@@ -150,7 +202,7 @@ function renderCard() {
   const card = state.cardsById.get(state.currentId);
   const root = $("card");
   root.replaceChildren();
-  const toGloss = state.direction === "rap-to-gloss";
+  const toGloss = state.settings.direction === "rap-to-gloss";
 
   if (toGloss) {
     root.append(rap(card.text, "p", { class: "prompt" }));
@@ -158,11 +210,8 @@ function renderCard() {
       root.append(el("p", { class: "meta" }, card.ipa));
     }
   } else {
-    for (const [code] of LANGUAGES) {
-      const lead = card.glosses[code].lead;
-      if (lead) {
-        root.append(el("p", { class: "prompt", lang: code }, lead));
-      }
+    for (const [code, lead] of promptGlosses(card)) {
+      root.append(el("p", { class: "prompt", lang: code }, lead));
     }
   }
   if (card.part_of_speech) {
@@ -183,10 +232,19 @@ function renderCard() {
   renderStats();
 }
 
+// The lead glosses of the shown languages, as [code, text] pairs.
+// A card with none in them falls back to every language, so the prompt is never empty.
+function promptGlosses(card) {
+  const leads = (languages) =>
+    languages.map(([code]) => [code, card.glosses[code].lead]).filter(([, lead]) => lead);
+  const shown = leads(shownLanguages());
+  return shown.length > 0 ? shown : leads(LANGUAGES);
+}
+
 // The other glosses of a card shown from the Rapa Nui side of the answer.
 function glossOthers(card) {
   const parts = [];
-  for (const [code] of LANGUAGES) {
+  for (const [code] of shownLanguages()) {
     const others = card.glosses[code].others;
     if (others.length > 0) {
       parts.push(`${code}: ${others.join(", ")}`);
@@ -201,8 +259,9 @@ function renderStats() {
   const seen = entries.filter((entry) => entry && entry.seen > 0).length;
   const known = entries.filter((entry) => entry && entry.last === "knew").length;
   $("stats").textContent = `Seen ${seen} of ${cards.length} cards, ${known} marked "knew it" last time`;
+  const names = shownLanguages().map(([, label]) => label).join(" / ");
   $("direction").textContent =
-    state.direction === "rap-to-gloss" ? "Rapa Nui to English / Español" : "English / Español to Rapa Nui";
+    state.settings.direction === "rap-to-gloss" ? `Rapa Nui to ${names}` : `${names} to Rapa Nui`;
 }
 
 // ---------- conversation ----------
@@ -373,11 +432,72 @@ function renderAbout() {
   );
 }
 
+// ---------- settings ----------
+
+function renderSettings() {
+  const { theme, direction, languages } = state.settings;
+  for (const input of document.querySelectorAll('input[name="theme"]')) {
+    input.checked = input.value === theme;
+  }
+  for (const input of document.querySelectorAll('input[name="direction"]')) {
+    input.checked = input.value === direction;
+  }
+  for (const input of document.querySelectorAll('input[name="lang"]')) {
+    input.checked = languages.includes(input.value);
+    input.disabled = input.checked && languages.length === 1; // the last one stays on
+  }
+}
+
+// The language checkboxes come from LANGUAGES, the one list of glosses.
+function buildLanguageOptions() {
+  const group = $("language-options");
+  for (const [code, label] of LANGUAGES) {
+    const input = el("input", { type: "checkbox", name: "lang", value: code });
+    input.addEventListener("change", () => {
+      const next = LANGUAGES.map(([lang]) => lang).filter((lang) =>
+        lang === code ? input.checked : state.settings.languages.includes(lang),
+      );
+      if (next.length > 0) {
+        state.settings.languages = next;
+      }
+      changeSettings();
+    });
+    group.append(el("label", {}, input, ` ${label}`));
+  }
+}
+
+// Save the settings and bring the page and the Settings controls in line with them.
+function changeSettings() {
+  saveSettings();
+  applyTheme();
+  renderSettings();
+  if (state.currentId) {
+    renderCard();
+  }
+}
+
+function toggleDirection() {
+  const [first, second] = DIRECTIONS;
+  state.settings.direction = state.settings.direction === first ? second : first;
+  state.flipped = false;
+  changeSettings();
+}
+
+function resetProgress() {
+  if (window.confirm("Forget which cards you have seen?")) {
+    state.progress = {};
+    saveProgress();
+    if (state.currentId) {
+      renderCard();
+    }
+  }
+}
+
 // ---------- views and wiring ----------
 
 function setView(view) {
   state.view = view;
-  for (const name of ["cards", "conversation", "about"]) {
+  for (const name of ["cards", "conversation", "about", "settings"]) {
     $(`view-${name}`).hidden = name !== view;
   }
   for (const tab of document.querySelectorAll(".tab")) {
@@ -432,18 +552,22 @@ function wire() {
   $("flip").addEventListener("click", flip);
   $("again").addEventListener("click", () => answer(false));
   $("knew").addEventListener("click", () => answer(true));
-  $("direction").addEventListener("click", () => {
-    state.direction = state.direction === "rap-to-gloss" ? "gloss-to-rap" : "rap-to-gloss";
-    state.flipped = false;
-    renderCard();
-  });
-  $("reset").addEventListener("click", () => {
-    if (window.confirm("Forget which cards you have seen?")) {
-      state.progress = {};
-      saveProgress();
-      renderCard();
-    }
-  });
+  $("direction").addEventListener("click", toggleDirection);
+  for (const input of document.querySelectorAll('input[name="theme"]')) {
+    input.addEventListener("change", () => {
+      state.settings.theme = input.value;
+      changeSettings();
+    });
+  }
+  for (const input of document.querySelectorAll('input[name="direction"]')) {
+    input.addEventListener("change", () => {
+      state.settings.direction = input.value;
+      state.flipped = false;
+      changeSettings();
+    });
+  }
+  buildLanguageOptions();
+  $("reset").addEventListener("click", resetProgress);
   $("conv-next").addEventListener("click", nextTurn);
   $("conv-restart").addEventListener("click", () => selectConversation(state.conversationId));
   document.addEventListener("keydown", onKeydown);
@@ -465,6 +589,8 @@ async function renderVersion() {
     // no build.json: a local copy
   }
   line.textContent = `v${state.data.app_version ?? "?"} · ${deploy}`;
+  $("settings-version").textContent = `Version ${line.textContent}`;
+  $("settings-version").title = line.title;
 }
 
 async function start() {
@@ -499,6 +625,8 @@ async function start() {
   }
   renderConversation();
   renderAbout();
+  applyTheme();
+  renderSettings();
   renderVersion();
   history.replaceState({ view: "cards" }, "");
   setView("cards");

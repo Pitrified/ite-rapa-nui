@@ -1,6 +1,7 @@
 /* Mobile first: one column, large tap targets. Wider screens only add margin. */
 
-:root {
+:root,
+:root[data-theme="light"] {
   --bg: #fbfaf7;
   --surface: #ffffff;
   --text: #1d2428;
@@ -11,12 +12,31 @@
   --ai: #8a4b00;
   --ai-bg: #fff1dc;
   --good: #1c6b36;
+  color-scheme: light;
+}
+
+:root {
   font-family: system-ui, "Noto Sans", "Segoe UI", Roboto, sans-serif;
   line-height: 1.5;
 }
 
+/* The theme setting: data-theme is set for Light and Dark, absent for System. */
+:root[data-theme="dark"] {
+  --bg: #14181b;
+  --surface: #1e2428;
+  --text: #eef1f3;
+  --muted: #aab4bc;
+  --border: #3a444b;
+  --accent: #5cb8da;
+  --accent-text: #08202b;
+  --ai: #ffcf94;
+  --ai-bg: #3a2a12;
+  --good: #7fd49a;
+  color-scheme: dark;
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
     --bg: #14181b;
     --surface: #1e2428;
     --text: #eef1f3;
@@ -27,6 +47,7 @@
     --ai: #ffcf94;
     --ai-bg: #3a2a12;
     --good: #7fd49a;
+    color-scheme: dark;
   }
 }
 
@@ -103,7 +124,8 @@ button.link {
 }
 
 button:focus-visible,
-a:focus-visible {
+a:focus-visible,
+input:focus-visible {
   outline: 3px solid var(--text);
   outline-offset: 2px;
 }
@@ -274,6 +296,31 @@ main {
 #conv-picker button[aria-pressed="true"] {
   background: var(--accent);
   color: var(--accent-text);
+}
+
+#view-settings fieldset {
+  margin: 0 0 1rem;
+  padding: 0.5rem 1rem 0.75rem;
+  border: 2px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+#view-settings legend {
+  padding: 0 0.4rem;
+  font-weight: 600;
+}
+
+#view-settings label {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+#view-settings input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--accent);
 }
 
 #about ul {
