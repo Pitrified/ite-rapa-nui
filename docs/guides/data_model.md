@@ -23,10 +23,10 @@ Unknown fields are an error, so a typo in a hand-written row is caught.
 - `Source`: `id`, `title`, `url`, `license`, `retrieved`, `notes`.
   The id `llm` is reserved.
 - `Concept`: `id`, `source_key`, `concepticon_id`, `definitions`, `definition_sources`, `lexfile`, `examples`, `topics`, provenance.
-- `Lemma`: `id`, `text`, `language` (always `rap`), `normalized`, `part_of_speech`, `topics`, `examples` (each `sentence` and `translation`), `variants` (each a `form` and the `source` that spells it so), `ipa`, provenance.
+- `Lemma`: `id`, `text`, `language` (always `rap`), `normalized`, `part_of_speech`, `topics` (always empty, see below), `examples` (each `sentence` and `translation`), `variants` (each a `form` and the `source` that spells it so), `ipa`, provenance.
   `normalized` is `text` with accents stripped and lowercased; it is filled when blank.
   The glottal stop (U+02BB) is kept, macrons are stripped.
-- `Sense`: `id`, `lemma_id`, `concept_id`, `is_best`, `form_note`, provenance.
+- `Sense`: `id`, `lemma_id`, `concept_id`, `is_best`, `form_note`, `cefr_level` (`A1` to `C2`), `cefr_is_estimated`, provenance.
 - `Gloss`: `id`, `concept_id`, `language` (`en` or `es`), `text`, `is_lead`, provenance.
   The flashcard shows the lead gloss; a concept has at most one lead per language.
 - `Sentence`: `id`, `text`, `translations` (`{"en": ..., "es": ...}`), `lemma_ids`, provenance.
@@ -84,6 +84,26 @@ It never adds a glottal stop or a macron a source left out, and never strips a l
 `is_standard` tells whether a text uses the standard alphabet only, with `punctuation=True` for sentences.
 The functions are in `ite_rapa_nui.lexicon.spelling`.
 
+## Topics and levels
+
+A topic belongs to a meaning, so it sits on the concept; a lemma's topics are derived from its senses' concepts by the build and are never stored on the lemma.
+The vocabulary is lang-tools' 26 learner topics (`activities animals art body communication emotions events food materials medical money movement music nature numbers objects people places plants senses shapes society sports thinking time weather`) plus `culture`, ite's own, for the island's history, legends, ceremonies, moai and ahu.
+A concept reused from lang-tools takes lang-tools' topics, reviewed; others are set in curation.
+A concept may have no topic: topics are a filter, and no topic is better than a meaningless one.
+The vocabulary is `ite_rapa_nui.lexicon.topics`.
+
+A sense carries a CEFR level, `A1` to `C2`, with `cefr_is_estimated` true: every level is an estimate on ite's own scale for a Rapa Nui learner, set in curation by this rubric.
+lang-tools' levels are for English learners and are not copied.
+
+- A1: numbers one to ten, greetings and thanks, personal pronouns, yes and no, the most common nouns of home, family, food, body and nature, the most common verbs (eat, go, see, come).
+- A2: other everyday words: days and time, colors, common animals and plants, places on the island, daily activities, simple adjectives.
+- B1: abstract everyday words, feelings, work and fishing, travel, most particles and connectors beyond "and".
+- B2: specialised everyday words: tools, crafts, kinship terms beyond the core, weather and sea detail.
+- C1: cultural and historical vocabulary: ceremonies, social roles, the moai and ahu, older or rare words.
+- C2: the language of legends and ritual: names and words of the creation and astronomical stories, rongorongo, archaic forms.
+
+The build puts the level and the concept's topics on each card, and gives a conversation the highest level of its words (none when a word has no level).
+
 ## Checks
 
 `make data-check` loads every table, prints the row count per table and the errors, and exits with 1 if there are any.
@@ -115,7 +135,8 @@ Divergences:
 - `source_key` and `concepticon_id` are added to the concept; lang-tools hashes the key into the id and keeps no copy.
 - `glosses`, `sources`, `sentences` and `conversations` are tables lang-tools does not have.
   In lang-tools a card answer is the lead lemma of another language on the same concept, and example sentences live on the lemma with one translation.
-- Frequency, CEFR level, commonness, lookalikes and relations are not modeled: no corpus or graded list exists for Rapa Nui.
+- Frequency, commonness, lookalikes and relations are not modeled: no corpus exists for Rapa Nui.
+- CEFR levels and topics use lang-tools' fields and places; the levels are ite's own estimates, and the topic vocabulary adds `culture`.
 
 A concept both projects know has the same id in each, so a join is an id match.
 A concept lang-tools lacks takes `manual:<slug>` as its key, the scheme lang-tools uses for its own additions.

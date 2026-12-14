@@ -118,6 +118,8 @@ def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
             },
             "origin": "ai_generated",
             "sources": ["wikt"],
+            "cefr_level": None,
+            "topics": [],
         },
     ]
     assert data["sentences"] == [
@@ -136,6 +138,7 @@ def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
             "title": "Greeting",
             "turns": [{"speaker": "A", "sentence_id": "s__iorana"}],
             "origin": "ai_generated",
+            "cefr_level": None,
         },
     ]
 
@@ -306,3 +309,15 @@ def test_committed_build_has_the_current_version() -> None:
     """A version bump without a rebuild fails here, with a clear message."""
     committed = json.loads(default_out_path().read_text(encoding="utf-8"))
     assert committed["app_version"] == project_version(), "run make build"
+
+
+def test_levels_and_topics(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
+    """Cards carry level and topics; a conversation its highest word level."""
+    accepted["senses"][0]["cefr_level"] = "A2"
+    accepted["senses"][0]["cefr_is_estimated"] = True
+    accepted["concepts"][0]["topics"] = ["objects", "culture"]
+    data = build_lexicon(load_lexicon(write_data(accepted)))
+    card = data["cards"][0]  # type: ignore[index]
+    assert card["cefr_level"] == "A2"
+    assert card["topics"] == ["culture", "objects"]
+    assert data["conversations"][0]["cefr_level"] == "A2"  # type: ignore[index]

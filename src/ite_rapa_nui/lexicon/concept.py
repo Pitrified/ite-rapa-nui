@@ -5,6 +5,8 @@ from pydantic import field_validator
 
 from ite_rapa_nui.lexicon.ids import CONCEPT_ID_RE
 from ite_rapa_nui.lexicon.provenance import ProvenanceRow
+from ite_rapa_nui.lexicon.topics import TOPICS
+from ite_rapa_nui.lexicon.topics import UnknownTopicError
 
 
 class InvalidConceptIdError(ValueError):
@@ -37,7 +39,7 @@ class Concept(ProvenanceRow):
             come from the concept's own source, for example ``{"es": "llm"}``.
         lexfile: Coarse WordNet class, for example ``noun.artifact``.
         examples: Per-language example sentences of the meaning.
-        topics: Learner topics of the meaning.
+        topics: Learner topics of the meaning, from the topic vocabulary.
     """
 
     source_key: str | None = None
@@ -54,4 +56,13 @@ class Concept(ProvenanceRow):
         """Reject an id that does not have the concept id shape."""
         if not CONCEPT_ID_RE.match(value):
             raise InvalidConceptIdError(value)
+        return value
+
+    @field_validator("topics")
+    @classmethod
+    def _check_topics(cls, value: list[str]) -> list[str]:
+        """Reject a topic outside the vocabulary."""
+        for topic in value:
+            if topic not in TOPICS:
+                raise UnknownTopicError(topic)
         return value

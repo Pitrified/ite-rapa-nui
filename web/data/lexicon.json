@@ -2,6 +2,7 @@
  "app_version": "0.2.0",
  "cards": [
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "one",
@@ -21,9 +22,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "tahi"
+   "text": "tahi",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "fish",
@@ -45,9 +48,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "ika"
+   "text": "ika",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "eat",
@@ -67,9 +72,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "kai"
+   "text": "kai",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "he, she",
@@ -89,9 +96,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "ia"
+   "text": "ia",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "hello",
@@ -113,9 +122,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "ʻiorana"
+   "text": "ʻiorana",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "how",
@@ -135,9 +146,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "pe hē"
+   "text": "pe hē",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "person",
@@ -162,9 +175,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "taŋata"
+   "text": "taŋata",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "five",
@@ -185,9 +200,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "rima"
+   "text": "rima",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "see",
@@ -207,9 +224,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "tikeʻa"
+   "text": "tikeʻa",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "go",
@@ -228,9 +247,11 @@
    "sources": [
     "ids"
    ],
-   "text": "oho"
+   "text": "oho",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "you",
@@ -256,9 +277,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "koe"
+   "text": "koe",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "three",
@@ -278,9 +301,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "toru"
+   "text": "toru",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "breathe",
@@ -300,9 +325,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "hā"
+   "text": "hā",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "hand",
@@ -325,9 +352,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "rima"
+   "text": "rima",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "I",
@@ -350,9 +379,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "au"
+   "text": "au",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "two",
@@ -372,9 +403,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "rua"
+   "text": "rua",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "and",
@@ -393,9 +426,11 @@
    "sources": [
     "ids"
    ],
-   "text": "ʻe"
+   "text": "ʻe",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "thank you",
@@ -416,9 +451,11 @@
    "sources": [
     "wiktionary-en"
    ],
-   "text": "māuru-uru"
+   "text": "māuru-uru",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "water",
@@ -439,9 +476,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "vai"
+   "text": "vai",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "goodbye",
@@ -461,9 +500,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "ʻiorana"
+   "text": "ʻiorana",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "house",
@@ -486,9 +527,11 @@
     "wiktionary-en",
     "wiktionary-es"
    ],
-   "text": "hare"
+   "text": "hare",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "four",
@@ -508,9 +551,11 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "hā"
+   "text": "hā",
+   "topics": []
   },
   {
+   "cefr_level": null,
    "glosses": {
     "en": {
      "lead": "good",
@@ -534,11 +579,13 @@
     "ids",
     "wiktionary-en"
    ],
-   "text": "riva"
+   "text": "riva",
+   "topics": []
   }
  ],
  "conversations": [
   {
+   "cefr_level": null,
    "id": "v__greeting",
    "origin": "ai_generated",
    "title": "Greeting",

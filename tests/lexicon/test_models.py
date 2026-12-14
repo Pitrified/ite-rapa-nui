@@ -86,6 +86,34 @@ def test_lemma_invalid(rows: dict, field: str, value: object) -> None:
         Lemma.model_validate(rows["lemmas"][0])
 
 
+def test_concept_topics(rows: dict) -> None:
+    """A concept takes topics from the vocabulary, ``culture`` included."""
+    rows["concepts"][0]["topics"] = ["objects", "culture"]
+    assert Concept.model_validate(rows["concepts"][0]).topics == ["objects", "culture"]
+    rows["concepts"][0]["topics"] = ["furniture"]
+    with pytest.raises(ValidationError, match="unknown topic 'furniture'"):
+        Concept.model_validate(rows["concepts"][0])
+
+
+def test_lemma_topics_are_not_stored(rows: dict) -> None:
+    """A lemma with stored topics fails: they are derived from its concepts."""
+    rows["lemmas"][0]["topics"] = ["objects"]
+    with pytest.raises(ValidationError, match="derived from its concepts"):
+        Lemma.model_validate(rows["lemmas"][0])
+
+
+def test_sense_level(rows: dict) -> None:
+    """A sense takes a CEFR band, A1 to C2; anything else fails."""
+    rows["senses"][0]["cefr_level"] = "C2"
+    rows["senses"][0]["cefr_is_estimated"] = True
+    sense = Sense.model_validate(rows["senses"][0])
+    assert sense.cefr_level == "C2"
+    assert sense.cefr_is_estimated is True
+    rows["senses"][0]["cefr_level"] = "D1"
+    with pytest.raises(ValidationError):
+        Sense.model_validate(rows["senses"][0])
+
+
 def test_sense_valid_and_invalid(rows: dict) -> None:
     """A sense parses; one without a lemma id fails."""
     assert Sense.model_validate(rows["senses"][0]).is_best is False

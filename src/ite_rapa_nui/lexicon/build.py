@@ -104,7 +104,7 @@ def _build_cards(lexicon: Lexicon) -> tuple[list[Json], dict[str, str]]:
 
     The link of a lemma is the card of its ``is_best`` sense, else its first.
     """
-    concepts = {row.id for row in _accepted(lexicon.concepts.rows)}
+    concepts = {row.id: row for row in _accepted(lexicon.concepts.rows)}
     lemmas = {row.id: row for row in _accepted(lexicon.lemmas.rows)}
     glosses: dict[str, list[Gloss]] = {}
     for gloss in _accepted(lexicon.glosses.rows):
@@ -130,6 +130,8 @@ def _build_cards(lexicon: Lexicon) -> tuple[list[Json], dict[str, str]]:
                 "part_of_speech": lemma.part_of_speech,
                 "ipa": lemma.ipa,
                 "glosses": {lang: _gloss_entry(shown, lang) for lang in LANGUAGES},
+                "cefr_level": sense.cefr_level,
+                "topics": sorted(concepts[sense.concept_id].topics),
                 "origin": _origin(provenance),
                 "sources": _shown_sources(provenance),
             },
@@ -158,9 +160,34 @@ def _build_sentences(lexicon: Lexicon, link: dict[str, str]) -> list[Json]:
     return sentences
 
 
-def _build_conversations(lexicon: Lexicon, sentences: list[Json]) -> list[Json]:
+def _conversation_level(
+    sentences: list[Json],
+    levels: dict[str, str | None],
+) -> str | None:
+    """Return the highest level of the cards a conversation's words link to.
+
+    None when a word has no card or a card has no level: the level is unknown.
+    """
+    found: list[str] = []
+    for sentence in sentences:
+        lemma_ids: list[str] = sentence["lemma_ids"]  # type: ignore[assignment]
+        word_cards: dict[str, str] = sentence["word_cards"]  # type: ignore[assignment]
+        for lemma_id in lemma_ids:
+            level = levels.get(word_cards.get(lemma_id, ""))
+            if level is None:
+                return None
+            found.append(level)
+    return max(found, default=None)
+
+
+def _build_conversations(
+    lexicon: Lexicon,
+    sentences: list[Json],
+    levels: dict[str, str | None],
+) -> list[Json]:
     """Return the accepted conversations whose sentences were all built."""
     built = {sentence["id"] for sentence in sentences}
+    by_id = {str(sentence["id"]): sentence for sentence in sentences}
     conversations: list[Json] = []
     for row in _accepted(lexicon.conversations.rows):
         if any(turn.sentence_id not in built for turn in row.turns):
@@ -175,6 +202,10 @@ def _build_conversations(lexicon: Lexicon, sentences: list[Json]) -> list[Json]:
                     for turn in row.turns
                 ],
                 "origin": _origin([row]),
+                "cefr_level": _conversation_level(
+                    [by_id[turn.sentence_id] for turn in row.turns],
+                    levels,
+                ),
             },
         )
     conversations.sort(key=lambda conversation: str(conversation["id"]))
@@ -205,7 +236,11 @@ def build_lexicon(lexicon: Lexicon) -> Json:
         "sources": sources,
         "cards": cards,
         "sentences": sentences,
-        "conversations": _build_conversations(lexicon, sentences),
+        "conversations": _build_conversations(
+            lexicon,
+            sentences,
+            {str(card["id"]): card["cefr_level"] for card in cards},  # type: ignore[misc]
+        ),
     }
 
 

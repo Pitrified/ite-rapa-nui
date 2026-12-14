@@ -12,6 +12,7 @@ from ite_rapa_nui.lexicon.ids import normalize_text
 from ite_rapa_nui.lexicon.provenance import ProvenanceRow
 from ite_rapa_nui.lexicon.provenance import StrictModel
 from ite_rapa_nui.lexicon.spelling import require_standard
+from ite_rapa_nui.lexicon.topics import StoredLemmaTopicsError
 
 
 class PartOfSpeech(StrEnum):
@@ -64,7 +65,7 @@ class Lemma(ProvenanceRow):
         language: Always ``rap``.
         normalized: Accents stripped and lowercased; filled from ``text`` when blank.
         part_of_speech: The word class.
-        topics: Learner topics.
+        topics: Always empty: the build derives a lemma's topics from its concepts.
         examples: Example sentences with a translation.
         variants: The source spellings the standard form came from.
         ipa: The pronunciation in IPA.
@@ -78,6 +79,14 @@ class Lemma(ProvenanceRow):
     examples: list[LemmaExample] = Field(default_factory=list)
     variants: list[Variant] = Field(default_factory=list)
     ipa: str | None = None
+
+    @field_validator("topics")
+    @classmethod
+    def _no_stored_topics(cls, value: list[str]) -> list[str]:
+        """Reject stored topics, which belong on the concepts."""
+        if value:
+            raise StoredLemmaTopicsError
+        return value
 
     @field_validator("text")
     @classmethod
