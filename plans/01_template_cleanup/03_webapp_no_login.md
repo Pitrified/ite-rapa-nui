@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 3 - Webapp without the Google login
@@ -41,3 +41,10 @@ Context: [`00_start.md`](00_start.md), after [`02_llm_and_render.md`](02_llm_and
 - `uv run uvicorn ite_rapa_nui.webapp.app:app` starts with no Google or session variables set (dev stage generates the session secret), and `/`, `/health` and `/vendor/css/bulma.min.css` return 200.
 
 ## What the implementation found
+
+- The library's `/auth/google/login` still answers 302 (to Google, with an empty client id): the routes stay mounted and unused until `fastapi-tools` makes OAuth optional.
+- The app does not start without `SAMPLE_API_KEY`: `IteRapaNuiParams` loads `SampleParams`, which reads it with `os.environ`. That is the template's design (secrets come from `~/cred/ite_rapa_nui/.env`), so the README has to say so; the smoke test set it to the `nokeys.env` value.
+- `/error/404` answers 404 with the error page body, by design.
+- `tests/config/webapp/__init__.py` held 9 tests of the library's config models that pytest never collected (the file is not `test_*`); removed.
+- The landing subtitle and the 401 message lost their login wording. The CSP test lost its assertion on Google's image host, which is the library's CSP.
+- Tests: 75 to 53 (`test_auth.py` 12, `test_pages.py` 10).
