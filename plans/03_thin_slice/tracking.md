@@ -33,3 +33,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 2 reviewed against IDS: letters confirmed, ng to ŋ safe outside loans, four loan forms with f/c/z/s left to a later rule.
 - 2026-12-14 : phase 2 - to_standard and is_standard, wired into lemma and sentence text (19999b9); all IDS forms pass except four loans; 180 tests green.
 - 2026-12-14 : phase 3 reviewed: concept lookup in lang-tools' store works read only (house, water, fish, eat, four, hello, goodbye, thanks, good, you all found); the store keeps no ILI, so reused ids carry source_key null; definitions stay empty in the slice.
+- 2026-12-14 : phase 3 seed proposal by a research subagent (5 requests, 10 s spacing): a 4-turn conversation, 20 lemmas, 23 senses, 59 glosses, 20 doubts; main agent spot-checked the attestations (translation tables, IDS forms); four doubts raised as Q7-Q10, phase 3 waits on them.

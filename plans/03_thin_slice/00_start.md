@@ -89,3 +89,27 @@ Four phases, each ending with `make check` green:
   - ANS: d, a separate `glosses` table, after the user asked for one so a concept can hold more than one gloss per language.
     A row is `id`, `concept_id`, `language`, `text`, `is_lead`, provenance; the id is `sha1("{concept_id}::{language}::{text}")[:16]`, in the style of lang-tools' sense id; at most one lead per concept and language; the flashcard takes the accepted lead.
     It is closer to lang-tools than a: there a concept has several lemmas per language linked by senses, and `is_lead` picks the card's answer; a gloss row maps to one English or Spanish lemma plus its sense on a join, so c stays reachable without storing full lemmas now.
+
+Raised by the seed proposal of phase 3 ([`03.1_seed_proposal.md`](03.1_seed_proposal.md), structured data in `03.2_seed/`):
+
+- Q7: "thank you" in turn 3 is `māuru-uru`, attested only by one line of English Wiktionary's "thank you" translation table (no entry, no reference); it is a Tahitian loan, and the spelling is unconfirmed.
+  - a. Keep it, AI-generated turn marked so, with the doubt noted on the row.
+  - b. Drop the thanks: turn 3 becomes `Riva riva.` ("Fine.").
+  - c. Hold phase 3 to read Kieviet 2017 (open access, CC BY 4.0) first, adding it as a source.
+  - Recommended: a, because the word is the one learners will hear and the conversation is already marked AI generated; c is the right follow-up in the seed-vocabulary folder.
+  - NEW_ANS:
+- Q8: part of speech sits on the lemma (lang-tools' shape: one lemma per text), so `hā` (four / breathe) and `rima` (five / hand) carry one label for two senses.
+  - a. Keep lang-tools' shape: the label of the first sense; the gloss carries the meaning.
+  - b. Move part of speech to the sense, diverging from lang-tools.
+  - Recommended: a, because lang-tools has the same limit for English (house noun and verb) and the slice's cards show glosses, not labels.
+  - NEW_ANS:
+- Q9: reduplication is written with a space in Wiktionary (`riva riva`) and a hyphen in IDS (`riva-riva`); the repo needs one rule for its own text.
+  - a. Space, as Wiktionary, the first-ranked source; the hyphen form kept as a variant.
+  - b. Hyphen, as IDS.
+  - Recommended: a, because Wiktionary is the primary source and the space reads as two words to a learner, which they are.
+  - NEW_ANS:
+- Q10: the smaller choices of the proposal: `ʻiorana` also as "goodbye" (Spanish Wiktionary only); turn 2 `ʻe koe?` composed from ʻe + koe; `au` kept with `āu` as a variant; `ia` as a new `manual:pronoun-he-she` concept rather than two senses on lang-tools' "he" and "she"; `oho` (IDS only) for "go" over `haʻere` "walk"; `tikeʻa` for "see"; `hā` "breathe" from Wiktionary although IDS gives `haŋu-haŋu`; the concept picks in the proposal's word table.
+  - a. Accept all as proposed.
+  - b. Accept, with the exceptions written in the answer.
+  - Recommended: a, each doubt stays noted on its row, and every row is `proposed` until the main agent writes it as `accepted` after this answer.
+  - NEW_ANS:
