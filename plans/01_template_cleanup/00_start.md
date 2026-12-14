@@ -1,6 +1,6 @@
 ---
-status: in progress
-priority: 1
+status: done
+priority: 0
 description: |
   Strip what `python-project-template` brought that ʻite does not use:
   the Haystack/OpenAI extras, the Render deploy, the Google login, the old agent files,

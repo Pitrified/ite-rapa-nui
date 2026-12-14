@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 4 - Docs, instructions, leftovers
@@ -44,3 +44,10 @@ Context: [`00_start.md`](00_start.md), after [`03_webapp_no_login.md`](03_webapp
 - The final grep finds only intended hits.
 
 ## What the implementation found
+
+- The credentials path is `~/cred/ite-rapa-nui/.env` (hyphens, as `load_env.py` has it); this plan and the old README and docs said `ite_rapa_nui`. The new text uses the code's path.
+- `ruff format` reformatted code blocks in three Markdown files; `ruff format --check .` is now clean.
+- `/health/ready` reports `not_ready`, because the library checks the (empty) Google client id; it still answers 200. Documented in `docs/guides/webapp_setup.md`; it goes when `fastapi-tools` makes the login optional.
+- `/docs` and `/redoc` exist only with `WEBAPP_DEBUG=true`; the old guide implied always.
+- `ruff.toml` still ignored rules for a `meta/` folder that does not exist here; removed.
+- A git-ignored `site/` folder (MkDocs output from the phase 1 `make docs-build`) is still on disk: deleting it was blocked by the session's permission check, so it is left for the user, and the `site/` lines stay in `.gitignore` until it is gone.
