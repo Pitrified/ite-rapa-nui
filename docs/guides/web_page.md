@@ -28,7 +28,7 @@ The page fetches its data, so it does not work when `index.html` is opened from 
 
 ## Version
 
-The footer shows the version and the deploy, as `v0.3.0 · abc1234`.
+The footer shows the version and the deploy, as `v0.4.0 · abc1234`.
 The version is `pyproject.toml`'s, which `make build` writes into the JSON as `app_version`; a test fails when the committed JSON carries an older one.
 Bump the minor for each feature that changes the page and the patch for a fix, then run `make build`.
 The commit comes from `build.json`, which only the Pages deploy writes (never committed) and the page fetches past the cache; a local copy shows `local`.

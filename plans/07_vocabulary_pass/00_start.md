@@ -47,3 +47,13 @@ Taken by the main agent under the user's request; each is reversible.
 - Three pages excluded for loan letters write `g` for ŋ (`agi`, `pagaha'a`, `tiga'i`; IDS has `paŋahaʔa`, `tiŋaʔi`): the curator may take them back with the IDS spelling.
 - The four proper nouns (`Makemake`, `Rapa Nui`, `Tapati`, `Ŋoꞌe`) come back under `culture`, as the decisions allow.
 - 209 of the 332 pages cite no reference: the IDS match, where there is one, is the second witness; a page without one and with a doubtful meaning stays `proposed`.
+
+## Open questions
+
+- Q1: 58 lemmas are `proposed`, so they are in `data/` but not on the page.
+  Each one's reason is in its batch file's `notes`: grammar particles with descriptive glosses (e, ka, ko, haka, ana, mai), spellings the sources disagree on (moʻai, ʻiŋoa, ʻomo, ʻuri ʻuri, ...), single unreferenced entries (tea, hoki, kumi, ...), meanings in doubt (tō rise or set, kume undo or pull), and two adult words (ʻai, komari).
+  - a. Leave them proposed for now; a later folder reviews them, ideally with a speaker's or a dictionary's help.
+  - b. Go through them now, one by one, before the release.
+  - c. Accept a group wholesale (say which), leave the rest.
+  - Recommended: a, because each needs a judgment the sources here cannot settle, and the release does not depend on them.
+  - NEW_ANS:

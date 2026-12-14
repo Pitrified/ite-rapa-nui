@@ -13,8 +13,8 @@ A broad pass on new words from English Wiktionary, IDS and Spanish Wiktionary, c
 | -- | ------------------------------ | ------------------------------------------ | ------- |
 | 1  | Inventory of candidates        | [`01_inventory.md`](01_inventory.md)       | done |
 | 2  | Row writer                     | [`02_row_writer.md`](02_row_writer.md)     | done |
-| 3  | Curation batches               | [`03_batches.md`](03_batches.md)           | in progress |
-| 4  | Build, page and release        | [`04_release.md`](04_release.md)           | planned |
+| 3  | Curation batches               | [`03_batches.md`](03_batches.md)           | done |
+| 4  | Build, page and release        | [`04_release.md`](04_release.md)           | in progress |
 
 Status values: draft / planned / in progress / done / superseded / discarded.
 
@@ -33,3 +33,6 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : batch 6 (verbs, adjectives, other; claude-sonnet-5-5) reviewed: 10 accepted senses sampled, 10 proposed read; the main agent held back ʻai and komari (adult vocabulary) as proposed for the user to decide; merged: 55 lemmas, 61 concepts, 66 senses, 142 glosses; 303 cards; vahi's cut sense waits for a gloss from batch 5.
 - 2026-12-14 : batch 5 (verbs; claude-sonnet-5-5) reviewed: 12 accepted senses sampled, 10 proposed read (spelling disagreements, oka kept apart from ʻoka as proposed); merged: 55 lemmas, 75 concepts, 81 senses, 187 glosses; its cut glosses give vahi's sense from batch 6 a card.
 - 2026-12-14 : batch 7 (last 10 words; claude-sonnet-5-5) reviewed: 3 proposed read (tuuai, tō rise or set, ŋaʻatu totora); merged: 10 lemmas, 8 concepts, 10 senses, 20 glosses; 382 cards, every built sense has a gloss.
+- 2026-12-14 : phase 3 done: 279 accepted, 58 proposed, 2 skipped over 339 candidates; 382 cards. Q1 raised in `00_start.md` on the proposed rows.
+- 2026-12-14 : phase 4 reviewed: the sources list on the page is built from `sources.jsonl`, which already names all three sources used; no page change needed for it.
+- 2026-12-14 : phase 4 - 0.4.0, README line, footer example in the web page guide; page checked locally on 382 cards; waits for the user's merge, push and look at the live page.

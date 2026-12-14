@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 3 - Curation batches
@@ -28,3 +28,13 @@ Context: [`00_start.md`](00_start.md); the inventory and the writer before it.
 ## Done when
 
 - The inventory's usable candidates are all curated; counts of accepted, proposed and excluded are logged.
+
+## What the implementation found
+
+- Totals over the seven batches: 339 candidates, 279 accepted, 58 proposed, 2 skipped (`agi`, no IDS form with ŋ; a duplicate of `paiheŋa`).
+  The data now holds 357 lemmas (299 accepted), 421 concepts, 457 senses (382 accepted) and 1002 glosses; the page builds 382 cards.
+  Accepted senses by level: A1 77, A2 150, B1 68, B2 47, C1 30, C2 10.
+- Sonnet did the curation as well as opus (batch 2 against batch 1); batches 3 to 7 ran on sonnet, batch 7 at medium effort.
+- Parallel batches collided twice, both on a shared concept (boat, cut); the prompt telling the later batch to add the sense only and leave the glosses to the other worked, and one sense went in as a follow-up batch (`batch_4_followup.json`).
+- The spec said nothing about adult vocabulary: the main agent held back ʻai and komari as proposed; later prompts said so.
+- `.gitignore`'s `*.json` and `*.log` had kept the plans' side data out of git since folder 03; `plans/` is excepted now.

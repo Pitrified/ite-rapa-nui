@@ -4,7 +4,7 @@
 
 ʻite is Rapa Nui for "to know, to recognize, to see".
 This repo is for learning very basic Rapa Nui, with something a little more interactive than a word list.
-Today it holds a Python package, `ite_rapa_nui`, a small FastAPI webapp, a first slice of Rapa Nui data in `data/` and a static flashcard page in `web/`.
+Today it holds a Python package, `ite_rapa_nui`, a small FastAPI webapp, about 300 Rapa Nui words in `data/` (with topics and CEFR levels) and a static flashcard page in `web/`.
 
 ## Installation
 
