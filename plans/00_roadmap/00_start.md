@@ -112,6 +112,7 @@ To be spun off from this roadmap; order to be assessed.
   The survey ranks English Wiktionary first, IDS second (to confirm forms and fill gaps), Spanish Wiktionary for Spanish glosses.
 - Sentences and conversations: sourced where possible, AI generated and marked otherwise.
 - Build and static site: the JSON build, the drills, GitHub Pages deploy.
+  The GitHub Pages deploy, with CI and the repo going public, is spun off as [`04_publish_github`](../04_publish_github/00_start.md).
 - Template cleanup: remove the Render config, the LLM extras and the Google login; keep the FastAPI webapp (Q8).
   Spun off as [`01_template_cleanup`](../01_template_cleanup/00_start.md).
 
