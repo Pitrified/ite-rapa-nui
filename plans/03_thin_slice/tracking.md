@@ -34,7 +34,7 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 2 - to_standard and is_standard, wired into lemma and sentence text (19999b9); all IDS forms pass except four loans; 180 tests green.
 - 2026-12-14 : phase 3 reviewed: concept lookup in lang-tools' store works read only (house, water, fish, eat, four, hello, goodbye, thanks, good, you all found); the store keeps no ILI, so reused ids carry source_key null; definitions stay empty in the slice.
 - 2026-12-14 : phase 3 seed proposal by a research subagent (5 requests, 10 s spacing): a 4-turn conversation, 20 lemmas, 23 senses, 59 glosses, 20 doubts; main agent spot-checked the attestations (translation tables, IDS forms); four doubts raised as Q7-Q10, phase 3 waits on them.
-- 2026-12-14 : Q7-Q10 answered (keep māuru-uru, confirmed by speakers on the island; POS on lemma; space for reduplication; accept the rest); phase 3 - seed rows written to data/, all accepted, data-check green.
+- 2026-12-14 : Q7-Q10 answered (keep māuru-uru, confirmed by Rapa Nui speakers; POS on lemma; space for reduplication; accept the rest); phase 3 - seed rows written to data/, all accepted, data-check green.
 - 2026-12-14 : phase 4 - build and page committed (9a4d49c); waits on the user's check of the page in a browser.
 - 2026-12-14 : the user checked the page and approved it; phase 4 closed, folder done.
 - 2026-12-14 : follow-up asked by the user after the page check: a card opened from a conversation word gets a "Back to the conversation" link, and the browser back button and Escape return there too (history entry per opened card); tested by a headless-Chrome click-through on a scratch copy.

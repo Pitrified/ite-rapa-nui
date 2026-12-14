@@ -97,7 +97,8 @@ Raised by the seed proposal of phase 3 ([`03.1_seed_proposal.md`](03.1_seed_prop
   - b. Drop the thanks: turn 3 becomes `Riva riva.` ("Fine.").
   - c. Hold phase 3 to read Kieviet 2017 (open access, CC BY 4.0) first, adding it as a source.
   - Recommended: a, because the word is the one learners will hear and the conversation is already marked AI generated; c is the right follow-up in the seed-vocabulary folder.
-  - ANS: a, keep it; the user, on Rapa Nui, had speakers confirm the word; the lemma's `ref` records that confirmation.
+  - ANS: a, keep it; Rapa Nui speakers confirmed the word to the user; the lemma's `ref` records that confirmation.
+    Note: reworded by `04_publish_github/00_start.md` Q3 before the repo went public, to leave out where the user was; the decision is unchanged.
 - Q8: part of speech sits on the lemma (lang-tools' shape: one lemma per text), so `hā` (four / breathe) and `rima` (five / hand) carry one label for two senses.
   - a. Keep lang-tools' shape: the label of the first sense; the gloss carries the meaning.
   - b. Move part of speech to the sense, diverging from lang-tools.

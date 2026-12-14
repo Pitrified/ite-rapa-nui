@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 1 - Public cleanup
@@ -30,3 +30,10 @@ Context: [`00_start.md`](00_start.md) Q3, Q4, Q7.
 ## Done when
 
 - The greps find nothing unwanted; `make check` and `make data-check` pass; only `main` and `feat/04_publish_github` remain.
+
+## What the implementation found
+
+- The trip was also in `plans/03_thin_slice/tracking.md`'s log; reworded there too, the one edit to an append-only log, for privacy.
+- The `ref` is not in the built JSON, so `web/data/lexicon.json` did not change.
+- Branches deleted with `-d`: `feat/01_template_cleanup` (b73ba84), `feat/02_source_survey` (9c316b3), `feat/03_thin_slice` (0ee9279).
+- The final grep finds only generic text ("linguists who worked on the island", `/home/<user>` in the README).
