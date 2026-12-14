@@ -33,3 +33,4 @@ Append-only. Newest at the bottom.
 - 2026-12-14 : phase 4 reviewed: API reference links, docs targets and MkDocs text in the instructions added; Makefile DEPS target retargeted to fastapi-tools; SAMPLE_API_KEY stays (read by SampleParams).
 - 2026-12-14 : phase 4 - MkDocs, agent files, post-create readme and samples removed; README, copilot instructions and docs rewritten; Makefile dev target now fastapi-tools; meta/* ruff ignore dropped (7d3b4ea). make check, ruff format --check and pre-commit all green, 53 tests. Left: the ignored site/ build folder (delete blocked here).
 - 2026-12-14 : folder done; all four phases closed. Open elsewhere: roadmap Q9 (license), data/ is git-ignored (for the data-model folder), fastapi-tools optional OAuth (its own repo).
+- 2026-12-14 : after closing: added LICENSE (MIT) and LICENSE-DATA (CC BY-SA 4.0), roadmap Q9 (21666f6); un-ignored data/ so the language data can be tracked there.

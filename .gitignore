@@ -4,9 +4,8 @@ credential.py
 .env
 secrets/
 
-# data
+# local cache (data/ is tracked: it holds the language data)
 /cache/
-/data/
 *.csv
 *.json
 
