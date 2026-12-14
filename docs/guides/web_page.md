@@ -59,3 +59,10 @@ It lives in the browser only and may be lost; "Reset my progress" clears it.
 
 Rapa Nui text is marked `lang="rap"`.
 The font stack is `system-ui`, Noto Sans, then the platform defaults; check that the glottal stop `ʻ`, `ŋ` and the macron vowels render on a new device.
+
+## Tests
+
+`tests/web/test_page.py` serves `web/` on a free local port and drives the page in headless Chromium through Playwright, as part of `make check`.
+It covers loading a card, flipping it, and every way back from a card opened in the conversation.
+Playwright is pinned in the `test` dependency group, and its browser build comes from the shared cache in `~/.cache/ms-playwright`.
+After changing the pin, run `uv run playwright install chromium` to fetch the build the new version needs.
