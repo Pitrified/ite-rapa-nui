@@ -288,6 +288,35 @@
    ]
   },
   {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "refugee",
+     "others": [
+      "fugitive"
+     ]
+    },
+    "es": {
+     "lead": "refugiado",
+     "others": [
+      "fugitivo"
+     ]
+    }
+   },
+   "id": "0a484a98075f66ab",
+   "ipa": "/ˈɾa.ŋa/",
+   "lemma_id": "771b008e6475b81a",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "raŋa",
+   "topics": [
+    "people"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -388,6 +417,54 @@
    "cefr_level": "B1",
    "glosses": {
     "en": {
+     "lead": "healthy",
+     "others": []
+    },
+    "es": {
+     "lead": "sano",
+     "others": []
+    }
+   },
+   "id": "0cf32a495b0e9654",
+   "ipa": null,
+   "lemma_id": "e07e4793a93d00b2",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ora",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "die",
+     "others": []
+    },
+    "es": {
+     "lead": "morir",
+     "others": []
+    }
+   },
+   "id": "0d5d67a85ed4382c",
+   "ipa": null,
+   "lemma_id": "cb2ecdae38fcc254",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mate",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
      "lead": "notice",
      "others": []
     },
@@ -408,6 +485,34 @@
    "topics": [
     "communication"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "stay",
+     "others": [
+      "remain"
+     ]
+    },
+    "es": {
+     "lead": "quedarse",
+     "others": [
+      "permanecer"
+     ]
+    }
+   },
+   "id": "0da5414779a8df5f",
+   "ipa": null,
+   "lemma_id": "c79b65fcfa9fe155",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "noho",
+   "topics": []
   },
   {
    "cefr_level": "A1",
@@ -436,6 +541,32 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "demolish",
+     "others": []
+    },
+    "es": {
+     "lead": "demoler",
+     "others": [
+      "derribar"
+     ]
+    }
+   },
+   "id": "0f8e125c21099156",
+   "ipa": null,
+   "lemma_id": "f55fd38ed827da9b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hiŋa",
+   "topics": []
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -460,6 +591,30 @@
    "topics": [
     "people"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "dirty",
+     "others": []
+    },
+    "es": {
+     "lead": "sucio",
+     "others": []
+    }
+   },
+   "id": "10cc675cf81c21a6",
+   "ipa": "/ˌi.ŋo.ˈi.ŋo/",
+   "lemma_id": "622939776c1053c5",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "iŋoiŋo",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -591,6 +746,30 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "kiss",
+     "others": []
+    },
+    "es": {
+     "lead": "besar",
+     "others": []
+    }
+   },
+   "id": "1557d14271064cb3",
+   "ipa": null,
+   "lemma_id": "15451a7335c856ef",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hoŋi",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "pull",
      "others": []
     },
@@ -611,6 +790,32 @@
    "text": "haro",
    "topics": [
     "movement"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "rib",
+     "others": []
+    },
+    "es": {
+     "lead": "costilla",
+     "others": []
+    }
+   },
+   "id": "181b1e8655e41135",
+   "ipa": null,
+   "lemma_id": "3c189e5c3c9eb952",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kavakava",
+   "topics": [
+    "body"
    ]
   },
   {
@@ -796,6 +1001,33 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "chew",
+     "others": []
+    },
+    "es": {
+     "lead": "masticar",
+     "others": [
+      "mascar"
+     ]
+    }
+   },
+   "id": "1cfdda088e392f00",
+   "ipa": null,
+   "lemma_id": "e8745a7cb1ca6684",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "mama",
+   "topics": [
+    "food"
+   ]
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -870,6 +1102,34 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "laugh",
+     "others": []
+    },
+    "es": {
+     "lead": "reír",
+     "others": [
+      "reírse"
+     ]
+    }
+   },
+   "id": "22adee28a96b29a7",
+   "ipa": null,
+   "lemma_id": "28615b734ffb9d20",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kata",
+   "topics": [
+    "body"
+   ]
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -896,6 +1156,32 @@
    "text": "ahu",
    "topics": [
     "culture"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "swim",
+     "others": []
+    },
+    "es": {
+     "lead": "nadar",
+     "others": []
+    }
+   },
+   "id": "231f7a8c9171df38",
+   "ipa": "/ˈka.u/",
+   "lemma_id": "a9cca6b086224c73",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kau",
+   "topics": [
+    "movement"
    ]
   },
   {
@@ -971,6 +1257,33 @@
    ],
    "text": "mataʻu",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "mist",
+     "others": []
+    },
+    "es": {
+     "lead": "neblina",
+     "others": [
+      "bruma"
+     ]
+    }
+   },
+   "id": "26da83344b02b7e5",
+   "ipa": null,
+   "lemma_id": "1ae6628a39dcfe57",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ʻehu",
+   "topics": [
+    "nature"
+   ]
   },
   {
    "cefr_level": "B1",
@@ -1162,6 +1475,30 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "cut",
+     "others": []
+    },
+    "es": {
+     "lead": "cortar",
+     "others": []
+    }
+   },
+   "id": "2b227d080bcb3aae",
+   "ipa": null,
+   "lemma_id": "b7df1177bc4da514",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tarai",
+   "topics": []
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -1235,6 +1572,57 @@
    "text": "haʻiŋa",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "dive",
+     "others": []
+    },
+    "es": {
+     "lead": "zambullirse",
+     "others": []
+    }
+   },
+   "id": "2c7d70e432a61fe9",
+   "ipa": null,
+   "lemma_id": "c1e76639d480f08a",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ruku",
+   "topics": [
+    "movement"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "sacred",
+     "others": []
+    },
+    "es": {
+     "lead": "sagrado",
+     "others": []
+    }
+   },
+   "id": "2d1e608da9e760ad",
+   "ipa": "/ˈmo.ʔa/",
+   "lemma_id": "6bfd4c316fff8726",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "moʻa",
+   "topics": [
+    "culture"
    ]
   },
   {
@@ -1422,6 +1810,31 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "go diving",
+     "others": []
+    },
+    "es": {
+     "lead": "bucear",
+     "others": []
+    }
+   },
+   "id": "36c61a0c8c42d027",
+   "ipa": null,
+   "lemma_id": "e7eb2a5806bf2619",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rukuruku",
+   "topics": [
+    "movement"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1502,6 +1915,32 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "fly",
+     "others": []
+    },
+    "es": {
+     "lead": "volar",
+     "others": []
+    }
+   },
+   "id": "37db88a7e11a662c",
+   "ipa": null,
+   "lemma_id": "a6eaf6805d7c41b3",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rere",
+   "topics": [
+    "movement"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "we two (you and I)",
      "others": []
     },
@@ -1520,6 +1959,32 @@
     "wiktionary-en"
    ],
    "text": "tāua",
+   "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "emaciated",
+     "others": []
+    },
+    "es": {
+     "lead": "demacrado",
+     "others": [
+      "esquelético"
+     ]
+    }
+   },
+   "id": "3a935c5fe471eece",
+   "ipa": null,
+   "lemma_id": "3c189e5c3c9eb952",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kavakava",
    "topics": []
   },
   {
@@ -1856,6 +2321,31 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "messenger",
+     "others": []
+    },
+    "es": {
+     "lead": "mensajero",
+     "others": []
+    }
+   },
+   "id": "4093c171fb5a2e33",
+   "ipa": "/ta.ˌŋa.ta ˈɾo.ŋo/",
+   "lemma_id": "86ee5ecfb2f359e3",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "taŋata roŋo",
+   "topics": [
+    "people"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -1879,6 +2369,32 @@
    "text": "manava",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "blow",
+     "others": []
+    },
+    "es": {
+     "lead": "soplar",
+     "others": []
+    }
+   },
+   "id": "41fb39fa1d019256",
+   "ipa": null,
+   "lemma_id": "d754fbb1fc3c6ff1",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "puhi",
+   "topics": [
+    "movement"
    ]
   },
   {
@@ -2140,6 +2656,58 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "dwell",
+     "others": [
+      "live"
+     ]
+    },
+    "es": {
+     "lead": "habitar",
+     "others": [
+      "vivir"
+     ]
+    }
+   },
+   "id": "48f506a1d435f29a",
+   "ipa": null,
+   "lemma_id": "c79b65fcfa9fe155",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "noho",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "live",
+     "others": []
+    },
+    "es": {
+     "lead": "vivir",
+     "others": []
+    }
+   },
+   "id": "49b3004e8142f268",
+   "ipa": null,
+   "lemma_id": "e07e4793a93d00b2",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ora",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2236,6 +2804,32 @@
     "wiktionary-en"
    ],
    "text": "atu",
+   "topics": []
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "sit",
+     "others": []
+    },
+    "es": {
+     "lead": "sentarse",
+     "others": [
+      "estar sentado"
+     ]
+    }
+   },
+   "id": "4c0a4c5233b13c8e",
+   "ipa": null,
+   "lemma_id": "c79b65fcfa9fe155",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "noho",
    "topics": []
   },
   {
@@ -2466,6 +3060,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "look",
+     "others": []
+    },
+    "es": {
+     "lead": "mirar",
+     "others": []
+    }
+   },
+   "id": "5146a582ccf31b59",
+   "ipa": "/ˈu.ʔi/",
+   "lemma_id": "3bef138f8f03e6ee",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "uʻi",
+   "topics": [
+    "senses"
+   ]
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -2563,6 +3183,36 @@
    "text": "heke",
    "topics": [
     "animals"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "recite",
+     "others": [
+      "chant",
+      "declaim"
+     ]
+    },
+    "es": {
+     "lead": "recitar",
+     "others": [
+      "cantar"
+     ]
+    }
+   },
+   "id": "53b1eafbe4a401b6",
+   "ipa": "/ˌɾo.ŋo.ˈɾo.ŋo/",
+   "lemma_id": "48dc3c98a95a3b8a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "roŋoroŋo",
+   "topics": [
+    "communication"
    ]
   },
   {
@@ -2668,6 +3318,59 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "arrive",
+     "others": []
+    },
+    "es": {
+     "lead": "llegar",
+     "others": []
+    }
+   },
+   "id": "5649e26e55b91564",
+   "ipa": null,
+   "lemma_id": "62c2087a1c1a1de9",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tuʻu",
+   "topics": [
+    "movement"
+   ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "spongy",
+     "others": [
+      "loose"
+     ]
+    },
+    "es": {
+     "lead": "esponjoso",
+     "others": [
+      "suelto"
+     ]
+    }
+   },
+   "id": "566ed8c7a5182cf6",
+   "ipa": null,
+   "lemma_id": "035b9eebf8097965",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rumaruma",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -2976,6 +3679,29 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "narrow",
+     "others": []
+    },
+    "es": {
+     "lead": "estrecho",
+     "others": []
+    }
+   },
+   "id": "61642556b70bc4c5",
+   "ipa": null,
+   "lemma_id": "7795d15fe3cad5d6",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "vakavaka",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -3105,6 +3831,32 @@
    "text": "oho",
    "topics": [
     "movement"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "respect",
+     "others": []
+    },
+    "es": {
+     "lead": "respetar",
+     "others": []
+    }
+   },
+   "id": "643ddcceecbdc2b8",
+   "ipa": "/ˈmo.ʔa/",
+   "lemma_id": "6bfd4c316fff8726",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "moʻa",
+   "topics": [
+    "society"
    ]
   },
   {
@@ -3269,6 +4021,30 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "black",
+     "others": []
+    },
+    "es": {
+     "lead": "negro",
+     "others": []
+    }
+   },
+   "id": "68cc245debc55931",
+   "ipa": null,
+   "lemma_id": "09794b12e7e1b00d",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kere kere",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "tired",
      "others": []
     },
@@ -3288,6 +4064,33 @@
    ],
    "text": "rohirohi",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "flute",
+     "others": []
+    },
+    "es": {
+     "lead": "flauta",
+     "others": []
+    }
+   },
+   "id": "69b8943a9e190678",
+   "ipa": null,
+   "lemma_id": "d754fbb1fc3c6ff1",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "puhi",
+   "topics": [
+    "music",
+    "objects"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -3549,6 +4352,31 @@
    "topics": []
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "ally",
+     "others": []
+    },
+    "es": {
+     "lead": "aliado",
+     "others": []
+    }
+   },
+   "id": "714a407b503bfcfc",
+   "ipa": null,
+   "lemma_id": "07bbf51a22aee679",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ŋaruhoa",
+   "topics": [
+    "people"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -3573,6 +4401,54 @@
    "topics": [
     "events"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "yellow",
+     "others": []
+    },
+    "es": {
+     "lead": "amarillo",
+     "others": []
+    }
+   },
+   "id": "72a4b45528a69be0",
+   "ipa": null,
+   "lemma_id": "7c85b7d2c30f252d",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "toua mamari",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "kill",
+     "others": []
+    },
+    "es": {
+     "lead": "matar",
+     "others": []
+    }
+   },
+   "id": "739ff8e305b512a1",
+   "ipa": null,
+   "lemma_id": "aa55033bfd0a5d72",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tiŋaʻi",
+   "topics": []
   },
   {
    "cefr_level": "A1",
@@ -3622,6 +4498,29 @@
     "wiktionary-en"
    ],
    "text": "nei",
+   "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "sew",
+     "others": []
+    },
+    "es": {
+     "lead": "coser",
+     "others": []
+    }
+   },
+   "id": "750f0a5c407d22a7",
+   "ipa": null,
+   "lemma_id": "911a3e81f4bba97f",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "tui",
    "topics": []
   },
   {
@@ -4002,6 +4901,60 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "fear",
+     "others": []
+    },
+    "es": {
+     "lead": "temer",
+     "others": [
+      "tener miedo"
+     ]
+    }
+   },
+   "id": "7c6fc250c20fc49e",
+   "ipa": null,
+   "lemma_id": "da42b3c469744925",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mataku",
+   "topics": [
+    "emotions"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "carry",
+     "others": []
+    },
+    "es": {
+     "lead": "llevar",
+     "others": [
+      "cargar"
+     ]
+    }
+   },
+   "id": "7fd2023cd400d393",
+   "ipa": null,
+   "lemma_id": "d298c269744d488b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maʻu",
+   "topics": []
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -4049,6 +5002,57 @@
     "wiktionary-es"
    ],
    "text": "hoi",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "hold",
+     "others": []
+    },
+    "es": {
+     "lead": "sostener",
+     "others": [
+      "agarrar"
+     ]
+    }
+   },
+   "id": "82f55643612b7aff",
+   "ipa": null,
+   "lemma_id": "d298c269744d488b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maʻu",
+   "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "earwig",
+     "others": []
+    },
+    "es": {
+     "lead": "tijereta",
+     "others": []
+    }
+   },
+   "id": "8415fe413b0bfb32",
+   "ipa": null,
+   "lemma_id": "9fec00e4e1b8ddda",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ŋarara",
    "topics": [
     "animals"
    ]
@@ -4106,6 +5110,34 @@
    "text": "kiri",
    "topics": [
     "materials"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "lie down",
+     "others": []
+    },
+    "es": {
+     "lead": "acostarse",
+     "others": [
+      "tumbarse"
+     ]
+    }
+   },
+   "id": "85519f6b81f43a1c",
+   "ipa": null,
+   "lemma_id": "a9be22982ee7a3b3",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "moe",
+   "topics": [
+    "movement"
    ]
   },
   {
@@ -4474,6 +5506,31 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "float",
+     "others": []
+    },
+    "es": {
+     "lead": "flotar",
+     "others": []
+    }
+   },
+   "id": "8f3f0593a8b81af6",
+   "ipa": "/ˈɾa.ŋa/",
+   "lemma_id": "771b008e6475b81a",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "raŋa",
+   "topics": [
+    "movement"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -4553,6 +5610,80 @@
    ]
   },
   {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "drink",
+     "others": []
+    },
+    "es": {
+     "lead": "beber",
+     "others": []
+    }
+   },
+   "id": "91da89f3ef275c52",
+   "ipa": null,
+   "lemma_id": "36d76cb82e083564",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "unu",
+   "topics": [
+    "food"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "burn",
+     "others": []
+    },
+    "es": {
+     "lead": "quemar",
+     "others": []
+    }
+   },
+   "id": "92da12697f316298",
+   "ipa": null,
+   "lemma_id": "ccd925e04a8ebde3",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tutu",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "green",
+     "others": []
+    },
+    "es": {
+     "lead": "verde",
+     "others": []
+    }
+   },
+   "id": "937c2bb70558500e",
+   "ipa": null,
+   "lemma_id": "504f77e009decd4f",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rito mata",
+   "topics": []
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -4575,6 +5706,32 @@
    "text": "moroki",
    "topics": [
     "animals"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "sleep",
+     "others": []
+    },
+    "es": {
+     "lead": "dormir",
+     "others": []
+    }
+   },
+   "id": "93ed86f365140cd3",
+   "ipa": null,
+   "lemma_id": "a9be22982ee7a3b3",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "moe",
+   "topics": [
+    "body"
    ]
   },
   {
@@ -4679,6 +5836,32 @@
    "text": "raro",
    "topics": [
     "places"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "enter",
+     "others": []
+    },
+    "es": {
+     "lead": "entrar",
+     "others": []
+    }
+   },
+   "id": "97da3efbe1e8c4ff",
+   "ipa": "/ˈu.ɾu/",
+   "lemma_id": "be13e50271217c6f",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "uru",
+   "topics": [
+    "movement"
    ]
   },
   {
@@ -5102,6 +6285,34 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "idea",
+     "others": []
+    },
+    "es": {
+     "lead": "idea",
+     "others": [
+      "noción"
+     ]
+    }
+   },
+   "id": "a60ee6b637c73ccd",
+   "ipa": null,
+   "lemma_id": "67de56d7959182ef",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "manaʻu",
+   "topics": [
+    "thinking"
+   ]
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -5257,6 +6468,33 @@
    ]
   },
   {
+   "cefr_level": "C2",
+   "glosses": {
+    "en": {
+     "lead": "rongorongo",
+     "others": [
+      "rongorongo script"
+     ]
+    },
+    "es": {
+     "lead": "rongorongo",
+     "others": []
+    }
+   },
+   "id": "ac12a6de74c822fa",
+   "ipa": "/ˌɾo.ŋo.ˈɾo.ŋo/",
+   "lemma_id": "48dc3c98a95a3b8a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "roŋoroŋo",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -5281,6 +6519,57 @@
    "topics": [
     "nature"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "see",
+     "others": []
+    },
+    "es": {
+     "lead": "ver",
+     "others": []
+    }
+   },
+   "id": "ac3feb6a170e96e3",
+   "ipa": "/ˈu.ʔi/",
+   "lemma_id": "3bef138f8f03e6ee",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "uʻi",
+   "topics": [
+    "senses"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "encircle",
+     "others": []
+    },
+    "es": {
+     "lead": "rodear",
+     "others": [
+      "cercar"
+     ]
+    }
+   },
+   "id": "acfa18f726f793ff",
+   "ipa": "/ˈpaː/",
+   "lemma_id": "8bab4642d9a2f620",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pā",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -5333,6 +6622,32 @@
    "text": "pukao",
    "topics": [
     "culture"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "key",
+     "others": []
+    },
+    "es": {
+     "lead": "llave",
+     "others": []
+    }
+   },
+   "id": "b1b01072000aa339",
+   "ipa": null,
+   "lemma_id": "e682b623a5730621",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "taviri",
+   "topics": [
+    "objects"
    ]
   },
   {
@@ -5437,6 +6752,32 @@
    "topics": [
     "animals"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "stand",
+     "others": []
+    },
+    "es": {
+     "lead": "estar de pie",
+     "others": [
+      "ponerse de pie"
+     ]
+    }
+   },
+   "id": "b5af89cdd5a25d52",
+   "ipa": null,
+   "lemma_id": "62c2087a1c1a1de9",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tuʻu",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -5621,6 +6962,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "smile",
+     "others": []
+    },
+    "es": {
+     "lead": "sonreír",
+     "others": []
+    }
+   },
+   "id": "bb64d5944cffd926",
+   "ipa": null,
+   "lemma_id": "28615b734ffb9d20",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kata",
+   "topics": [
+    "body"
+   ]
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -5644,6 +7011,32 @@
    ],
    "text": "hero hero",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "remember",
+     "others": []
+    },
+    "es": {
+     "lead": "recordar",
+     "others": []
+    }
+   },
+   "id": "bbfd1bd4d1638fb1",
+   "ipa": null,
+   "lemma_id": "67de56d7959182ef",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "manaʻu",
+   "topics": [
+    "thinking"
+   ]
   },
   {
    "cefr_level": "B1",
@@ -5934,6 +7327,32 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "count",
+     "others": []
+    },
+    "es": {
+     "lead": "contar",
+     "others": []
+    }
+   },
+   "id": "c5d21baa86ca6287",
+   "ipa": null,
+   "lemma_id": "1706dd6991e37fb2",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tataku",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "on the left",
      "others": []
     },
@@ -6168,6 +7587,29 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "dig",
+     "others": []
+    },
+    "es": {
+     "lead": "cavar",
+     "others": []
+    }
+   },
+   "id": "cc1d072f7fd0ada1",
+   "ipa": "/kɐ.ro/",
+   "lemma_id": "c79b6b01b2cb9907",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "karo",
+   "topics": []
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -6190,6 +7632,34 @@
    "text": "Rapa Nui",
    "topics": [
     "culture"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "jump",
+     "others": [
+      "leap"
+     ]
+    },
+    "es": {
+     "lead": "saltar",
+     "others": []
+    }
+   },
+   "id": "cd98d12a433860d4",
+   "ipa": null,
+   "lemma_id": "a6eaf6805d7c41b3",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rere",
+   "topics": [
+    "movement"
    ]
   },
   {
@@ -6297,6 +7767,32 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "red",
+     "others": [
+      "crimson"
+     ]
+    },
+    "es": {
+     "lead": "rojo",
+     "others": []
+    }
+   },
+   "id": "ce85a5de8fedb520",
+   "ipa": null,
+   "lemma_id": "e0d92d9f0f61090a",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mea mea",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -6319,6 +7815,56 @@
    "text": "ikuvera",
    "topics": [
     "materials"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "white",
+     "others": []
+    },
+    "es": {
+     "lead": "blanco",
+     "others": []
+    }
+   },
+   "id": "cf80c4ff019039c0",
+   "ipa": null,
+   "lemma_id": "ab57432bc06097a6",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tea tea",
+   "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "carve",
+     "others": []
+    },
+    "es": {
+     "lead": "tallar",
+     "others": []
+    }
+   },
+   "id": "cf985bdc4453954d",
+   "ipa": null,
+   "lemma_id": "b7df1177bc4da514",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tarai",
+   "topics": [
+    "art"
    ]
   },
   {
@@ -6405,6 +7951,33 @@
    "cefr_level": "A1",
    "glosses": {
     "en": {
+     "lead": "say",
+     "others": []
+    },
+    "es": {
+     "lead": "decir",
+     "others": []
+    }
+   },
+   "id": "d2920c2d1a930e34",
+   "ipa": null,
+   "lemma_id": "0c0620ca9845778b",
+   "origin": "sourced",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en",
+    "wiktionary-es"
+   ],
+   "text": "kī",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
      "lead": "thank you",
      "others": [
       "thanks"
@@ -6451,6 +8024,32 @@
    "text": "rau",
    "topics": [
     "plants"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "come",
+     "others": []
+    },
+    "es": {
+     "lead": "venir",
+     "others": []
+    }
+   },
+   "id": "d34380b045ea70d6",
+   "ipa": null,
+   "lemma_id": "62c2087a1c1a1de9",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tuʻu",
+   "topics": [
+    "movement"
    ]
   },
   {
@@ -6504,6 +8103,33 @@
    "topics": [
     "people"
    ]
+  },
+  {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "haul away",
+     "others": [
+      "extract as much as possible"
+     ]
+    },
+    "es": {
+     "lead": "llevarse todo",
+     "others": [
+      "sacar todo lo posible"
+     ]
+    }
+   },
+   "id": "d5b744471beb2a4d",
+   "ipa": "/ˈti.ŋo/",
+   "lemma_id": "1bd22395a5996954",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "tiŋo",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -6585,6 +8211,30 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "dead",
+     "others": []
+    },
+    "es": {
+     "lead": "muerto",
+     "others": []
+    }
+   },
+   "id": "d9c985be6502e6bd",
+   "ipa": null,
+   "lemma_id": "cb2ecdae38fcc254",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mate",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "fingernail",
      "others": [
       "nail"
@@ -6636,6 +8286,29 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "kindle",
+     "others": []
+    },
+    "es": {
+     "lead": "encender",
+     "others": []
+    }
+   },
+   "id": "dba2255ac3758219",
+   "ipa": "/ˈkaː/",
+   "lemma_id": "bdff34d853ab28c9",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "kā",
+   "topics": []
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -6684,6 +8357,34 @@
    ],
    "text": "era",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "turn",
+     "others": []
+    },
+    "es": {
+     "lead": "girar",
+     "others": [
+      "dar vuelta"
+     ]
+    }
+   },
+   "id": "dd44a9fa3e623519",
+   "ipa": null,
+   "lemma_id": "e682b623a5730621",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "taviri",
+   "topics": [
+    "movement"
+   ]
   },
   {
    "cefr_level": "B2",
@@ -6770,6 +8471,30 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "cut",
+     "others": []
+    },
+    "es": {
+     "lead": "cortar",
+     "others": []
+    }
+   },
+   "id": "defc1e01f6e28820",
+   "ipa": null,
+   "lemma_id": "f4fc89f80777d83f",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "vahi",
+   "topics": []
+  },
+  {
    "cefr_level": "B2",
    "glosses": {
     "en": {
@@ -6800,6 +8525,32 @@
    "cefr_level": "B1",
    "glosses": {
     "en": {
+     "lead": "think",
+     "others": []
+    },
+    "es": {
+     "lead": "pensar",
+     "others": []
+    }
+   },
+   "id": "e03906cc74e42ada",
+   "ipa": null,
+   "lemma_id": "67de56d7959182ef",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "manaʻu",
+   "topics": [
+    "thinking"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
      "lead": "time",
      "others": [
       "period"
@@ -6823,6 +8574,33 @@
    "text": "taʻu",
    "topics": [
     "time"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "boundary",
+     "others": []
+    },
+    "es": {
+     "lead": "límite",
+     "others": [
+      "frontera"
+     ]
+    }
+   },
+   "id": "e170a0e55e6af56e",
+   "ipa": null,
+   "lemma_id": "b720e4d3dc1a3194",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "titahaŋa",
+   "topics": [
+    "places"
    ]
   },
   {
@@ -6956,6 +8734,114 @@
    ],
    "text": "nui nui",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "afraid",
+     "others": []
+    },
+    "es": {
+     "lead": "asustado",
+     "others": []
+    }
+   },
+   "id": "e3a911e2567d896a",
+   "ipa": null,
+   "lemma_id": "da42b3c469744925",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "mataku",
+   "topics": [
+    "emotions"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "fall",
+     "others": []
+    },
+    "es": {
+     "lead": "caer",
+     "others": [
+      "caerse"
+     ]
+    }
+   },
+   "id": "e4ee707cd481049b",
+   "ipa": null,
+   "lemma_id": "f55fd38ed827da9b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hiŋa",
+   "topics": [
+    "movement"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "watch",
+     "others": []
+    },
+    "es": {
+     "lead": "observar",
+     "others": [
+      "vigilar"
+     ]
+    }
+   },
+   "id": "e54dcb30ec6b5531",
+   "ipa": "/ˈu.ʔi/",
+   "lemma_id": "3bef138f8f03e6ee",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "uʻi",
+   "topics": [
+    "senses"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "smell",
+     "others": []
+    },
+    "es": {
+     "lead": "oler",
+     "others": []
+    }
+   },
+   "id": "e5f3e23f4e73877c",
+   "ipa": null,
+   "lemma_id": "15451a7335c856ef",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "hoŋi",
+   "topics": [
+    "senses"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -7230,6 +9116,32 @@
    "cefr_level": "B2",
    "glosses": {
     "en": {
+     "lead": "tattoo",
+     "others": []
+    },
+    "es": {
+     "lead": "tatuar",
+     "others": []
+    }
+   },
+   "id": "ede70d34574855fb",
+   "ipa": "/ˈtaː/",
+   "lemma_id": "a9603e19f41e2fa5",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tā",
+   "topics": [
+    "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
      "lead": "harpoon",
      "others": []
     },
@@ -7484,6 +9396,31 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "frigatebird",
+     "others": []
+    },
+    "es": {
+     "lead": "fragata",
+     "others": []
+    }
+   },
+   "id": "f4164d9854ad63a7",
+   "ipa": null,
+   "lemma_id": "22453c536a59567d",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "taha",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -7591,6 +9528,31 @@
    "cefr_level": "B1",
    "glosses": {
     "en": {
+     "lead": "scratch",
+     "others": []
+    },
+    "es": {
+     "lead": "rascar",
+     "others": []
+    }
+   },
+   "id": "f87dd82bd575d656",
+   "ipa": null,
+   "lemma_id": "81fe055d37fe838e",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "raku",
+   "topics": [
+    "senses"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
      "lead": "tide",
      "others": []
     },
@@ -7638,6 +9600,32 @@
    "topics": []
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "take",
+     "others": []
+    },
+    "es": {
+     "lead": "tomar",
+     "others": [
+      "coger"
+     ]
+    }
+   },
+   "id": "fab9bf3dc44f48a8",
+   "ipa": null,
+   "lemma_id": "d298c269744d488b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "maʻu",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -7661,6 +9649,32 @@
    ],
    "text": "ʻehu ʻehu",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "whistle",
+     "others": []
+    },
+    "es": {
+     "lead": "silbar",
+     "others": []
+    }
+   },
+   "id": "fadd952e77c5380d",
+   "ipa": null,
+   "lemma_id": "d754fbb1fc3c6ff1",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "puhi",
+   "topics": [
+    "senses"
+   ]
   },
   {
    "cefr_level": "C2",
@@ -7788,6 +9802,34 @@
    ],
    "text": "nei",
    "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "flow",
+     "others": []
+    },
+    "es": {
+     "lead": "fluir",
+     "others": [
+      "correr"
+     ]
+    }
+   },
+   "id": "fdee99ef1355510e",
+   "ipa": null,
+   "lemma_id": "15327a4723672055",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "tehe",
+   "topics": [
+    "movement"
+   ]
   },
   {
    "cefr_level": "B1",

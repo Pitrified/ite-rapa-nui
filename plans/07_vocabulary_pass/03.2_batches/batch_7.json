@@ -1,0 +1,853 @@
+{
+ "batch": "07_vocabulary_pass/batch_7",
+ "model": "claude-sonnet-5-5",
+ "rows": {
+  "concepts": [
+   {
+    "id": "c__frigate-bird__cefe5cd863d4",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "animals"
+    ]
+   },
+   {
+    "id": "c__messenger__2407bd435cd2",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__boundary-noun-location__5b250eaeb0d4",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "places"
+    ]
+   },
+   {
+    "id": "c__rise-celestial-bodies__6d96e481c48b",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "movement"
+    ]
+   },
+   {
+    "id": "c__earwig__2aaf1c05d210",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "animals"
+    ]
+   },
+   {
+    "id": "c__ally-noun-person__e5a55c3f35ea",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "people"
+    ]
+   },
+   {
+    "id": "c__bulrush__11e1a961c130",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "topics": [
+     "plants"
+    ]
+   },
+   {
+    "id": "c__mist-noun-phenomenon__2aff4b3a514f",
+    "source_key": null,
+    "concepticon_id": null,
+    "definitions": {},
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "lang-tools concept id reused verbatim",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "nature"
+    ]
+   }
+  ],
+  "lemmas": [
+   {
+    "id": "22453c536a59567d",
+    "text": "taha",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taha'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "86ee5ecfb2f359e3",
+    "text": "taŋata roŋo",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": "/ta.ˌŋa.ta ˈɾo.ŋo/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "b720e4d3dc1a3194",
+    "text": "titahaŋa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "titahanga",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'titahanga'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "794ed8d506f172a9",
+    "text": "tuuai",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "tuai",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en",
+     "ids"
+    ],
+    "ref": "English Wiktionary 'tuuai'; IDS 238-14-150-1",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "f1300206d5a6568a",
+    "text": "tō",
+    "language": "rap",
+    "part_of_speech": "verb",
+    "ipa": "/ˈtoː/",
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tō'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "7795d15fe3cad5d6",
+    "text": "vakavaka",
+    "language": "rap",
+    "part_of_speech": "adjective",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vakavaka'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9fec00e4e1b8ddda",
+    "text": "ŋarara",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋarara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "07bbf51a22aee679",
+    "text": "ŋaruhoa",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaruhoa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "0d4a6164a1fa8402",
+    "text": "ŋaʻatu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ŋaꞌatu",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaꞌatu'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "1ae6628a39dcfe57",
+    "text": "ʻehu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "ipa": null,
+    "variants": [
+     {
+      "form": "ꞌehu",
+      "source": "wiktionary-en"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌehu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   }
+  ],
+  "senses": [
+   {
+    "id": "f4164d9854ad63a7",
+    "lemma_id": "22453c536a59567d",
+    "concept_id": "c__frigate-bird__cefe5cd863d4",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taha'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "4093c171fb5a2e33",
+    "lemma_id": "86ee5ecfb2f359e3",
+    "concept_id": "c__messenger__2407bd435cd2",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "e170a0e55e6af56e",
+    "lemma_id": "b720e4d3dc1a3194",
+    "concept_id": "c__boundary-noun-location__5b250eaeb0d4",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'titahanga'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "1b9f528b6340a179",
+    "lemma_id": "794ed8d506f172a9",
+    "concept_id": "c__old-specific-age__d23be8323c9e",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tuuai'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "543ae582b40d332f",
+    "lemma_id": "f1300206d5a6568a",
+    "concept_id": "c__rise-celestial-bodies__6d96e481c48b",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tō'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "61642556b70bc4c5",
+    "lemma_id": "7795d15fe3cad5d6",
+    "concept_id": "c__narrow-wide__e730a8040e81",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'vakavaka'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "A2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "8415fe413b0bfb32",
+    "lemma_id": "9fec00e4e1b8ddda",
+    "concept_id": "c__earwig__2aaf1c05d210",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋarara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "714a407b503bfcfc",
+    "lemma_id": "07bbf51a22aee679",
+    "concept_id": "c__ally-noun-person__e5a55c3f35ea",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaruhoa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B1",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "19bc1cac32f7a354",
+    "lemma_id": "0d4a6164a1fa8402",
+    "concept_id": "c__bulrush__11e1a961c130",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaꞌatu'",
+    "model": null,
+    "batch": null,
+    "status": "proposed",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   },
+   {
+    "id": "26da83344b02b7e5",
+    "lemma_id": "1ae6628a39dcfe57",
+    "concept_id": "c__mist-noun-phenomenon__2aff4b3a514f",
+    "is_best": true,
+    "form_note": null,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌehu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "cefr_level": "B2",
+    "cefr_is_estimated": true
+   }
+  ],
+  "glosses": [
+   {
+    "id": "272e6f5c5266d8b5",
+    "concept_id": "c__frigate-bird__cefe5cd863d4",
+    "language": "en",
+    "text": "frigatebird",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taha'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "117616a05ba031ab",
+    "concept_id": "c__frigate-bird__cefe5cd863d4",
+    "language": "es",
+    "text": "fragata",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "d1afe028f4114d51",
+    "concept_id": "c__messenger__2407bd435cd2",
+    "language": "en",
+    "text": "messenger",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'taŋata roŋo'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "35eb2767a1622e14",
+    "concept_id": "c__messenger__2407bd435cd2",
+    "language": "es",
+    "text": "mensajero",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "02158ebcf423af62",
+    "concept_id": "c__boundary-noun-location__5b250eaeb0d4",
+    "language": "en",
+    "text": "boundary",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'titahanga'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ac47b54625dded31",
+    "concept_id": "c__boundary-noun-location__5b250eaeb0d4",
+    "language": "es",
+    "text": "límite",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "39c29b38fa04847e",
+    "concept_id": "c__boundary-noun-location__5b250eaeb0d4",
+    "language": "es",
+    "text": "frontera",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "04048b06c4536e3d",
+    "concept_id": "c__rise-celestial-bodies__6d96e481c48b",
+    "language": "en",
+    "text": "rise",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'tō'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "f28bb57e38e8ff17",
+    "concept_id": "c__rise-celestial-bodies__6d96e481c48b",
+    "language": "es",
+    "text": "salir",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "proposed"
+   },
+   {
+    "id": "10bd4afec919b715",
+    "concept_id": "c__earwig__2aaf1c05d210",
+    "language": "en",
+    "text": "earwig",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋarara'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "4ccc93f66fd253a4",
+    "concept_id": "c__earwig__2aaf1c05d210",
+    "language": "es",
+    "text": "tijereta",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "ceae756bb160cf22",
+    "concept_id": "c__ally-noun-person__e5a55c3f35ea",
+    "language": "en",
+    "text": "ally",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaruhoa'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "6c7672cc7cb9c99f",
+    "concept_id": "c__ally-noun-person__e5a55c3f35ea",
+    "language": "es",
+    "text": "aliado",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "4bcf4c9b69860fb3",
+    "concept_id": "c__bulrush__11e1a961c130",
+    "language": "en",
+    "text": "totora",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaꞌatu'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "de87360486d7fb71",
+    "concept_id": "c__bulrush__11e1a961c130",
+    "language": "en",
+    "text": "bulrush",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ŋaꞌatu'",
+    "model": null,
+    "batch": null,
+    "status": "proposed"
+   },
+   {
+    "id": "69043e1b2ed4dee1",
+    "concept_id": "c__bulrush__11e1a961c130",
+    "language": "es",
+    "text": "totora",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "proposed"
+   },
+   {
+    "id": "c10f8cb65003713e",
+    "concept_id": "c__bulrush__11e1a961c130",
+    "language": "es",
+    "text": "junco",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "proposed"
+   },
+   {
+    "id": "9e7a7dd62353ca44",
+    "concept_id": "c__mist-noun-phenomenon__2aff4b3a514f",
+    "language": "en",
+    "text": "mist",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "wiktionary-en"
+    ],
+    "ref": "English Wiktionary 'ꞌehu'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "011cb510643bd417",
+    "concept_id": "c__mist-noun-phenomenon__2aff4b3a514f",
+    "language": "es",
+    "text": "neblina",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   },
+   {
+    "id": "a6f8b3726fc973e9",
+    "concept_id": "c__mist-noun-phenomenon__2aff4b3a514f",
+    "language": "es",
+    "text": "bruma",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "ref": null,
+    "model": "claude-sonnet-5-5",
+    "batch": "07_vocabulary_pass/batch_7",
+    "status": "accepted"
+   }
+  ]
+ },
+ "notes": [
+  {
+   "candidate": "taha",
+   "status": "accepted",
+   "note": "Noun 'frigatebird'. Concept frigate-bird (lang-tools; fregatidae is the family). No IDS match. Wiktionary's taha page is mostly other languages; the Rapa Nui section is one line and cites no dictionary, so the entry rests on that line alone. Level B1: an island seabird, not a core animal."
+  },
+  {
+   "candidate": "taŋata roŋo",
+   "status": "accepted",
+   "note": "Multiword noun 'messenger', compound of taŋata 'man' and roŋo 'message' (Wiktionary etymology), plural ŋāŋata roŋo. Not to be confused with the existing lemma taŋata roŋoroŋo (rongorongo man). Concept messenger (people); level B2."
+  },
+  {
+   "candidate": "titahanga",
+   "status": "accepted",
+   "note": "Noun 'boundary'. Standard spelling titahaŋa (ng to ŋ); no IDS match (IDS 13-220 tahaŋa is a different word) and no etymology on Wiktionary (rfe). Concept boundary-noun-location (places) chosen over boundary-noun-shape (a line around an area) and limit-noun-attribute. Single-source entry; level B2."
+  },
+  {
+   "candidate": "tuuai",
+   "status": "proposed",
+   "note": "Adjective 'old'; synonym koroua (Wiktionary), whose concept old-specific-age is reused: sense only, no new concept, glosses stay as they are. Spelling disagrees: Wiktionary has tuuai, IDS 14-150 has tuai (Englert tuai with a circumflex, Fuentes tuái). IDS also says tuai is for inanimates, ruʔau for animates and korohuʔa for men, so it is not the word for an old person; check the spelling (tuai vs tuuai) and the use before accepting. Level A2."
+  },
+  {
+   "candidate": "tō",
+   "status": "proposed",
+   "note": "Wiktionary headers it Noun but defines it 'to rise' (intransitive, of the Sun), cited to Kieviet 2017 p. 29, so the lemma is a verb. Its etymology line is *to 'to set' and the Māori and Tongan cognates mean set, so rise vs set contradicts the proto-form; check Kieviet or Englert before accepting. Concept rise-celestial-bodies (movement). Macron kept as on Wiktionary; no IDS match."
+  },
+  {
+   "candidate": "vakavaka",
+   "status": "accepted",
+   "note": "Adjective 'narrow'; synonym rikiriki (Wiktionary). Possibly a reduplication of vaka 'canoe' (Wiktionary, unsure). Concept narrow-wide is already in the data (batch_6), so sense only, no new concept or glosses. Level A2."
+  },
+  {
+   "candidate": "ŋarara",
+   "status": "accepted",
+   "note": "Noun 'earwig', cited to the Diccionario etimológico rapanui-español (DERE, 'ngarara'); Wiktionary compares Māori ngārara (reptile, insect). IDS 3-816 lists Thomson ngarara among the forms of another insect meaning, not matched here. Concept earwig (animals); level B2."
+  },
+  {
+   "candidate": "ŋaruhoa",
+   "status": "accepted",
+   "note": "Noun 'ally', cited to DERE ('ngaruhoa'). Wiktionary lists ŋaru (surfing wave) and hoa (friend) as related terms, so it is a compound of the two. Concept ally-noun-person (people) rather than ally-noun-group (a friendly nation). Level B1."
+  },
+  {
+   "candidate": "ŋaꞌatu",
+   "status": "proposed",
+   "note": "Noun 'totora', cited to DERE ('nga'atu'), category Plants. lang-tools has no totora concept; bulrush (a Schoenoplectus, the plant totora is) is the closest, but reed-noun-plant, cattail and sedge are close too. Check which concept fits, or make a manual concept 'totora'. Glottal stop ꞌ made ʻ. No IDS match. Level B2."
+  },
+  {
+   "candidate": "ꞌehu",
+   "status": "accepted",
+   "note": "Noun 'mist'; the page lists a derived reduplication ꞌehu ꞌehu (not added). Glottal stop ꞌ made ʻ. IDS 1-213 puŋaʔehu contains the form but is another word, not used. Concept mist-noun-phenomenon (nature); level B2 (weather detail)."
+  }
+ ]
+}
