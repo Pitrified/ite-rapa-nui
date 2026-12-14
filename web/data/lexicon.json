@@ -132,6 +132,31 @@
    ]
   },
   {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "warrior",
+     "others": []
+    },
+    "es": {
+     "lead": "guerrero",
+     "others": []
+    }
+   },
+   "id": "04e229a035544e25",
+   "ipa": null,
+   "lemma_id": "48dfeac9ce8acdbe",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matatoa",
+   "topics": [
+    "people"
+   ]
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -154,6 +179,60 @@
    "text": "taʻu",
    "topics": [
     "time"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "grab",
+     "others": [
+      "catch"
+     ]
+    },
+    "es": {
+     "lead": "agarrar",
+     "others": [
+      "atrapar"
+     ]
+    }
+   },
+   "id": "07e89b201b87ec87",
+   "ipa": "/ʔa.ˈʔa.ɾu/",
+   "lemma_id": "2f52c03417da97a5",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻaʻaru",
+   "topics": []
+  },
+  {
+   "cefr_level": "C2",
+   "glosses": {
+    "en": {
+     "lead": "annals",
+     "others": []
+    },
+    "es": {
+     "lead": "anales",
+     "others": []
+    }
+   },
+   "id": "08c46be0b86a9988",
+   "ipa": "/ˈkoː.ha.u ˈta.u/",
+   "lemma_id": "b8a2e6f1e9dd70ad",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "kōhau taʻu",
+   "topics": [
+    "communication",
+    "culture"
    ]
   },
   {
@@ -235,6 +314,31 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "fork",
+     "others": []
+    },
+    "es": {
+     "lead": "tenedor",
+     "others": []
+    }
+   },
+   "id": "0b246c7744872540",
+   "ipa": "/ˌpaː.ˈti.a ˈka.i/",
+   "lemma_id": "db2a2b09e2459efd",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pātia kai",
+   "topics": [
+    "objects"
+   ]
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -256,6 +360,54 @@
    ],
    "text": "huŋa",
    "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "here",
+     "others": []
+    },
+    "es": {
+     "lead": "aquí",
+     "others": []
+    }
+   },
+   "id": "0c57daa4812f5067",
+   "ipa": null,
+   "lemma_id": "3d14a431bfcf1242",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "inei",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "notice",
+     "others": []
+    },
+    "es": {
+     "lead": "aviso",
+     "others": []
+    }
+   },
+   "id": "0d8db8a8ded69c2f",
+   "ipa": "/ˈɾo.ŋo/",
+   "lemma_id": "0601eacd0fa6e929",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "roŋo",
+   "topics": [
+    "communication"
+   ]
   },
   {
    "cefr_level": "A1",
@@ -310,6 +462,55 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "listen",
+     "others": []
+    },
+    "es": {
+     "lead": "escuchar",
+     "others": []
+    }
+   },
+   "id": "1322fe4db6a55351",
+   "ipa": null,
+   "lemma_id": "32e639aae63c89c2",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋaroʻa",
+   "topics": [
+    "senses"
+   ]
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "narrow",
+     "others": []
+    },
+    "es": {
+     "lead": "estrecho",
+     "others": []
+    }
+   },
+   "id": "133fe9b56b9d1d9d",
+   "ipa": null,
+   "lemma_id": "9ec3506e640f461e",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rikiriki",
+   "topics": []
+  },
+  {
    "cefr_level": "C1",
    "glosses": {
     "en": {
@@ -362,6 +563,29 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "short",
+     "others": []
+    },
+    "es": {
+     "lead": "corto",
+     "others": []
+    }
+   },
+   "id": "15161ad7a14986db",
+   "ipa": null,
+   "lemma_id": "4abb2676ef8052cd",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "poto",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -938,6 +1162,56 @@
    ]
   },
   {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "rough side of obsidian",
+     "others": []
+    },
+    "es": {
+     "lead": "lado áspero de la obsidiana",
+     "others": []
+    }
+   },
+   "id": "2b707a646732574c",
+   "ipa": "/ˌhe.ɾe.ˈhe.ɾe/",
+   "lemma_id": "249745141b9a9869",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "here here",
+   "topics": [
+    "materials"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "red",
+     "others": [
+      "crimson"
+     ]
+    },
+    "es": {
+     "lead": "rojo",
+     "others": []
+    }
+   },
+   "id": "2bbb82f148f1a742",
+   "ipa": null,
+   "lemma_id": "de8891fec80fff63",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "reto reto",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -961,6 +1235,33 @@
    "text": "haʻiŋa",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "front",
+     "others": []
+    },
+    "es": {
+     "lead": "frente",
+     "others": [
+      "parte delantera"
+     ]
+    }
+   },
+   "id": "301d91b0bb7765e1",
+   "ipa": null,
+   "lemma_id": "3dad3793186227fe",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "aro",
+   "topics": [
+    "places"
    ]
   },
   {
@@ -1018,6 +1319,34 @@
    "cefr_level": "A2",
    "glosses": {
     "en": {
+     "lead": "plant",
+     "others": []
+    },
+    "es": {
+     "lead": "plantar",
+     "others": [
+      "sembrar"
+     ]
+    }
+   },
+   "id": "31767b0e321ba18e",
+   "ipa": null,
+   "lemma_id": "39bc44df55722444",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻoka",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
      "lead": "next",
      "others": [
       "following"
@@ -1066,6 +1395,31 @@
    ],
    "text": "titika",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "torch",
+     "others": []
+    },
+    "es": {
+     "lead": "antorcha",
+     "others": []
+    }
+   },
+   "id": "3679a9c7ff56f2dd",
+   "ipa": null,
+   "lemma_id": "ea001ec27d0639b1",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rama",
+   "topics": [
+    "objects"
+   ]
   },
   {
    "cefr_level": "A1",
@@ -1373,6 +1727,31 @@
    "text": "tariŋa",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "message",
+     "others": []
+    },
+    "es": {
+     "lead": "mensaje",
+     "others": []
+    }
+   },
+   "id": "3e3812456a495b43",
+   "ipa": "/ˈɾo.ŋo/",
+   "lemma_id": "0601eacd0fa6e929",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "roŋo",
+   "topics": [
+    "communication"
    ]
   },
   {
@@ -1710,6 +2089,31 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "fishing line",
+     "others": []
+    },
+    "es": {
+     "lead": "sedal",
+     "others": []
+    }
+   },
+   "id": "47124f861ce9c0d7",
+   "ipa": null,
+   "lemma_id": "b53aaee80579242a",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "aho",
+   "topics": [
+    "objects"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -1763,6 +2167,29 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "new",
+     "others": []
+    },
+    "es": {
+     "lead": "nuevo",
+     "others": []
+    }
+   },
+   "id": "4aaf5642f315876c",
+   "ipa": null,
+   "lemma_id": "4d49dbaa12c861ec",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hoʻou",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -1809,6 +2236,30 @@
     "wiktionary-en"
    ],
    "text": "atu",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "ugly",
+     "others": []
+    },
+    "es": {
+     "lead": "feo",
+     "others": []
+    }
+   },
+   "id": "4c1e01cc4c65ad78",
+   "ipa": null,
+   "lemma_id": "e0e7a50e8d5f9572",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rake rake",
    "topics": []
   },
   {
@@ -2039,6 +2490,30 @@
    "topics": []
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "rich",
+     "others": []
+    },
+    "es": {
+     "lead": "rico",
+     "others": []
+    }
+   },
+   "id": "52c4fab15823ae92",
+   "ipa": null,
+   "lemma_id": "ba475f749a734b02",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻono",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2115,6 +2590,59 @@
    "topics": [
     "places"
    ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "hear",
+     "others": []
+    },
+    "es": {
+     "lead": "oír",
+     "others": []
+    }
+   },
+   "id": "55b8e8e9ce38c95c",
+   "ipa": null,
+   "lemma_id": "32e639aae63c89c2",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋaroʻa",
+   "topics": [
+    "senses"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "big",
+     "others": [
+      "great"
+     ]
+    },
+    "es": {
+     "lead": "grande",
+     "others": [
+      "gran"
+     ]
+    }
+   },
+   "id": "55e669744356cb5b",
+   "ipa": null,
+   "lemma_id": "5d467fe135c1eb23",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "nui",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -2221,6 +2749,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "throw",
+     "others": []
+    },
+    "es": {
+     "lead": "lanzar",
+     "others": [
+      "arrojar"
+     ]
+    }
+   },
+   "id": "5a545c0b4ddd5211",
+   "ipa": null,
+   "lemma_id": "d7ca3accb9a4784b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "vero",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -2294,6 +2848,54 @@
     "wiktionary-en"
    ],
    "text": "hāhine",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "thick",
+     "others": []
+    },
+    "es": {
+     "lead": "grueso",
+     "others": []
+    }
+   },
+   "id": "5c670c548e9c523e",
+   "ipa": null,
+   "lemma_id": "f3b16da4faa0dbc2",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "matoru",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "small",
+     "others": [
+      "little"
+     ]
+    },
+    "es": {
+     "lead": "pequeño",
+     "others": []
+    }
+   },
+   "id": "5cf41f2384f7ddd9",
+   "ipa": null,
+   "lemma_id": "9ec3506e640f461e",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "rikiriki",
    "topics": []
   },
   {
@@ -2639,6 +3241,31 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "burbark",
+     "others": []
+    },
+    "es": {
+     "lead": "planta hauhau (Triumfetta semitriloba)",
+     "others": []
+    }
+   },
+   "id": "683abba1ba4484ed",
+   "ipa": "/ˌha.u.ˈha.u/",
+   "lemma_id": "8dee600830c4a0db",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hauhau",
+   "topics": [
+    "plants"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -2767,6 +3394,31 @@
    ]
   },
   {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "small",
+     "others": [
+      "little"
+     ]
+    },
+    "es": {
+     "lead": "pequeño",
+     "others": []
+    }
+   },
+   "id": "6f7aa64c5b1da0fb",
+   "ipa": null,
+   "lemma_id": "007df97a9207e9a2",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "iti",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -2870,6 +3522,57 @@
    ],
    "text": "tātou",
    "topics": []
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "multicolored",
+     "others": []
+    },
+    "es": {
+     "lead": "multicolor",
+     "others": [
+      "de varios colores"
+     ]
+    }
+   },
+   "id": "714552a638f5a9e6",
+   "ipa": null,
+   "lemma_id": "1fe1601d04d0b9a8",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pipipipi",
+   "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "party",
+     "others": []
+    },
+    "es": {
+     "lead": "fiesta",
+     "others": []
+    }
+   },
+   "id": "72423f572d7bafe9",
+   "ipa": null,
+   "lemma_id": "fa7ab5d97ebd267e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋoŋoro",
+   "topics": [
+    "events"
+   ]
   },
   {
    "cefr_level": "A1",
@@ -3139,6 +3842,30 @@
     "wiktionary-es"
    ],
    "text": "koe",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "disappear",
+     "others": []
+    },
+    "es": {
+     "lead": "desaparecer",
+     "others": []
+    }
+   },
+   "id": "78b4753343888757",
+   "ipa": null,
+   "lemma_id": "a542e2af7b8a3838",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋaro",
    "topics": []
   },
   {
@@ -3429,6 +4156,34 @@
    ],
    "text": "takeo",
    "topics": []
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "choose",
+     "others": []
+    },
+    "es": {
+     "lead": "escoger",
+     "others": [
+      "elegir"
+     ]
+    }
+   },
+   "id": "871cb3aa535e9475",
+   "ipa": null,
+   "lemma_id": "32a8fefbed0e37cd",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "vae",
+   "topics": [
+    "thinking"
+   ]
   },
   {
    "cefr_level": "A2",
@@ -3823,6 +4578,35 @@
    ]
   },
   {
+   "cefr_level": "C1",
+   "glosses": {
+    "en": {
+     "lead": "mana (divine power)",
+     "others": [
+      "divine authority"
+     ]
+    },
+    "es": {
+     "lead": "mana (poder divino)",
+     "others": [
+      "autoridad divina"
+     ]
+    }
+   },
+   "id": "94dad5a018bf4aad",
+   "ipa": null,
+   "lemma_id": "fc4adc9ad789f534",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "mana",
+   "topics": [
+    "culture"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -3847,6 +4631,29 @@
    "topics": [
     "body"
    ]
+  },
+  {
+   "cefr_level": "A1",
+   "glosses": {
+    "en": {
+     "lead": "bad",
+     "others": []
+    },
+    "es": {
+     "lead": "malo",
+     "others": []
+    }
+   },
+   "id": "95d8d96eebe308bb",
+   "ipa": null,
+   "lemma_id": "b49e03fbf224abe2",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "kino",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -4295,6 +5102,56 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "saddle",
+     "others": []
+    },
+    "es": {
+     "lead": "silla de montar",
+     "others": []
+    }
+   },
+   "id": "a6c3ddfd49ce0ff4",
+   "ipa": null,
+   "lemma_id": "b65bede5bfc83ee2",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pepe hoi",
+   "topics": [
+    "objects"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "loincloth",
+     "others": []
+    },
+    "es": {
+     "lead": "taparrabos",
+     "others": []
+    }
+   },
+   "id": "a7134a08e83dc944",
+   "ipa": null,
+   "lemma_id": "872ca6d549d3ffbf",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hami",
+   "topics": [
+    "objects"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -4504,6 +5361,30 @@
    "topics": [
     "culture"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "bite",
+     "others": []
+    },
+    "es": {
+     "lead": "morder",
+     "others": []
+    }
+   },
+   "id": "b3fbb3713f6c6445",
+   "ipa": "/ˈŋa.u/",
+   "lemma_id": "8a2ccd760d666d9f",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋau",
+   "topics": []
   },
   {
    "cefr_level": "A1",
@@ -4792,6 +5673,31 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "joke",
+     "others": []
+    },
+    "es": {
+     "lead": "broma",
+     "others": []
+    }
+   },
+   "id": "bcd9a8dbfcf758ec",
+   "ipa": null,
+   "lemma_id": "ca8f68c134353ca1",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ŋeu",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -4868,6 +5774,32 @@
    "text": "moa",
    "topics": [
     "animals"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "snore",
+     "others": []
+    },
+    "es": {
+     "lead": "roncar",
+     "others": []
+    }
+   },
+   "id": "c1552ad2454ab604",
+   "ipa": null,
+   "lemma_id": "fa7ab5d97ebd267e",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋoŋoro",
+   "topics": [
+    "body"
    ]
   },
   {
@@ -5152,6 +6084,35 @@
    ]
   },
   {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
+     "lead": "order",
+     "others": [
+      "command"
+     ]
+    },
+    "es": {
+     "lead": "orden",
+     "others": [
+      "mandato"
+     ]
+    }
+   },
+   "id": "c9841b02ba0b2c75",
+   "ipa": "/ˈɾo.ŋo/",
+   "lemma_id": "0601eacd0fa6e929",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "roŋo",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
    "cefr_level": "C2",
    "glosses": {
     "en": {
@@ -5179,6 +6140,31 @@
    "text": "Makemake",
    "topics": [
     "culture"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "lettuce",
+     "others": []
+    },
+    "es": {
+     "lead": "lechuga",
+     "others": []
+    }
+   },
+   "id": "ca3cd97c09e2f161",
+   "ipa": "/ˈpo.ta/",
+   "lemma_id": "a5bd5b723c38d3ba",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pota",
+   "topics": [
+    "food"
    ]
   },
   {
@@ -5291,6 +6277,29 @@
    "cefr_level": "B1",
    "glosses": {
     "en": {
+     "lead": "power",
+     "others": []
+    },
+    "es": {
+     "lead": "poder",
+     "others": []
+    }
+   },
+   "id": "ce6d3172794a5628",
+   "ipa": null,
+   "lemma_id": "fc4adc9ad789f534",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "mana",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
      "lead": "ash",
      "others": []
     },
@@ -5311,6 +6320,29 @@
    "topics": [
     "materials"
    ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "old",
+     "others": []
+    },
+    "es": {
+     "lead": "viejo",
+     "others": []
+    }
+   },
+   "id": "d037e7e61ccabe86",
+   "ipa": null,
+   "lemma_id": "fc966c0b9b8158cc",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "koroua",
+   "topics": []
   },
   {
    "cefr_level": "A2",
@@ -5500,6 +6532,30 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "bad",
+     "others": []
+    },
+    "es": {
+     "lead": "malo",
+     "others": []
+    }
+   },
+   "id": "d6fb18c57311294e",
+   "ipa": null,
+   "lemma_id": "e0e7a50e8d5f9572",
+   "origin": "ai_generated",
+   "part_of_speech": "adjective",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "rake rake",
+   "topics": []
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -5523,6 +6579,34 @@
    "text": "ʻiorana",
    "topics": [
     "communication"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "fingernail",
+     "others": [
+      "nail"
+     ]
+    },
+    "es": {
+     "lead": "uña",
+     "others": []
+    }
+   },
+   "id": "daa083b24935c1f9",
+   "ipa": null,
+   "lemma_id": "e65d9572f3a463c4",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "akikuku",
+   "topics": [
+    "body"
    ]
   },
   {
@@ -5657,6 +6741,59 @@
    "text": "miro",
    "topics": [
     "materials"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "ask",
+     "others": []
+    },
+    "es": {
+     "lead": "preguntar",
+     "others": []
+    }
+   },
+   "id": "de55e80add28cbf6",
+   "ipa": null,
+   "lemma_id": "75f156bb30fefcbc",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻui",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "tease",
+     "others": []
+    },
+    "es": {
+     "lead": "tomar el pelo",
+     "others": [
+      "bromear"
+     ]
+    }
+   },
+   "id": "dfef84067c03a73e",
+   "ipa": null,
+   "lemma_id": "ca8f68c134353ca1",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ŋeu",
+   "topics": [
+    "communication"
    ]
   },
   {
@@ -6039,6 +7176,31 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "gizzard",
+     "others": []
+    },
+    "es": {
+     "lead": "molleja",
+     "others": []
+    }
+   },
+   "id": "eb8cd683e2b226a5",
+   "ipa": "/hataˈtuː/",
+   "lemma_id": "a86b519d98045cef",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "hatatū",
+   "topics": [
+    "animals"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "glosses": {
     "en": {
@@ -6062,6 +7224,31 @@
    "text": "turi vaʻe",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "harpoon",
+     "others": []
+    },
+    "es": {
+     "lead": "arpón",
+     "others": []
+    }
+   },
+   "id": "ee13e7e538950b0e",
+   "ipa": "/ˌpaː.ˈti.a ˈi.ka/",
+   "lemma_id": "4b09efcd7e11c810",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "pātia ika",
+   "topics": [
+    "objects"
    ]
   },
   {
@@ -6195,6 +7382,32 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "glosses": {
+    "en": {
+     "lead": "dance",
+     "others": []
+    },
+    "es": {
+     "lead": "bailar",
+     "others": []
+    }
+   },
+   "id": "f1c19cafde9cb703",
+   "ipa": null,
+   "lemma_id": "49616ffb2478972b",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻori",
+   "topics": [
+    "activities"
+   ]
+  },
+  {
    "cefr_level": "A1",
    "glosses": {
     "en": {
@@ -6296,6 +7509,29 @@
    ]
   },
   {
+   "cefr_level": "B2",
+   "glosses": {
+    "en": {
+     "lead": "gnaw",
+     "others": []
+    },
+    "es": {
+     "lead": "roer",
+     "others": []
+    }
+   },
+   "id": "f5b88b1ed9f4c49f",
+   "ipa": null,
+   "lemma_id": "ae046fa4e3172280",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "ŋauŋau",
+   "topics": []
+  },
+  {
    "cefr_level": "B1",
    "glosses": {
     "en": {
@@ -6381,6 +7617,30 @@
    "cefr_level": "B1",
    "glosses": {
     "en": {
+     "lead": "lose",
+     "others": []
+    },
+    "es": {
+     "lead": "perder",
+     "others": []
+    }
+   },
+   "id": "fa269a9a44155c1e",
+   "ipa": null,
+   "lemma_id": "a542e2af7b8a3838",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ŋaro",
+   "topics": []
+  },
+  {
+   "cefr_level": "B1",
+   "glosses": {
+    "en": {
      "lead": "dark grey",
      "others": [
       "grey"
@@ -6401,6 +7661,31 @@
    ],
    "text": "ʻehu ʻehu",
    "topics": []
+  },
+  {
+   "cefr_level": "C2",
+   "glosses": {
+    "en": {
+     "lead": "refugee record",
+     "others": []
+    },
+    "es": {
+     "lead": "registro de refugiados",
+     "others": []
+    }
+   },
+   "id": "faed60f9441e189d",
+   "ipa": "/ˌkoː.ˈha.u ˈɾa.ŋa/",
+   "lemma_id": "6d0779a426c249ab",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "sources": [
+    "wiktionary-en"
+   ],
+   "text": "kōhau raŋa",
+   "topics": [
+    "culture"
+   ]
   },
   {
    "cefr_level": "C2",
