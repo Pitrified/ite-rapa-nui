@@ -11,8 +11,8 @@ A broad pass on new words from English Wiktionary, IDS and Spanish Wiktionary, c
 
 | #  | Phase                          | Plan                                       | Status  |
 | -- | ------------------------------ | ------------------------------------------ | ------- |
-| 1  | Inventory of candidates        | [`01_inventory.md`](01_inventory.md)       | planned |
-| 2  | Row writer                     | [`02_row_writer.md`](02_row_writer.md)     | planned |
+| 1  | Inventory of candidates        | [`01_inventory.md`](01_inventory.md)       | done |
+| 2  | Row writer                     | [`02_row_writer.md`](02_row_writer.md)     | in progress |
 | 3  | Curation batches               | [`03_batches.md`](03_batches.md)           | planned |
 | 4  | Build, page and release        | [`04_release.md`](04_release.md)           | planned |
 
@@ -23,3 +23,5 @@ Status values: draft / planned / in progress / done / superseded / discarded.
 Append-only. Newest at the bottom.
 
 - 2026-12-14 : planned with 05_page_polish and 06_topics_cefr.
+- 2026-12-14 : phase 1 - inventory: 1003 usable candidates; this pass takes the 332 English Wiktionary pages, the 671 IDS-only concepts are the next pass's reserve; curation spec written (`03.1_curation_spec.md`).
+- 2026-12-14 : phase 2 reviewed: the writer goes in the package (`ite_rapa_nui.lexicon.merge`) with a thin script, since it validates, merges and checks.

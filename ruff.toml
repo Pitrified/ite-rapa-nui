@@ -2,6 +2,8 @@
 # https://docs.astral.sh/ruff/rules/
 
 target-version = "py313"
+# plans/ keeps one-off scripts as a record of how the data was gathered, not project code
+extend-exclude = ["plans"]
 
 [lint]
 select = ["ALL"]

@@ -1,5 +1,5 @@
 ---
-status: planned
+status: in progress
 priority: 1
 description: |
   A broad pass on new words: every usable Rapa Nui lemma of English Wiktionary, checked against IDS, with Spanish glosses, topics and CEFR levels, curated by agents in batches and reviewed by the main agent.
@@ -39,3 +39,11 @@ Taken by the main agent under the user's request; each is reversible.
 ## Out of scope
 
 - Loanword spelling, audio, sentences, frequency.
+
+## Scope after the inventory
+
+- The inventory ([`01.1_inventory.md`](01.1_inventory.md)) has 332 usable English Wiktionary pages and 671 IDS-only core concepts.
+  The 332 pages alone reach the folder's size, so this pass curates them and leaves the IDS-only concepts as the next pass's reserve.
+- Three pages excluded for loan letters write `g` for ŋ (`agi`, `pagaha'a`, `tiga'i`; IDS has `paŋahaʔa`, `tiŋaʔi`): the curator may take them back with the IDS spelling.
+- The four proper nouns (`Makemake`, `Rapa Nui`, `Tapati`, `Ŋoꞌe`) come back under `culture`, as the decisions allow.
+- 209 of the 332 pages cite no reference: the IDS match, where there is one, is the second witness; a page without one and with a doubtful meaning stays `proposed`.

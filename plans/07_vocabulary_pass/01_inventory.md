@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 1 - Inventory of candidates
@@ -23,3 +23,10 @@ Context: [`00_start.md`](00_start.md).
 ## Done when
 
 - Every category member is in the table or listed as unreadable; the exclusions are counted by reason.
+
+## What the implementation found
+
+- 12 requests, all 200: 366 English pages (all with a Rapa Nui section, two are category subpages and one a letter page), 85 Spanish pages.
+- 1040 candidates (366 English, 674 IDS-only), 37 excluded by reason, 1003 usable; 197 of the 332 usable English pages have an IDS match, 36 a Spanish one.
+- The raw responses are not committed (2.8 MB, refetchable); the scripts take their folders from environment variables; `plans/` is excluded from ruff, since its scripts are records, not project code.
+- Built by a subagent; the main agent checked the counts add up and spot-read random candidates.
