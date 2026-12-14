@@ -10,7 +10,7 @@ Topics on concepts and CEFR levels on senses, as lang-tools has them, on ite's o
 
 | #  | Phase                          | Plan                                       | Status  |
 | -- | ------------------------------ | ------------------------------------------ | ------- |
-| 1  | Model, checker and build       | [`01_model.md`](01_model.md)               | planned |
+| 1  | Model, checker and build       | [`01_model.md`](01_model.md)               | in progress |
 | 2  | Tag the existing rows          | [`02_tag_rows.md`](02_tag_rows.md)         | planned |
 | 3  | Filters on the page            | [`03_page_filters.md`](03_page_filters.md) | planned |
 
@@ -21,3 +21,4 @@ Status values: draft / planned / in progress / done / superseded / discarded.
 Append-only. Newest at the bottom.
 
 - 2026-12-14 : planned with 05_page_polish and 07_vocabulary_pass.
+- 2026-12-14 : phase 1 reviewed: plan stands; `Sense` gains the two lang-tools fields, the topic vocabulary is a code constant.

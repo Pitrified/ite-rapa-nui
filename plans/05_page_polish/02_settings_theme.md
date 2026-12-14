@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 2 - Settings view and theme
@@ -27,3 +27,10 @@ Context: [`00_start.md`](00_start.md); after [`01_version.md`](01_version.md).
 ## Done when
 
 - `make check` green including the new page tests; the user sees both themes after the push.
+
+## What the implementation found
+
+- Tab order: Cards, Conversation, Sources, Settings; the cards' direction button and the Settings radios write the same setting.
+- Contrast computed for both palettes: every text and accent pair is 6.1:1 or more; the decorative `--border` outlines are under 3:1 and were left (not controls).
+- Conversation translations ignore the language setting, as documented.
+- Tests: 203 to 219, by a subagent; reviewed and rerun by the main agent.

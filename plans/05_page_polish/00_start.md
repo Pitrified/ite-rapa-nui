@@ -1,6 +1,6 @@
 ---
-status: in progress
-priority: 1
+status: done
+priority: 0
 description: |
   Small page steps: a visible version (and the deployed commit) to tell a fresh deploy from a cached one, a light / dark theme switch, and a Settings view.
   The Settings view is where 06_topics_cefr adds its filters.

@@ -1,5 +1,5 @@
 ---
-status: planned
+status: in progress
 priority: 1
 description: |
   Topics and CEFR levels back in the model, as lang-tools has them: topics on the concept, a CEFR level on the sense, marked estimated.

@@ -1,5 +1,5 @@
 ---
-status: planned
+status: done
 ---
 
 # Phase 1 - Version and deployed commit
@@ -27,3 +27,9 @@ Context: [`00_start.md`](00_start.md).
 ## Done when
 
 - `make check` green; the footer shows the version locally; after the push, the live footer shows the commit (checked in the last folder's push, or by the user).
+
+## What the implementation found
+
+- The version is read from `pyproject.toml` with `tomllib`, not from package metadata, which only follows a bump after `uv sync`; the uv-lock hook then updated `uv.lock` for the bump.
+- Tests: the shape test checks `app_version`, a test fails when the committed JSON has an older version, two page tests cover `local` and a stamped commit (route-mocked `build.json`); 203 tests.
+- The live footer is checked after the push.
