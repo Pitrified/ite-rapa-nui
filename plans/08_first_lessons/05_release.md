@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 5 - Release 0.5.0
@@ -23,3 +23,6 @@ Reviewed 2026-12-26: the version lives in `pyproject.toml` and `uv.lock`, the bu
 - After the user's push: CI and Pages green, and the live page checked in a headless browser (path, one lesson, both languages, the drill at `words/`).
 
 ## What the implementation found
+- `main` fast-forwarded to `6d616b1` at the user's go; the user pushed it.
+- CI and Pages green on `6d616b1`.
+- The live page, checked in headless Chromium at 390x844 with an English and a Spanish browser: footer `v0.5.0 · 6d616b1`, 13 path entries, lesson 1 run through to 13 of 13 in each language ("Acertaste 13 de 13 preguntas."), the drill at `words/` showing a card, no console error.
