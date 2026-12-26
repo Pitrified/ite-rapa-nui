@@ -27,6 +27,7 @@ function screen(phase, { step = "", next = null } = {}) {
   delete stage.dataset.exercise;
   stage.replaceChildren();
   byId("lesson-step").textContent = step;
+  byId("lesson-progress").hidden = true;
   byId("lesson-feedback").textContent = "";
   byId("lesson-feedback").className = "feedback";
   const button = byId("lesson-next");
@@ -65,9 +66,18 @@ function questionStep() {
   return t("lesson.questionStep", { n: run.position + 1, total: run.queue.length });
 }
 
+// The thin bar under the title; its text is the step line.
+function showProgress() {
+  const bar = byId("lesson-progress");
+  bar.max = run.queue.length;
+  bar.value = run.position + 1;
+  bar.hidden = false;
+}
+
 function renderQuestion() {
   const question = run.queue[run.position];
   const stage = screen("practice", { step: questionStep() });
+  showProgress();
   stage.dataset.exercise = question.type;
   EXERCISES[question.type](question, { root: stage, answer: (isRight) => onAnswer(question, isRight) });
 }
@@ -89,6 +99,7 @@ function onAnswer(question, isRight) {
     run.retried.add(question);
     run.queue.push(question);
     byId("lesson-step").textContent = questionStep();
+    showProgress();
   }
   const feedback = byId("lesson-feedback");
   feedback.textContent = t(feedbackKey(isRight, retry));
@@ -101,16 +112,18 @@ function onAnswer(question, isRight) {
 
 // ---------- exchange ----------
 
+// A chat bubble: the first speaker's on the left, the other's on the right.
+// One AI mark covers the line and its respelling; a sourced line keeps the respelling's mark.
 function exchangeLine(turn) {
   const sentence = sentenceById(turn.sentence_id);
+  const side = turn.speaker === run.exchange.turns[0].speaker ? "start" : "end";
   return el(
     "li",
-    { class: "turn" },
-    el("p", { class: "speaker" }, t("exchange.speaker", { name: turn.speaker })),
+    { class: "turn", "data-side": side },
+    el("p", { class: "speaker" }, t("exchange.speaker", { name: turn.speaker }), ...originBadge(sentence)),
     rap(sentence.text, "p", { class: "line" }),
-    ...respelling(sentence),
+    ...respelling(sentence, { badge: sentence.origin !== "ai_generated" }),
     meaningOf(sentence, "p", { class: "translation" }),
-    ...originBadge(sentence),
   );
 }
 
@@ -118,13 +131,13 @@ function renderExchange() {
   const turns = run.exchange.turns;
   const last = run.position >= turns.length;
   const stage = screen("exchange", {
-    step: t("lesson.exchangeStep"),
     next: last ? t("lesson.finish") : t("lesson.nextLine"),
   });
   stage.append(
     el("p", { class: "instruction" }, t("exchange.instruction")),
     el("ol", { class: "turns" }, ...turns.slice(0, run.position).map(exchangeLine)),
   );
+  stage.querySelector(".turn:last-child").scrollIntoView({ block: "nearest" });
 }
 
 // ---------- end ----------

@@ -37,13 +37,16 @@
       </section>
 
       <section id="view-lesson" aria-labelledby="lesson-title" hidden>
-        <p class="back"><a href="#/" data-i18n="lesson.back">All lessons</a></p>
-        <p id="lesson-label" class="eyebrow"></p>
+        <div class="lesson-head">
+          <p class="back"><a href="#/" data-i18n="lesson.back">All lessons</a></p>
+          <p id="lesson-label" class="eyebrow"></p>
+        </div>
         <h2 id="lesson-title"></h2>
+        <progress id="lesson-progress" class="progress" aria-labelledby="lesson-step" hidden></progress>
         <p id="lesson-step" class="hint"></p>
         <div id="lesson-stage" class="stage"></div>
-        <p id="lesson-feedback" class="feedback" role="status"></p>
-        <div class="actions">
+        <div class="action-bar">
+          <p id="lesson-feedback" class="feedback" role="status"></p>
           <button type="button" id="lesson-next" class="primary" hidden></button>
         </div>
       </section>

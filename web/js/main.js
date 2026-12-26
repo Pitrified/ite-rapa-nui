@@ -17,6 +17,7 @@ const NO_STRINGS = "Could not load the page text (i18n/). Serve web/ with make w
 const settings = readSettings();
 
 function showView(name) {
+  document.body.dataset.view = name;
   for (const view of VIEWS) {
     byId(`view-${view}`).hidden = view !== name;
   }

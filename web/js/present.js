@@ -15,12 +15,14 @@ export function originBadge(item) {
 }
 
 // The respelling is for English readers only; a Spanish reader reads Rapa Nui as written.
-// Every respelling is AI-written, so it always carries the mark.
-export function respelling(item) {
+// Every respelling is AI-written, so it carries the mark, unless the caller shows one mark
+// for the whole line (badge: false).
+export function respelling(item, { badge = true } = {}) {
   if (currentLanguage() !== "en" || !item.respelling) {
     return [];
   }
-  return [el("p", { class: "respelling" }, el("span", {}, item.respelling), aiBadge("badge.respellingTitle"))];
+  const mark = badge ? [aiBadge("badge.respellingTitle")] : [];
+  return [el("p", { class: "respelling" }, el("span", {}, item.respelling), ...mark)];
 }
 
 // A note on ʻ and on ŋ, when the text has them.

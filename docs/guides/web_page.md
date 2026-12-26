@@ -102,7 +102,8 @@ Nothing is locked.
 - Meet: each item of the lesson in turn, with its emoji, the Rapa Nui (`lang="rap"`), the respelling, the meaning and a note on ʻ or ŋ when the word has one.
 - Practice: the queue from `questions.js`, shuffled.
   A wrong answer marks the right one and puts the question at the end of the queue, once; the score counts first tries only.
-- Exchange: the lesson's closing conversation, one line per tap, each with its respelling and translation.
+- Exchange: the lesson's closing conversation, one line per tap, each with its respelling and translation, as chat bubbles (the first speaker's on the left, the other's on the right).
+  Each new line scrolls into view.
   Lessons without an exchange skip it.
 - End: the score, saved to progress, with "Back to the path" and "Next lesson".
 
@@ -131,8 +132,21 @@ For the tests, the right choice carries `data-right="true"`, the two tiles of a 
 ### Pronunciation and the AI mark
 
 A card or sentence whose `origin` is `ai_generated` shows a small "AI" badge ("IA" in Spanish).
-Every respelling is AI-written and carries the badge too.
+Every respelling is AI-written and carries the badge too, except in an exchange bubble: there an AI line has one badge, by the speaker label, that covers the line and its respelling, and a sourced line keeps the respelling's badge only.
 The respelling is for English readers only: in Spanish the page shows the word as written, with the notes on ʻ and ŋ.
+
+### The look
+
+`web/style.css` holds one palette of CSS variables per theme (sand and basalt: a sand background and a deep teal accent in light, basalt grey and a light sea blue in dark), with the AI badge in its own amber and the right and wrong colors unchanged in meaning.
+Every text pair is at WCAG AA: 4.5:1 for text, 3:1 for the borders.
+Check the pairs again when a color changes.
+System fonts only, no web font.
+Rapa Nui text is set one step larger than the meaning and the translation, which stay at the body size.
+
+On a lesson, `main.js` sets `data-view="lesson"` on `<body>`: the tagline hides and the header shrinks so the stage starts higher.
+The feedback line and the next, continue and finish button sit in an action bar fixed to the bottom of the viewport, with room left under the content; the bar is hidden when there is no button.
+A thin `<progress>` bar under the title shows "question n of N" for the practice part, and grows its N when a wrong answer queues a question again.
+The longest exchange (four lines) fits a 390x844 phone screen without scrolling.
 
 ### Strings
 
