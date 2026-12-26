@@ -79,5 +79,5 @@ The code goes first, then the data, so the data is checked by the new checks.
 - "Tomás" in the lesson 5 exchange failed the standard spelling (no s, no á); it became Hotu.
 - The drill page tests did not pass unchanged: they assumed the first conversation was the four-line Greeting, and with seven conversations sorted by id the first is now "After a meal".
   The tests now pick Greeting by name; the page code is unchanged.
-- detect-secrets flagged the sense ids in `02.1_make_rows.py`; that one file joined the exclude beside the data files.
+- detect-secrets flagged the sense ids in `02.1_make_rows.py`; the exclude now covers plan scripts (`plans/.*\.py`) beside the plan JSON, since naming one plan file from the config breaks the no-citation rule.
 - The proposed particle ko stays proposed: the name phrases link to it, and it gets no card, as `00_start.md` Q9 asked.
