@@ -711,7 +711,7 @@ async function renderVersion() {
   const line = $("version");
   let deploy = "local";
   try {
-    const response = await fetch("build.json", { cache: "no-store" });
+    const response = await fetch("../build.json", { cache: "no-store" });
     if (response.ok) {
       const build = await response.json();
       deploy = String(build.commit ?? "").slice(0, 7) || "local";
@@ -728,7 +728,7 @@ async function renderVersion() {
 async function start() {
   const status = $("status");
   try {
-    const response = await fetch("data/lexicon.json");
+    const response = await fetch("../data/lexicon.json");
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
