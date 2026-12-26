@@ -17,8 +17,8 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | done    |
 | 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | done    |
 | 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | done    |
-| 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | in progress |
-| 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | draft   |
+| 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | done    |
+| 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | in progress |
 | 6  | Speaker check, as 0.5.x                | [`06_speaker_check.md`](06_speaker_check.md)                       | draft   |
 
 Phase 1 stops for the user's review of the syllabus; phase 3 stops for a try on a phone; phase 4 for the user's read of the look.
@@ -44,3 +44,4 @@ Append-only. Newest at the bottom.
 - 2026-12-26 : phase 3 done: the user's phone check passed (exercises look good); the exchange scrolls, carried to phase 4. Closing review: drill at `words/` and lessons at `/` both served; no doc cites a plan.
 - 2026-12-26 : phase 4 detailed from the phase 3 screenshots and the phone check: exchange as chat bubbles with one AI badge per line, a sticky action bar, a progress bar, a compact header in a lesson, a sand and basalt palette checked for AA contrast, larger Rapa Nui type.
 - 2026-12-26 : phase 4 built (`d2a91a5`): sand and basalt palette at AA in both themes, chat-bubble exchange with one AI mark per line, bottom action bar, progress bar, compact lesson header, larger Rapa Nui type; the lesson 1 exchange fits a 390x844 screen. Waiting for the user's look on a phone, light and dark.
+- 2026-12-26 : phase 4 done: the user approved the look on a phone. Phase 5 started: version 0.5.0 in `pyproject.toml`, `uv.lock`, the build and the docs example; `make check` 304 passed. The merge and the push wait for the user.

@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 4 - Look: palette, type, layout
@@ -67,3 +67,4 @@ Palette and contrast (WCAG ratio, light / dark; need 4.5 for text, 3 for borders
 - The four-line exchange of lesson 1 fits 390x844 with no scroll; the Finish button sits in the bottom bar.
 - The "Conversation" step line above the exchange went: it repeated the instruction, and the screen needed the room.
 - The action bar hides itself with `:has()` when it has no button; a browser without `:has()` would show an empty bar.
+- The user looked at it on a phone and approved it ("Looks good").
