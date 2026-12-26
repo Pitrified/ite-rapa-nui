@@ -1,7 +1,10 @@
 # Web page
 
-The learning page is a static site in `web/`: plain HTML, CSS and JavaScript, with no framework, no CDN and no build step for the page itself.
-It loads one file, `web/data/lexicon.json`, which is built from the `data/*.jsonl` tables.
+The site in `web/` is static: plain HTML, CSS and JavaScript, with no framework, no dependency, no CDN and no build step for the page itself.
+It holds two pages, which share one data file, `web/data/lexicon.json`, built from the `data/*.jsonl` tables:
+
+- the lesson page, `web/index.html`, the landing: a path of short lessons for a visitor, in English or Spanish;
+- the word drill, `web/words/`, the flashcards over every card, working but not linked from the landing.
 
 ## Build the data
 
@@ -23,8 +26,8 @@ A test rebuilds from `data/` and compares with the committed file, so a stale bu
 make web
 ```
 
-This serves `web/` at `http://localhost:8000`.
-The page fetches its data, so it does not work when `index.html` is opened from disk.
+This serves `web/` at `http://localhost:8000`: the lessons at `/`, the drill at `/words/`.
+The pages fetch their data, so they do not work when an `index.html` is opened from disk.
 
 ## Version
 
@@ -38,7 +41,7 @@ GitHub Pages caches files for about ten minutes, so after a push the commit in t
 
 `.github/workflows/pages.yml` publishes `web/` as it is to GitHub Pages on every push to `main`, at `https://pitrified.github.io/ite-rapa-nui/`.
 There is no build step in the deploy: the committed `web/data/lexicon.json` is served, and the CI workflow fails when it differs from a fresh build (see [ci.md](ci.md)).
-Every path in the page is relative, so it works under the `/ite-rapa-nui/` subpath.
+Every path in the pages is relative, so it works under the `/ite-rapa-nui/` subpath.
 The repo's Pages source is set to "GitHub Actions" in its settings.
 
 ## The JSON
@@ -56,8 +59,110 @@ The repo's Pages source is set to "GitHub Actions" in its settings.
   `word_cards` maps a lemma id to the card the word links to: the card of the lemma's `is_best` sense, else its first.
 - `conversations`: each with `id`, `title`, `cefr_level`, `origin` and `turns` (`speaker` and `sentence_id`).
   A conversation is left out when one of its sentences is not accepted.
+- `lessons`: each with `id`, `number` (the path order), `kind` (`lesson` or `review`), `title` (`en` and `es`), `emoji`, `items` (card and sentence ids, in teaching order), `exchange` (a conversation id or null), `covers` (the lessons a review draws on) and `origin`.
+- Cards also carry `respelling` (the AI-written pronunciation hint) and `emoji`; sentences carry `respelling`.
 
-## The page
+## The lesson page
+
+The landing is the path of lessons; a tap on one starts a run of it.
+Its code is ES modules in `web/js/`, loaded by `<script type="module" src="js/main.js">`:
+
+| Module | What it does |
+| ------ | ------------ |
+| `main.js` | Loads the settings, the strings and the data, wires the views, routes by the URL hash. |
+| `i18n.js` | The strings: `loadLanguage`, `t`, `plural`, `applyStrings`. |
+| `data.js` | Loads `data/lexicon.json`, indexes it by id, `meaning(item, lang)`, the replies of each line. |
+| `progress.js` | The lesson progress in `localStorage`. |
+| `settings.js` | The settings in `localStorage`, `applyTheme`. |
+| `settings-view.js` | The Settings controls, kept in step with the stored settings. |
+| `path.js` | The path view, and the label and title of a lesson. |
+| `questions.js` | Builds the practice queue of a lesson or review, with the wrong choices. |
+| `exercises.js` | The five exercise types, one function each. |
+| `player.js` | One run: meet, practice, exchange, end. |
+| `present.js` | The AI marks, the respelling and the notes on ʻ and ŋ. |
+| `about.js` | The sources in About and the footer version line. |
+| `dom.js` | `el`, `rap`, `byId`, `shuffled`. |
+
+### Routes
+
+`#/` is the path, `#/lesson/<id>` a run of that lesson, `#/settings` and `#/about` the two other views.
+Each view is a `<section>` of `index.html`; the router shows one.
+Since the views are hash routes, the browser back button moves between them; an unknown lesson id shows the path.
+Opening a lesson route starts a new run, so leaving a run part way drops it.
+
+### The path
+
+The lessons and reviews in `number` order, each a link with its emoji, its label and its title.
+The label counts lessons only ("Lesson 3"); a review reads "Review", with "Lessons 1 to 4" in place of its title, which would repeat the label.
+A lesson done shows "Done"; the first entry not done shows "Next".
+Nothing is locked.
+
+### A run
+
+- Meet: each item of the lesson in turn, with its emoji, the Rapa Nui (`lang="rap"`), the respelling, the meaning and a note on ʻ or ŋ when the word has one.
+- Practice: the queue from `questions.js`, shuffled.
+  A wrong answer marks the right one and puts the question at the end of the queue, once; the score counts first tries only.
+- Exchange: the lesson's closing conversation, one line per tap, each with its respelling and translation.
+  Lessons without an exchange skip it.
+- End: the score, saved to progress, with "Back to the path" and "Next lesson".
+
+A review has no meet and no exchange.
+
+### The questions
+
+A lesson asks, from its items:
+
+- per card, a pick-the-meaning (the Rapa Nui, four meanings) and a pick-the-Rapa-Nui (the meaning, four Rapa Nui choices);
+- per sentence, a pick-the-meaning, and a put-in-order when it has two words or more (the words split on spaces, so punctuation stays on its word);
+- one match-pairs (four cards and their meanings) when it has four cards or more;
+- per line of its exchange after the first, a pick-the-reply (the line before, three choices).
+
+That makes 11 to 17 questions a lesson; lesson 1 asks 13.
+A review builds the same questions from all the lessons it covers, shuffles them and asks 16.
+
+The wrong choices are of the same kind as the answer (a card for a card, a sentence for a sentence).
+They come from the lesson itself (its items and exchange lines) first, then from earlier lessons, then from later ones, which lesson 1 needs to have enough.
+No choice shares its Rapa Nui text or its meaning with the answer or with another choice, so the two cards of ʻiorana (hello, goodbye) never stand as each other's wrong choice.
+A pick-the-reply never offers a line that follows the prompt in another conversation.
+
+Each exercise in `exercises.js` has the shape `(question, ui) -> void`: it renders into `ui.root` and calls `ui.answer(isRight)` once.
+For the tests, the right choice carries `data-right="true"`, the two tiles of a pair the same `data-pair`, and an order tile its place in the sentence as `data-order`.
+
+### Pronunciation and the AI mark
+
+A card or sentence whose `origin` is `ai_generated` shows a small "AI" badge ("IA" in Spanish).
+Every respelling is AI-written and carries the badge too.
+The respelling is for English readers only: in Spanish the page shows the word as written, with the notes on ʻ and ŋ.
+
+### Strings
+
+Every visible string of the lesson page is in `web/i18n/en.json` and `web/i18n/es.json`, flat `{key: string}` maps.
+`{name}` in a string is a placeholder; a counted string has `key.one` and `key.other` forms, picked by `Intl.PluralRules` (`plural(key, n, values)`, with `n` also a placeholder).
+In `index.html` an element carries its key as `data-i18n` (its text) or `data-i18n-aria` (its `aria-label`), and `applyStrings()` fills them; the code calls `t(key, values)` and builds no string itself.
+A key missing in Spanish falls back to English, then to the key, with a console warning.
+
+To add a string: add the key to both files, then use it as `data-i18n` in `index.html` or with `t()` in the code.
+To add a language: add its file, its code to `LANGUAGES` in `web/js/settings.js` and a radio button in Settings.
+
+### Storage
+
+- `ite-rapa-nui:lessons:v1`: the progress, `{lessonId: {done: true, best: <right answers>, total: <questions>}}`, the best run kept.
+  An unreadable value, or an entry of the wrong shape, is dropped.
+- `ite-rapa-nui:lessons-settings:v1`: `{language: "en" | "es", theme: "system" | "light" | "dark"}`.
+  The language defaults to `es` when the browser language starts with `es`, else `en`; it is also the language of the meanings.
+  An unknown value falls back to the default of its field.
+
+Both keys are apart from the drill's, so the two pages keep their own progress and settings.
+Settings has the language, the theme (as the drill's: `data-theme` on `<html>`, set before the first paint by an inline script in the `<head>`) and "Reset my progress", which asks first.
+
+### About
+
+What the page is, what the AI mark means, a note on pronunciation, the sources and their licenses from the data, the data and code licenses.
+The footer shows the version line, as the drill does.
+
+## The word drill
+
+The drill is `web/words/index.html`, `app.js` and `style.css`; it loads `../data/lexicon.json` and `../build.json`.
 
 - Cards: one card at a time, in either direction (Rapa Nui to English and Spanish, or back; the direction is set in Settings).
   Tapping the card shows the answer and tapping it again hides it; the card is a button for the keyboard and screen readers (`role="button"`, `aria-expanded`), and Enter or Space flips it.
@@ -79,7 +184,7 @@ The repo's Pages source is set to "GitHub Actions" in its settings.
 Progress is stored in `localStorage` under one key, keyed by sense id: how often a card was seen and known, and the last answer.
 It lives in the browser only and may be lost; "Reset my progress" in Settings clears it.
 
-## Settings
+### Drill settings
 
 Cards and Conversation are the tabs at the top; Sources and Settings are the tabs at the bottom of the page, below the card.
 Its choices are stored in `localStorage` under `ite-rapa-nui:settings:v1`, apart from the progress key, so resetting progress keeps them.
@@ -87,9 +192,9 @@ The controls are native radio buttons and checkboxes with labels.
 
 - Theme: System (the default), Light or Dark.
   The choice sets `data-theme` on `<html>`; System leaves it off, and the CSS follows `prefers-color-scheme` only when `data-theme` is absent.
-  `web/style.css` holds the light palette, the dark palette under `:root[data-theme="dark"]`, and the dark palette again inside the media query for System.
+  `web/words/style.css` holds the light palette, the dark palette under `:root[data-theme="dark"]`, and the dark palette again inside the media query for System.
   `color-scheme` is set with each palette so form controls match.
-  A small inline script in the `<head>` of `web/index.html`, before the stylesheet, sets `data-theme` from the stored value, so the page does not flash the wrong theme.
+  A small inline script in the `<head>` of `web/words/index.html`, before the stylesheet, sets `data-theme` from the stored value, so the page does not flash the wrong theme.
 - Card direction: Rapa Nui to the glosses, or the glosses to Rapa Nui.
   It is kept across reloads.
 - Glosses to show: English and Spanish.
@@ -126,7 +231,10 @@ The font stack is `system-ui`, Noto Sans, then the platform defaults; check that
 
 ## Tests
 
-`tests/web/test_page.py` serves `web/` on a free local port and drives the page in headless Chromium through Playwright, as part of `make check`.
-It covers loading a card, flipping it, every way back from a card opened in the conversation, the footer version, the settings (theme, direction, languages, reset and bad stored values) and the level and topic filters.
+The page tests serve `web/` on a free local port and drive it in headless Chromium through Playwright, as part of `make check`; the server and browser fixtures are in `tests/web/conftest.py`.
+
+- `tests/web/test_lessons_page.py`: the path order and labels, the queue size of lesson 1, a full run of lesson 1 (full score, done after a reload), a wrong answer coming back at the end, all five exercise types, a review, the hash routes, Spanish (strings, meanings, no respelling, kept after a reload, picked from the browser language), the theme, reset, broken stored progress, the footer and About, and no console error in a lesson and a review in both languages.
+- `tests/web/test_words_page.py`: the drill, at `words/`.
+
 Playwright is pinned in the `test` dependency group, and its browser build comes from the shared cache in `~/.cache/ms-playwright`.
 After changing the pin, run `uv run playwright install chromium` to fetch the build the new version needs.

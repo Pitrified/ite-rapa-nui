@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="page.title">ʻite - learn a little Rapa Nui</title>
+    <link rel="icon" href="data:," />
+    <script>
+      // Set the stored theme before the first paint; js/settings.js owns the settings from then on.
+      try {
+        const theme = JSON.parse(localStorage.getItem("ite-rapa-nui:lessons-settings:v1")).theme;
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.dataset.theme = theme;
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1><a href="#/" class="home"><span lang="rap">ʻite</span></a></h1>
+      <p class="tagline" data-i18n="header.tagline">Learn a little Rapa Nui</p>
+      <nav class="nav" data-i18n-aria="nav.label" aria-label="Sections">
+        <a href="#/" data-view="path" data-i18n="nav.path">Lessons</a>
+        <a href="#/settings" data-view="settings" data-i18n="nav.settings">Settings</a>
+        <a href="#/about" data-view="about" data-i18n="nav.about">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <p id="status" role="status" data-i18n="status.loading">Loading...</p>
+
+      <section id="view-path" aria-labelledby="path-heading" hidden>
+        <h2 id="path-heading" data-i18n="path.heading">Your lessons</h2>
+        <p class="hint" data-i18n="path.intro"></p>
+        <ol id="path" class="path"></ol>
+      </section>
+
+      <section id="view-lesson" aria-labelledby="lesson-title" hidden>
+        <p class="back"><a href="#/" data-i18n="lesson.back">All lessons</a></p>
+        <p id="lesson-label" class="eyebrow"></p>
+        <h2 id="lesson-title"></h2>
+        <p id="lesson-step" class="hint"></p>
+        <div id="lesson-stage" class="stage"></div>
+        <p id="lesson-feedback" class="feedback" role="status"></p>
+        <div class="actions">
+          <button type="button" id="lesson-next" class="primary" hidden></button>
+        </div>
+      </section>
+
+      <section id="view-settings" aria-labelledby="settings-title" hidden>
+        <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
+        <fieldset>
+          <legend data-i18n="settings.language">Language</legend>
+          <label><input type="radio" name="language" value="en" /> <span lang="en" data-i18n="language.en">English</span></label>
+          <label><input type="radio" name="language" value="es" /> <span lang="es" data-i18n="language.es">Español</span></label>
+          <p class="hint" data-i18n="settings.languageHint"></p>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="settings.theme">Theme</legend>
+          <label><input type="radio" name="theme" value="system" /> <span data-i18n="theme.system">System</span></label>
+          <label><input type="radio" name="theme" value="light" /> <span data-i18n="theme.light">Light</span></label>
+          <label><input type="radio" name="theme" value="dark" /> <span data-i18n="theme.dark">Dark</span></label>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="settings.progress">Progress</legend>
+          <p><button type="button" id="reset" class="secondary" data-i18n="settings.reset">Reset my progress</button></p>
+          <p id="reset-status" class="hint" role="status"></p>
+        </fieldset>
+      </section>
+
+      <section id="view-about" aria-labelledby="about-title" hidden>
+        <h2 id="about-title" data-i18n="about.title">About</h2>
+        <p data-i18n="about.what"></p>
+        <p data-i18n="about.progress"></p>
+        <h3 data-i18n="about.aiTitle"></h3>
+        <p data-i18n="about.ai"></p>
+        <h3 data-i18n="about.pronunciationTitle"></h3>
+        <p data-i18n="about.pronunciation"></p>
+        <h3 data-i18n="about.sourcesTitle"></h3>
+        <p data-i18n="about.sourcesIntro"></p>
+        <ul id="about-sources" class="sources"></ul>
+        <p id="about-data-license"></p>
+        <p data-i18n="about.codeLicense"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p id="version"></p>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

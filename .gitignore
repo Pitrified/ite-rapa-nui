@@ -10,6 +10,8 @@ secrets/
 *.json
 # the built lexicon the static page loads
 !web/data/lexicon.json
+# the interface strings of the lesson page
+!web/i18n/*.json
 # plan side data (proposals, batches) is part of the record
 !plans/**/*.json
 
