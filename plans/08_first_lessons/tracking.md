@@ -15,7 +15,7 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | #  | Phase                                  | Plan                                                               | Status  |
 | -- | -------------------------------------- | ------------------------------------------------------------------ | ------- |
 | 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | done    |
-| 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | planned |
+| 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | in progress |
 | 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | planned |
 | 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | draft   |
 | 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | draft   |
@@ -37,3 +37,4 @@ Append-only. Newest at the bottom.
 - 2026-12-26 : folded in `00_start.md` Q15: release first, then check; phase 5 split into 05 release and 06 speaker check.
 - 2026-12-26 : phase 1 review: the sub-plan claimed Wiktionary usage examples, but no row has examples; corrected to the phrasebook entries. Then read the sources: Wikivoyage it is a redirect with no phrasebook; Wiktionary only thanks, yes, how are you; IDS filled no, how much, where, cave, name, statue, food. Wrote `01.1_syllabus.md` (moai without ʻ and ʻiŋoa with it, per IDS) and `01.2_check_sheet.md` (16 phrases, 10 questions); waiting for the user's review.
 - 2026-12-26 : phase 1 closed: the user approved the syllabus as written; the check sheet gained a Spanish column for the questions. Closing review: the syllabus ids were read from `data/` and the built JSON; the sentence count is left to phase 2 as stated.
+- 2026-12-26 : phase 2 review: `merge_batch` takes only four tables and never edits a row, so it gains sentences, conversations and lessons, and the ʻiŋoa and moʻai changes go through a one-off edit script; lessons point at built cards and sentences by id rather than copying them; a lesson with an unbuilt item is a build error. Sub-plan corrected.
