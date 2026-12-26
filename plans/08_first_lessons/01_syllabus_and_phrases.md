@@ -1,5 +1,5 @@
 ---
-status: planned
+status: in progress
 ---
 
 # Phase 1 - Syllabus and phrases, for review
@@ -18,7 +18,8 @@ Context: [`00_start.md`](00_start.md).
 
 ## Plan
 
-- Read the open sources for phrases: the Italian Wikivoyage phrasebook (https://it.wikivoyage.org/wiki/Rapanui, CC BY-SA) and the Wiktionary usage examples of the A1 lemmas.
+- Read the open sources for phrases: the Italian Wikivoyage phrasebook (https://it.wikivoyage.org/wiki/Rapanui, CC BY-SA) and the Wiktionary phrasebook entries' translation tables ("thank you", "what is your name", ...).
+  Corrected at the review: the data holds no usage examples (no lemma or concept has `examples`), so the Wiktionary source is the phrasebook entries.
   Read Omniglot and easterisland.travel only to cross-check a form; copy nothing from them.
   The page reads go to a `web-fetch` subagent; the reading of what it found stays here.
 - Match each draft item to the 07 rows first (`data/senses.jsonl`, `data/sentences.jsonl`), so an existing accepted sense is reused, not duplicated.
@@ -39,3 +40,8 @@ Context: [`00_start.md`](00_start.md).
 - The user has read the syllabus and approved it, or the changes asked for are in it.
 
 ## What the implementation found
+
+- The Italian Wikivoyage `Rapanui` page is a redirect to the Easter Island article, with no phrasebook; English Wikivoyage has none either.
+- English Wiktionary has Rapa Nui only for thank you, yes and how are you, all already in `data/`.
+- The IDS Rapa Nui list (CC BY 4.0, used in 07) filled most gaps; the 07 local copy was in a scratch folder since cleared, so a fresh copy of the lexibank CLDF was read (scratch only, 38 MB).
+- No source has "please", a polite "sorry", "delicious" or "I come from"; they went to the check sheet as questions.

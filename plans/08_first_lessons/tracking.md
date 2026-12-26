@@ -14,7 +14,7 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 
 | #  | Phase                                  | Plan                                                               | Status  |
 | -- | -------------------------------------- | ------------------------------------------------------------------ | ------- |
-| 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | planned |
+| 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | in progress |
 | 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | planned |
 | 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | planned |
 | 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | draft   |
@@ -35,3 +35,4 @@ Append-only. Newest at the bottom.
 - 2026-12-26 : folded in `00_start.md` Q10 to Q12: interface strings with no dependency, one clean module; reviews after lessons 4, 7, 10; respelling for English readers only.
 - 2026-12-26 : folded in `00_start.md` Q13 and Q14 (drill to `web/words/`; one language setting); wrote sub-plans 01 to 03 in full, 04 and 05 as drafts; raised Q15 (release before or after the speaker check).
 - 2026-12-26 : folded in `00_start.md` Q15: release first, then check; phase 5 split into 05 release and 06 speaker check.
+- 2026-12-26 : phase 1 review: the sub-plan claimed Wiktionary usage examples, but no row has examples; corrected to the phrasebook entries. Then read the sources: Wikivoyage it is a redirect with no phrasebook; Wiktionary only thanks, yes, how are you; IDS filled no, how much, where, cave, name, statue, food. Wrote `01.1_syllabus.md` (moai without ʻ and ʻiŋoa with it, per IDS) and `01.2_check_sheet.md` (16 phrases, 10 questions); waiting for the user's review.
