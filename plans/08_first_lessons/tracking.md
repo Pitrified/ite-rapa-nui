@@ -16,7 +16,7 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | -- | -------------------------------------- | ------------------------------------------------------------------ | ------- |
 | 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | done    |
 | 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | done    |
-| 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | planned |
+| 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | in progress |
 | 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | draft   |
 | 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | draft   |
 | 6  | Speaker check, as 0.5.x                | [`06_speaker_check.md`](06_speaker_check.md)                       | draft   |
@@ -39,3 +39,4 @@ Append-only. Newest at the bottom.
 - 2026-12-26 : phase 1 closed: the user approved the syllabus as written; the check sheet gained a Spanish column for the questions. Closing review: the syllabus ids were read from `data/` and the built JSON; the sentence count is left to phase 2 as stated.
 - 2026-12-26 : phase 2 review: `merge_batch` takes only four tables and never edits a row, so it gains sentences, conversations and lessons, and the ʻiŋoa and moʻai changes go through a one-off edit script; lessons point at built cards and sentences by id rather than copying them; a lesson with an unbuilt item is a build error. Sub-plan corrected.
 - 2026-12-26 : phase 2 done. Code (`278ed3a`): lessons table and model, respelling and emoji fields, lesson checks, merge of sentences, conversations and lessons, lessons in the build with `LessonNotBuiltError`; 283 tests. Data (`5166945`): 6 concepts, 8 lemmas, 7 senses, 15 glosses, 17 sentences, 6 conversations, 13 lessons; ʻiŋoa accepted, moʻai rejected for moai; 390 cards. Found: the drill tests assumed one conversation (fixed in the tests); Tomás failed the spelling check (now Hotu). Closing review: docs carry no stale counts; `make check` green.
+- 2026-12-26 : phase 3 review: the sub-plan holds against the code; added the page design (files, modules, exercise generation, storage keys, hash routes, tests) as the spec for the code step. Step 1 done (`8821b15`): the drill at `web/words/`, its 39 tests passing there, fixtures in `tests/web/conftest.py`.
