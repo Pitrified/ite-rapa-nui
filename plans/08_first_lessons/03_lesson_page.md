@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 3 - Lesson path and exercises on the page
@@ -77,3 +77,4 @@ Docs: `docs/guides/web_page.md` rewritten for the two pages: the lesson page as 
 - Choices made where the spec was open: sentences also get a pick-the-meaning; distractors never share a text or a meaning with the answer (so the two ʻiorana senses never meet in one question); only first tries score; finishing marks a lesson done whatever the score; reviews show "Lessons 1 to 4" as their title; the respelling shows only with the English interface (Q12); the AI badge reads "IA" in Spanish; the exchange shows "Speaker A" rather than the conversation title, which the data has in English only.
 - A module the spec did not list, `questions.js`, builds the queue apart from `exercises.js`, which only renders.
 - Lesson 1 asks 13 questions; a review draws 16 from its pool (about 55 for review 1).
+- The user tried it on a phone (served from the box over Tailscale): it works and the exercises look good; the closing exchange makes the page scroll, which goes to phase 4.

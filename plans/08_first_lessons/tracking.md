@@ -16,7 +16,7 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | -- | -------------------------------------- | ------------------------------------------------------------------ | ------- |
 | 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | done    |
 | 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | done    |
-| 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | in progress |
+| 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | done    |
 | 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | draft   |
 | 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | draft   |
 | 6  | Speaker check, as 0.5.x                | [`06_speaker_check.md`](06_speaker_check.md)                       | draft   |
@@ -41,3 +41,4 @@ Append-only. Newest at the bottom.
 - 2026-12-26 : phase 2 done. Code (`278ed3a`): lessons table and model, respelling and emoji fields, lesson checks, merge of sentences, conversations and lessons, lessons in the build with `LessonNotBuiltError`; 283 tests. Data (`5166945`): 6 concepts, 8 lemmas, 7 senses, 15 glosses, 17 sentences, 6 conversations, 13 lessons; ʻiŋoa accepted, moʻai rejected for moai; 390 cards. Found: the drill tests assumed one conversation (fixed in the tests); Tomás failed the spelling check (now Hotu). Closing review: docs carry no stale counts; `make check` green.
 - 2026-12-26 : phase 3 review: the sub-plan holds against the code; added the page design (files, modules, exercise generation, storage keys, hash routes, tests) as the spec for the code step. Step 1 done (`8821b15`): the drill at `web/words/`, its 39 tests passing there, fixtures in `tests/web/conftest.py`.
 - 2026-12-26 : phase 3 step 2 (`0869a19`): the lesson page at `web/`: path, player (meet, practice, exchange, end), five exercise types, English and Spanish interface through `web/js/i18n.js`, hash routes; 21 page tests, 304 in all. Waiting for the user's try on a phone before closing the phase.
+- 2026-12-26 : phase 3 done: the user's phone check passed (exercises look good); the exchange scrolls, carried to phase 4. Closing review: drill at `words/` and lessons at `/` both served; no doc cites a plan.
