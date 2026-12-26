@@ -7,24 +7,21 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 
 - The lessons draw on the 07 data; nothing is deleted.
 - The general-knowledge direction and the culture links are parked folders (09, 10).
+- Lessons are numbered Lesson 1, 2, ...; the order follows usefulness, not CEFR (`00_start.md` Q2, Q3).
+- The whole interface swaps between English and Spanish (`00_start.md` Q7).
 
 ## Phases
 
-Draft: the sub-plans are written once `00_start.md` Q1 to Q9 are answered.
+| #  | Phase                                  | Plan                                                               | Status  |
+| -- | -------------------------------------- | ------------------------------------------------------------------ | ------- |
+| 1  | Syllabus and phrases, for review       | [`01_syllabus_and_phrases.md`](01_syllabus_and_phrases.md)         | planned |
+| 2  | Lessons in the data model and build    | [`02_lessons_in_data.md`](02_lessons_in_data.md)                   | planned |
+| 3  | Lesson path and exercises on the page  | [`03_lesson_page.md`](03_lesson_page.md)                           | planned |
+| 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | draft   |
+| 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | draft   |
+| 6  | Speaker check, as 0.5.x                | [`06_speaker_check.md`](06_speaker_check.md)                       | draft   |
 
-| #  | Phase                                  | Plan | Status |
-| -- | -------------------------------------- | ---- | ------ |
-| 1  | Syllabus and phrases, for review       | -    | draft  |
-| 2  | Lessons in the data model and build    | -    | draft  |
-| 3  | Lesson path and exercises on the page  | -    | draft  |
-| 4  | Look: palette, type, layout            | -    | draft  |
-| 5  | Speaker check and release 0.5.0        | -    | draft  |
-
-Phase 1 reads the open phrase sources, decides the held-back spellings the lessons need, and writes the syllabus item by item (and the check sheet, per Q6); the user reviews it before any data is written.
-Phase 2 adds a lessons table (order, step, title, items as sense and sentence ids, the closing exchange), its checks and its place in the built JSON, plus the new phrase rows.
-Phase 3 makes the path and the lesson player the landing; the drill keeps working, unlinked from it (Q1 in `00_start.md`).
-Phase 4 is the visual pass, after the structure works.
-Phase 5 folds in what the speaker confirmed and ships.
+Phase 1 stops for the user's review of the syllabus; phase 3 stops for a try on a phone; phase 4 for the user's read of the look.
 
 Status values: draft / planned / in progress / done / superseded / discarded.
 
@@ -34,3 +31,7 @@ Append-only. Newest at the bottom.
 
 - 2026-12-26 : bootstrapped from the user's note; current state read (A1 77 cards, 4 sentences, 1 conversation); open phrase sources searched: the Italian Wikivoyage phrasebook is the one openly licensed lead; Q1 to Q9 raised; 09 and 10 created as parked drafts.
 - 2026-12-26 : folded in `00_start.md` Q1: the drill stays working, unlinked from the landing; serving it is decided later.
+- 2026-12-26 : folded in `00_start.md` Q2 to Q9: numbers split into one-two-three (lesson 3, ordering) and four-to-ten (lesson 8); lessons numbered, no CEFR steps; the interface in English and Spanish; the rest as recommended; raised Q10 to Q14 (how to swap the language, reviews, respelling readers, where the drill lives, one language setting).
+- 2026-12-26 : folded in `00_start.md` Q10 to Q12: interface strings with no dependency, one clean module; reviews after lessons 4, 7, 10; respelling for English readers only.
+- 2026-12-26 : folded in `00_start.md` Q13 and Q14 (drill to `web/words/`; one language setting); wrote sub-plans 01 to 03 in full, 04 and 05 as drafts; raised Q15 (release before or after the speaker check).
+- 2026-12-26 : folded in `00_start.md` Q15: release first, then check; phase 5 split into 05 release and 06 speaker check.
