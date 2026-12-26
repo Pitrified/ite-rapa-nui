@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 1 - Syllabus and phrases, for review
@@ -45,3 +45,4 @@ Context: [`00_start.md`](00_start.md).
 - English Wiktionary has Rapa Nui only for thank you, yes and how are you, all already in `data/`.
 - The IDS Rapa Nui list (CC BY 4.0, used in 07) filled most gaps; the 07 local copy was in a scratch folder since cleared, so a fresh copy of the lexibank CLDF was read (scratch only, 38 MB).
 - No source has "please", a polite "sorry", "delicious" or "I come from"; they went to the check sheet as questions.
+- At the user's review the check sheet gained the questions in Spanish, for a speaker who reads Spanish more easily.
