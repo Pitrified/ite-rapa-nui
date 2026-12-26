@@ -72,3 +72,8 @@ Docs: `docs/guides/web_page.md` rewritten for the two pages: the lesson page as 
 - The user has tried it on a phone (served locally or from the branch) and said it works.
 
 ## What the implementation found
+- Step 2 went to a subagent with this sub-plan as its spec; the main agent reviewed the modules, the screenshots at 390x844 and reran `make check` (304 tests: 39 drill, 21 lesson page).
+- `.gitignore` ignored `*.json`, so `web/i18n/*.json` needed an exception, as `web/data/lexicon.json` has.
+- Choices made where the spec was open: sentences also get a pick-the-meaning; distractors never share a text or a meaning with the answer (so the two ʻiorana senses never meet in one question); only first tries score; finishing marks a lesson done whatever the score; reviews show "Lessons 1 to 4" as their title; the respelling shows only with the English interface (Q12); the AI badge reads "IA" in Spanish; the exchange shows "Speaker A" rather than the conversation title, which the data has in English only.
+- A module the spec did not list, `questions.js`, builds the queue apart from `exercises.js`, which only renders.
+- Lesson 1 asks 13 questions; a review draws 16 from its pool (about 55 for review 1).
