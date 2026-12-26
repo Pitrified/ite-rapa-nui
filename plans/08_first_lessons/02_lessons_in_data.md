@@ -1,5 +1,5 @@
 ---
-status: in progress
+status: done
 ---
 
 # Phase 2 - Lessons in the data model and build
@@ -72,3 +72,12 @@ The code goes first, then the data, so the data is checked by the new checks.
 - The drill page still loads and its tests pass unchanged.
 
 ## What the implementation found
+- The code went to a subagent with this sub-plan as its spec; the main agent reviewed the diff and reran the checks.
+  Choices it made where the plan was open: `LessonNotBuiltError` subclasses `LexiconBuildError` and lists every hole; rejected lessons do not count in the numbering; a review may cover an earlier review; `respelling` and `emoji` must be non-blank when given.
+- The rows were written by `02.1_make_rows.py` (ids from `ite_rapa_nui.lexicon.ids`) into `02.1_batch.json` and `02.2_edits.json`, merged with `scripts/add_rows.py`, then `02.2_edit_rows.py` changed 46 lemmas, 2 senses, 46 concepts, 6 glosses and 4 sentences in place.
+  Result: 390 cards (382 + 7 new senses + ʻiŋoa), 21 sentences, 7 conversations, 13 lessons; no build warning.
+- "Tomás" in the lesson 5 exchange failed the standard spelling (no s, no á); it became Hotu.
+- The drill page tests did not pass unchanged: they assumed the first conversation was the four-line Greeting, and with seven conversations sorted by id the first is now "After a meal".
+  The tests now pick Greeting by name; the page code is unchanged.
+- detect-secrets flagged the sense ids in `02.1_make_rows.py`; that one file joined the exclude beside the data files.
+- The proposed particle ko stays proposed: the name phrases link to it, and it gets no card, as `00_start.md` Q9 asked.
