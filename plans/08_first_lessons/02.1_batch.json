@@ -1,0 +1,1489 @@
+{
+ "batch": "08_first_lessons/02",
+ "notes": [
+  "the rows of 01.1_syllabus.md; changes to existing rows are in 02.2_edits.json"
+ ],
+ "rows": {
+  "concepts": [
+   {
+    "id": "c__no-answer__5a86918cbc32",
+    "source_key": "manual:no-answer",
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-560 'no, negative'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "communication"
+    ],
+    "emoji": "👎"
+   },
+   {
+    "id": "c__how-much__40fdc8654e96",
+    "source_key": "manual:how-much",
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-620 'how many?', 17-630 'how much?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "numbers"
+    ],
+    "emoji": "💲"
+   },
+   {
+    "id": "c__where__582483b4d4c1",
+    "source_key": "manual:where",
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-660 'where?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "places"
+    ],
+    "emoji": "❓"
+   },
+   {
+    "id": "c__cave__beac66268b5e",
+    "source_key": "manual:cave",
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 1-280 'cave'",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "nature"
+    ],
+    "emoji": "🕳️"
+   },
+   {
+    "id": "c__food__54220826f0b5",
+    "source_key": "manual:food",
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 5-120 'food': kai",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "topics": [
+     "food"
+    ],
+    "emoji": "🍲"
+   },
+   {
+    "id": "c__earth-oven__bda352f9b55e",
+    "source_key": "manual:earth-oven",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the Polynesian earth oven, umu",
+    "status": "accepted",
+    "topics": [
+     "food",
+     "culture"
+    ],
+    "emoji": "🔥"
+   }
+  ],
+  "lemmas": [
+   {
+    "id": "07c5d41bf0ff1c56",
+    "text": "ʻina",
+    "language": "rap",
+    "part_of_speech": "interjection",
+    "variants": [
+     {
+      "form": "ʔina",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-17-560 'no, negative': ʔina",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "respelling": "’EE-nah"
+   },
+   {
+    "id": "2d636a56fa5ab849",
+    "text": "e hia",
+    "language": "rap",
+    "part_of_speech": "adverb",
+    "variants": [
+     {
+      "form": "e hia",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-17-620 'how many?', 17-630 'how much?': e hia",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "respelling": "eh HEE-ah"
+   },
+   {
+    "id": "134588e1fb0f0c50",
+    "text": "ʻi hē",
+    "language": "rap",
+    "part_of_speech": "adverb",
+    "variants": [
+     {
+      "form": "ʔi hē",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-17-660 'where?': ʔi hē",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "respelling": "’ee-HEH"
+   },
+   {
+    "id": "24a40e7b514c3df5",
+    "text": "ʻana",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "variants": [
+     {
+      "form": "ʔana",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-1-280 'cave': ʔana",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "respelling": "’AH-nah"
+   },
+   {
+    "id": "37f74ec32218c625",
+    "text": "moai",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "variants": [
+     {
+      "form": "moai",
+      "source": "ids"
+     }
+    ],
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-9-830 'statue': moai (Englert moai)",
+    "model": null,
+    "batch": null,
+    "status": "accepted",
+    "respelling": "moh-AI"
+   },
+   {
+    "id": "a78a8d7fb0bd2ea4",
+    "text": "umu",
+    "language": "rap",
+    "part_of_speech": "noun",
+    "variants": [],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "IDS 238-5-250 'oven' gives rona, with Englert's umu in its comment; umu is the earth oven of the curanto",
+    "status": "accepted",
+    "respelling": "OO-moo"
+   },
+   {
+    "id": "276fabc11a2ce743",
+    "text": "toʻoku",
+    "language": "rap",
+    "part_of_speech": "determiner",
+    "variants": [],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "possessive 'my' (o-class), the model's form; no source read; on the speaker check sheet",
+    "status": "accepted",
+    "respelling": "toh-’OH-koo"
+   },
+   {
+    "id": "1c5ca006f249b970",
+    "text": "toʻou",
+    "language": "rap",
+    "part_of_speech": "determiner",
+    "variants": [],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "possessive 'your' (o-class), the model's form; no source read; on the speaker check sheet",
+    "status": "accepted",
+    "respelling": "toh-’OH-oo"
+   }
+  ],
+  "senses": [
+   {
+    "id": "1ee7a8ee456f59ae",
+    "lemma_id": "07c5d41bf0ff1c56",
+    "concept_id": "c__no-answer__5a86918cbc32",
+    "is_best": true,
+    "cefr_level": "A1",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-560 'no, negative'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "9b379875edbab286",
+    "lemma_id": "2d636a56fa5ab849",
+    "concept_id": "c__how-much__40fdc8654e96",
+    "is_best": true,
+    "cefr_level": "A1",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-620 'how many?', 17-630 'how much?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "8f82093150752337",
+    "lemma_id": "134588e1fb0f0c50",
+    "concept_id": "c__where__582483b4d4c1",
+    "is_best": true,
+    "cefr_level": "A1",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-660 'where?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "baf106f15a6a1049",
+    "lemma_id": "24a40e7b514c3df5",
+    "concept_id": "c__cave__beac66268b5e",
+    "is_best": true,
+    "cefr_level": "A2",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 1-280 'cave'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ae4bd3cdd90c69c9",
+    "lemma_id": "ce4599457b30b828",
+    "concept_id": "c__food__54220826f0b5",
+    "is_best": false,
+    "cefr_level": "A1",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 5-120 'food': kai",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "c3263cfb8bd063f9",
+    "lemma_id": "a78a8d7fb0bd2ea4",
+    "concept_id": "c__earth-oven__bda352f9b55e",
+    "is_best": true,
+    "cefr_level": "A2",
+    "cefr_is_estimated": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the Polynesian earth oven, umu",
+    "status": "accepted"
+   },
+   {
+    "id": "6c8779d7e302f3f4",
+    "lemma_id": "37f74ec32218c625",
+    "concept_id": "c__statue__e2a85b3a8f54",
+    "is_best": true,
+    "cefr_level": "A2",
+    "cefr_is_estimated": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 238-9-830 'statue': moai",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   }
+  ],
+  "glosses": [
+   {
+    "id": "3433e698197df18b",
+    "concept_id": "c__no-answer__5a86918cbc32",
+    "language": "en",
+    "text": "no",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-560 'no, negative'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "76d2f294799eff55",
+    "concept_id": "c__no-answer__5a86918cbc32",
+    "language": "es",
+    "text": "no",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of IDS 17-560 'no, negative'",
+    "status": "accepted"
+   },
+   {
+    "id": "d6c77a3e0825f3b8",
+    "concept_id": "c__how-much__40fdc8654e96",
+    "language": "en",
+    "text": "how much",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-620 'how many?', 17-630 'how much?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "018e92c6e5e22f16",
+    "concept_id": "c__how-much__40fdc8654e96",
+    "language": "en",
+    "text": "how many",
+    "is_lead": false,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-620 'how many?', 17-630 'how much?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "ef026a0e84b6e0e5",
+    "concept_id": "c__how-much__40fdc8654e96",
+    "language": "es",
+    "text": "cuánto",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of IDS 17-620 'how many?', 17-630 'how much?'",
+    "status": "accepted"
+   },
+   {
+    "id": "55de4b67d645e9ff",
+    "concept_id": "c__how-much__40fdc8654e96",
+    "language": "es",
+    "text": "cuántos",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of IDS 17-620 'how many?', 17-630 'how much?'",
+    "status": "accepted"
+   },
+   {
+    "id": "03c875ae24427344",
+    "concept_id": "c__where__582483b4d4c1",
+    "language": "en",
+    "text": "where",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 17-660 'where?'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "5965def8eb1b01cd",
+    "concept_id": "c__where__582483b4d4c1",
+    "language": "es",
+    "text": "dónde",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of IDS 17-660 'where?'",
+    "status": "accepted"
+   },
+   {
+    "id": "88fcf6c29f167028",
+    "concept_id": "c__cave__beac66268b5e",
+    "language": "en",
+    "text": "cave",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 1-280 'cave'",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "248f73cdb927b0c5",
+    "concept_id": "c__cave__beac66268b5e",
+    "language": "es",
+    "text": "cueva",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of IDS 1-280 'cave'",
+    "status": "accepted"
+   },
+   {
+    "id": "541b27a2362122f0",
+    "concept_id": "c__food__54220826f0b5",
+    "language": "en",
+    "text": "food",
+    "is_lead": true,
+    "origin": "sourced",
+    "sources": [
+     "ids"
+    ],
+    "ref": "IDS 5-120 'food': kai",
+    "model": null,
+    "batch": null,
+    "status": "accepted"
+   },
+   {
+    "id": "f4c81c9f4bc2adf9",
+    "concept_id": "c__food__54220826f0b5",
+    "language": "es",
+    "text": "comida",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of IDS 5-120 'food': kai",
+    "status": "accepted"
+   },
+   {
+    "id": "872b99fa22db18cb",
+    "concept_id": "c__earth-oven__bda352f9b55e",
+    "language": "en",
+    "text": "earth oven",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the Polynesian earth oven, umu",
+    "status": "accepted"
+   },
+   {
+    "id": "a6d46b39a30ebaf8",
+    "concept_id": "c__earth-oven__bda352f9b55e",
+    "language": "es",
+    "text": "horno de tierra",
+    "is_lead": true,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of the Polynesian earth oven, umu",
+    "status": "accepted"
+   },
+   {
+    "id": "966f63bca1d43dfe",
+    "concept_id": "c__earth-oven__bda352f9b55e",
+    "language": "es",
+    "text": "curanto",
+    "is_lead": false,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "Spanish gloss of the Polynesian earth oven, umu",
+    "status": "accepted"
+   }
+  ],
+  "sentences": [
+   {
+    "id": "s__riva_riva",
+    "text": "Riva riva.",
+    "translations": {
+     "en": "Fine.",
+     "es": "Bien."
+    },
+    "lemma_ids": [
+     "13dba8e95657156b"
+    ],
+    "respelling": "REE-vah REE-vah.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__rua_mauru_uru",
+    "text": "Rua, māuru-uru.",
+    "translations": {
+     "en": "Two, thanks.",
+     "es": "Dos, gracias."
+    },
+    "lemma_ids": [
+     "178346c5bcca71b8",
+     "aa67cd85bdfc5bbb"
+    ],
+    "respelling": "ROO-ah, MAH-oo-roo OO-roo.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__e_hia",
+    "text": "E hia?",
+    "translations": {
+     "en": "How much is it?",
+     "es": "¿Cuánto es?"
+    },
+    "lemma_ids": [
+     "2d636a56fa5ab849"
+    ],
+    "respelling": "eh HEE-ah?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__iorana_rua_mauru_uru",
+    "text": "ʻIorana! Rua, māuru-uru.",
+    "translations": {
+     "en": "Hello! Two, thanks.",
+     "es": "¡Hola! Dos, gracias."
+    },
+    "lemma_ids": [
+     "b8dad07629f1503e",
+     "178346c5bcca71b8",
+     "aa67cd85bdfc5bbb"
+    ],
+    "respelling": "’ee-oh-RAH-nah! ROO-ah, MAH-oo-roo OO-roo.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__ee",
+    "text": "ʻĒē.",
+    "translations": {
+     "en": "Yes.",
+     "es": "Sí."
+    },
+    "lemma_ids": [
+     "adb8ea498fbadad4"
+    ],
+    "respelling": "’eh-EH.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__pe_he_te_kai",
+    "text": "Pe hē te kai?",
+    "translations": {
+     "en": "How is the food?",
+     "es": "¿Qué tal la comida?"
+    },
+    "lemma_ids": [
+     "63023f6856d7e7fd",
+     "5e5a558e46c5cd38",
+     "ce4599457b30b828"
+    ],
+    "respelling": "peh-HEH teh KAI?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__riva_riva_te_kai",
+    "text": "Riva riva te kai!",
+    "translations": {
+     "en": "The food is good!",
+     "es": "¡La comida está rica!"
+    },
+    "lemma_ids": [
+     "13dba8e95657156b",
+     "5e5a558e46c5cd38",
+     "ce4599457b30b828"
+    ],
+    "respelling": "REE-vah REE-vah teh KAI!",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__mauru_uru",
+    "text": "Māuru-uru!",
+    "translations": {
+     "en": "Thanks!",
+     "es": "¡Gracias!"
+    },
+    "lemma_ids": [
+     "aa67cd85bdfc5bbb"
+    ],
+    "respelling": "MAH-oo-roo OO-roo!",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__ko_ai_toou_ingoa",
+    "text": "Ko ai toʻou ʻiŋoa?",
+    "translations": {
+     "en": "What is your name?",
+     "es": "¿Cómo te llamas?"
+    },
+    "lemma_ids": [
+     "b6101856b4db57b4",
+     "2d26c4015d0432b3",
+     "1c5ca006f249b970",
+     "e398287682e91c7c"
+    ],
+    "respelling": "koh AI toh-’OH-oo ’ee-NGOH-ah?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__iorana_ko_ai_toou_ingoa",
+    "text": "ʻIorana! Ko ai toʻou ʻiŋoa?",
+    "translations": {
+     "en": "Hi! What is your name?",
+     "es": "¡Hola! ¿Cómo te llamas?"
+    },
+    "lemma_ids": [
+     "b8dad07629f1503e",
+     "b6101856b4db57b4",
+     "2d26c4015d0432b3",
+     "1c5ca006f249b970",
+     "e398287682e91c7c"
+    ],
+    "respelling": "’ee-oh-RAH-nah! koh AI toh-’OH-oo ’ee-NGOH-ah?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__ko_mia_tooku_ingoa",
+    "text": "Ko Mia toʻoku ʻiŋoa.",
+    "translations": {
+     "en": "My name is Mia.",
+     "es": "Me llamo Mia."
+    },
+    "lemma_ids": [
+     "b6101856b4db57b4",
+     "276fabc11a2ce743",
+     "e398287682e91c7c"
+    ],
+    "respelling": "koh MEE-ah toh-’OH-koo ’ee-NGOH-ah.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__ko_mia_tooku_ingoa_e_koe",
+    "text": "Ko Mia toʻoku ʻiŋoa. ʻE koe?",
+    "translations": {
+     "en": "My name is Mia. And you?",
+     "es": "Me llamo Mia. ¿Y tú?"
+    },
+    "lemma_ids": [
+     "b6101856b4db57b4",
+     "276fabc11a2ce743",
+     "e398287682e91c7c",
+     "808dd794f7a8f6f6",
+     "c9d69d00e4730f5f"
+    ],
+    "respelling": "koh MEE-ah toh-’OH-koo ’ee-NGOH-ah. ’eh KOH-eh?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__ko_hotu_tooku_ingoa",
+    "text": "Ko Hotu toʻoku ʻiŋoa.",
+    "translations": {
+     "en": "My name is Hotu.",
+     "es": "Me llamo Hotu."
+    },
+    "lemma_ids": [
+     "b6101856b4db57b4",
+     "276fabc11a2ce743",
+     "e398287682e91c7c"
+    ],
+    "respelling": "koh HOH-too toh-’OH-koo ’ee-NGOH-ah.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__e_hia_moai",
+    "text": "E hia moai?",
+    "translations": {
+     "en": "How many moai?",
+     "es": "¿Cuántos moáis?"
+    },
+    "lemma_ids": [
+     "2d636a56fa5ab849",
+     "37f74ec32218c625"
+    ],
+    "respelling": "eh HEE-ah moh-AI?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__hitu",
+    "text": "Hitu.",
+    "translations": {
+     "en": "Seven.",
+     "es": "Siete."
+    },
+    "lemma_ids": [
+     "c125fe658629e36f"
+    ],
+    "respelling": "HEE-too.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__i_he_te_vai",
+    "text": "ʻI hē te vai?",
+    "translations": {
+     "en": "Where is the water?",
+     "es": "¿Dónde está el agua?"
+    },
+    "lemma_ids": [
+     "134588e1fb0f0c50",
+     "5e5a558e46c5cd38",
+     "a643e24a2e3109da"
+    ],
+    "respelling": "’ee-HEH teh VAI?",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   },
+   {
+    "id": "s__inei",
+    "text": "Inei.",
+    "translations": {
+     "en": "Here.",
+     "es": "Aquí."
+    },
+    "lemma_ids": [
+     "3d14a431bfcf1242"
+    ],
+    "respelling": "ee-NEH-ee.",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from the lemmas it uses; see 01.1_syllabus.md",
+    "status": "accepted"
+   }
+  ],
+  "conversations": [
+   {
+    "id": "v__saying_hello",
+    "title": "Saying hello",
+    "turns": [
+     {
+      "speaker": "A",
+      "sentence_id": "s__iorana_pe_he_koe"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__riva_riva_e_koe"
+     },
+     {
+      "speaker": "A",
+      "sentence_id": "s__riva_riva"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__iorana_bye"
+     }
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from its sentences",
+    "status": "accepted"
+   },
+   {
+    "id": "v__ordering",
+    "title": "Ordering",
+    "turns": [
+     {
+      "speaker": "A",
+      "sentence_id": "s__iorana_rua_mauru_uru"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__ee"
+     },
+     {
+      "speaker": "A",
+      "sentence_id": "s__e_hia"
+     }
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from its sentences",
+    "status": "accepted"
+   },
+   {
+    "id": "v__after_a_meal",
+    "title": "After a meal",
+    "turns": [
+     {
+      "speaker": "A",
+      "sentence_id": "s__pe_he_te_kai"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__riva_riva_te_kai"
+     },
+     {
+      "speaker": "A",
+      "sentence_id": "s__mauru_uru"
+     }
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from its sentences",
+    "status": "accepted"
+   },
+   {
+    "id": "v__names",
+    "title": "Names",
+    "turns": [
+     {
+      "speaker": "A",
+      "sentence_id": "s__iorana_ko_ai_toou_ingoa"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__ko_mia_tooku_ingoa_e_koe"
+     },
+     {
+      "speaker": "A",
+      "sentence_id": "s__ko_hotu_tooku_ingoa"
+     }
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from its sentences",
+    "status": "accepted"
+   },
+   {
+    "id": "v__counting_moai",
+    "title": "Counting moai",
+    "turns": [
+     {
+      "speaker": "A",
+      "sentence_id": "s__e_hia_moai"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__hitu"
+     }
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from its sentences",
+    "status": "accepted"
+   },
+   {
+    "id": "v__asking_the_way",
+    "title": "Asking the way",
+    "turns": [
+     {
+      "speaker": "A",
+      "sentence_id": "s__i_he_te_vai"
+     },
+     {
+      "speaker": "B",
+      "sentence_id": "s__inei"
+     },
+     {
+      "speaker": "A",
+      "sentence_id": "s__mauru_uru"
+     }
+    ],
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "composed for the lessons from its sentences",
+    "status": "accepted"
+   }
+  ],
+  "lessons": [
+   {
+    "id": "l__iorana",
+    "number": 1,
+    "kind": "lesson",
+    "title": {
+     "en": "ʻIorana",
+     "es": "ʻIorana"
+    },
+    "emoji": "👋",
+    "exchange": "v__saying_hello",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "3beca916b870861e",
+     "d789585f623d1895",
+     "s__iorana_pe_he_koe",
+     "e9d65df78d904cf1",
+     "s__riva_riva_e_koe"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__thanks_and_yes",
+    "number": 2,
+    "kind": "lesson",
+    "title": {
+     "en": "Thanks and yes",
+     "es": "Gracias y sí"
+    },
+    "emoji": "🙏",
+    "exchange": "v__greeting",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "d2a86396bd1cc4c7",
+     "88eb2d56efe6ddd7",
+     "1ee7a8ee456f59ae",
+     "s__riva_riva_mauru_uru"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__one_two_three",
+    "number": 3,
+    "kind": "lesson",
+    "title": {
+     "en": "One, two, three",
+     "es": "Uno, dos, tres"
+    },
+    "emoji": "🛒",
+    "exchange": "v__ordering",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "0111736aafbbe2be",
+     "c3aca31a699bae4c",
+     "900474c226dcd1a1",
+     "9b379875edbab286",
+     "s__rua_mauru_uru",
+     "s__e_hia"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__at_the_table",
+    "number": 4,
+    "kind": "lesson",
+    "title": {
+     "en": "At the table",
+     "es": "En la mesa"
+    },
+    "emoji": "🍽️",
+    "exchange": "v__after_a_meal",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "30daab3908ec154d",
+     "ae4bd3cdd90c69c9",
+     "91da89f3ef275c52",
+     "d491e509530d0bf2",
+     "227f2cfd1842b71c",
+     "c09b8e957eca7d28",
+     "s__riva_riva_te_kai"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__review_1",
+    "number": 5,
+    "kind": "review",
+    "title": {
+     "en": "Review",
+     "es": "Repaso"
+    },
+    "emoji": "🔁",
+    "exchange": null,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [],
+    "covers": [
+     "l__iorana",
+     "l__thanks_and_yes",
+     "l__one_two_three",
+     "l__at_the_table"
+    ]
+   },
+   {
+    "id": "l__who_i_am",
+    "number": 6,
+    "kind": "lesson",
+    "title": {
+     "en": "Who I am",
+     "es": "Quién soy"
+    },
+    "emoji": "🙋",
+    "exchange": "v__names",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "a7684a1b6f9b3d01",
+     "78ac55b22881c402",
+     "648ffff369a0bd6e",
+     "s__ko_ai_toou_ingoa",
+     "s__ko_mia_tooku_ingoa"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__words_you_will_see",
+    "number": 7,
+    "kind": "lesson",
+    "title": {
+     "en": "Words you will see",
+     "es": "Palabras que verás"
+    },
+    "emoji": "🗿",
+    "exchange": null,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "6c8779d7e302f3f4",
+     "22b97239815d858a",
+     "4204488d57407a89",
+     "daa130e389827b64",
+     "ce09b650a5927e38",
+     "c9ec6bd38a92f3ac",
+     "1b7c5a58284c47b1",
+     "c3263cfb8bd063f9"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__sea_and_land",
+    "number": 8,
+    "kind": "lesson",
+    "title": {
+     "en": "Sea and land",
+     "es": "Mar y tierra"
+    },
+    "emoji": "🌊",
+    "exchange": null,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "c21ff30f76e5fffe",
+     "5d7b4e00206a6fbb",
+     "5afbde989b99670b",
+     "75b1a7865b94ec33",
+     "752d276cafb79a34",
+     "baf106f15a6a1049",
+     "55e669744356cb5b",
+     "6f7aa64c5b1da0fb"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__review_2",
+    "number": 9,
+    "kind": "review",
+    "title": {
+     "en": "Review",
+     "es": "Repaso"
+    },
+    "emoji": "🔁",
+    "exchange": null,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [],
+    "covers": [
+     "l__who_i_am",
+     "l__words_you_will_see",
+     "l__sea_and_land"
+    ]
+   },
+   {
+    "id": "l__four_to_ten",
+    "number": 10,
+    "kind": "lesson",
+    "title": {
+     "en": "Numbers four to ten",
+     "es": "Números del cuatro al diez"
+    },
+    "emoji": "🔢",
+    "exchange": "v__counting_moai",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "e35982bc55b1aa03",
+     "62a6cd587fd840d9",
+     "4aba56ffa02e5e2c",
+     "aa7559e39f09e1ac",
+     "b8b14a576abbb27d",
+     "88c4c76a960496d6",
+     "f4988b700dbac6ce"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__people",
+    "number": 11,
+    "kind": "lesson",
+    "title": {
+     "en": "People",
+     "es": "Personas"
+    },
+    "emoji": "👪",
+    "exchange": null,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "4f60f7ac1c060e6a",
+     "65eb4ebcca827c37",
+     "1a527c88d2b1aa73",
+     "09bcd76aff4c5417",
+     "3cd20a07d7c83630",
+     "70fa6d3383290bc2"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__getting_around",
+    "number": 12,
+    "kind": "lesson",
+    "title": {
+     "en": "Getting around",
+     "es": "Moverse"
+    },
+    "emoji": "🧭",
+    "exchange": "v__asking_the_way",
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [
+     "63ae0efe8cb8bbf2",
+     "d34380b045ea70d6",
+     "8f82093150752337",
+     "0c57daa4812f5067",
+     "008996704867bc58",
+     "e25be6136f7c12e5",
+     "s__i_he_te_vai"
+    ],
+    "covers": []
+   },
+   {
+    "id": "l__review_3",
+    "number": 13,
+    "kind": "review",
+    "title": {
+     "en": "Review",
+     "es": "Repaso"
+    },
+    "emoji": "🔁",
+    "exchange": null,
+    "origin": "ai_generated",
+    "sources": [
+     "llm"
+    ],
+    "model": "claude-opus-5-5",
+    "batch": "08_first_lessons/02",
+    "ref": "the lesson path of 01.1_syllabus.md, approved by the user",
+    "status": "accepted",
+    "items": [],
+    "covers": [
+     "l__four_to_ten",
+     "l__people",
+     "l__getting_around"
+    ]
+   }
+  ]
+ }
+}

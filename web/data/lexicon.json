@@ -3,7 +3,7 @@
  "cards": [
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🛣️",
    "glosses": {
     "en": {
      "lead": "road",
@@ -19,7 +19,7 @@
    "lemma_id": "695e7d14f7c93a3e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "AH-rah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -31,7 +31,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "1️⃣",
    "glosses": {
     "en": {
      "lead": "one",
@@ -47,7 +47,7 @@
    "lemma_id": "5fa70bcc91217193",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "TAH-hee",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -283,7 +283,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🤝",
    "glosses": {
     "en": {
      "lead": "friend",
@@ -299,7 +299,7 @@
    "lemma_id": "70af48eaac3072d7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "HOH-ah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -422,7 +422,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "📍",
    "glosses": {
     "en": {
      "lead": "here",
@@ -438,7 +438,7 @@
    "lemma_id": "3d14a431bfcf1242",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "ee-NEH-ee",
    "sources": [
     "wiktionary-en"
    ],
@@ -884,7 +884,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "5️⃣",
    "glosses": {
     "en": {
      "lead": "five",
@@ -940,7 +940,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "2️⃣",
    "glosses": {
     "en": {
      "lead": "two",
@@ -1022,7 +1022,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🧒",
    "glosses": {
     "en": {
      "lead": "child",
@@ -1038,7 +1038,7 @@
    "lemma_id": "508a36ff012db992",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "POH-kee",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -1051,7 +1051,7 @@
   },
   {
    "cefr_level": "C1",
-   "emoji": null,
+   "emoji": "🐦",
    "glosses": {
     "en": {
      "lead": "birdman",
@@ -1069,7 +1069,7 @@
    "lemma_id": "18ad56341757aa58",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "tah-NGAH-tah MAH-noo",
    "sources": [
     "wiktionary-en"
    ],
@@ -1133,6 +1133,33 @@
    "topics": []
   },
   {
+   "cefr_level": "A1",
+   "emoji": "👎",
+   "glosses": {
+    "en": {
+     "lead": "no",
+     "others": []
+    },
+    "es": {
+     "lead": "no",
+     "others": []
+    }
+   },
+   "id": "1ee7a8ee456f59ae",
+   "ipa": null,
+   "lemma_id": "07c5d41bf0ff1c56",
+   "origin": "ai_generated",
+   "part_of_speech": "interjection",
+   "respelling": "’EE-nah",
+   "sources": [
+    "ids"
+   ],
+   "text": "ʻina",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
    "cefr_level": "B2",
    "emoji": null,
    "glosses": {
@@ -1159,7 +1186,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🐟",
    "glosses": {
     "en": {
      "lead": "fish",
@@ -1177,7 +1204,7 @@
    "lemma_id": "8f978090694fe416",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "EE-kah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1219,7 +1246,7 @@
   },
   {
    "cefr_level": "C1",
-   "emoji": null,
+   "emoji": "🪨",
    "glosses": {
     "en": {
      "lead": "stone platform",
@@ -1239,7 +1266,7 @@
    "lemma_id": "895a001f7a364ff7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "AH-hoo",
    "sources": [
     "wiktionary-en"
    ],
@@ -1809,7 +1836,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🍴",
    "glosses": {
     "en": {
      "lead": "eat",
@@ -1825,7 +1852,7 @@
    "lemma_id": "ce4599457b30b828",
    "origin": "ai_generated",
    "part_of_speech": "verb",
-   "respelling": null,
+   "respelling": "KAI",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2224,7 +2251,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👋",
    "glosses": {
     "en": {
      "lead": "hello",
@@ -2242,7 +2269,7 @@
    "lemma_id": "b8dad07629f1503e",
    "origin": "ai_generated",
    "part_of_speech": "interjection",
-   "respelling": null,
+   "respelling": "’ee-oh-RAH-nah",
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -2280,7 +2307,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👩‍👧",
    "glosses": {
     "en": {
      "lead": "mother",
@@ -2296,7 +2323,7 @@
    "lemma_id": "02e6da0e0a0a428c",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "mah-TOO-’ah vah-HEE-neh",
    "sources": [
     "wiktionary-en"
    ],
@@ -2585,7 +2612,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🏝️",
    "glosses": {
     "en": {
      "lead": "Easter Island",
@@ -2603,7 +2630,7 @@
    "lemma_id": "ae9f1fbd71a18965",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
-   "respelling": null,
+   "respelling": "RAH-pah NOO-ee",
    "sources": [
     "wiktionary-en"
    ],
@@ -2973,7 +3000,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "6️⃣",
    "glosses": {
     "en": {
      "lead": "six",
@@ -2989,7 +3016,7 @@
    "lemma_id": "5c7616a9eb3f5cb0",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "OH-noh",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3239,7 +3266,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🧑",
    "glosses": {
     "en": {
      "lead": "person",
@@ -3259,7 +3286,7 @@
    "lemma_id": "7abea5aaf7c175b6",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "tah-NGAH-tah",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -3483,7 +3510,7 @@
    "lemma_id": "695e7d14f7c93a3e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "AH-rah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3523,7 +3550,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🐘",
    "glosses": {
     "en": {
      "lead": "big",
@@ -3543,7 +3570,7 @@
    "lemma_id": "5d467fe135c1eb23",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
-   "respelling": null,
+   "respelling": "NOO-ee",
    "sources": [
     "wiktionary-en"
    ],
@@ -3595,7 +3622,7 @@
    "lemma_id": "62c2087a1c1a1de9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
-   "respelling": null,
+   "respelling": "TOO-’oo",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3749,7 +3776,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "☀️",
    "glosses": {
     "en": {
      "lead": "sun",
@@ -3765,7 +3792,7 @@
    "lemma_id": "002099e573bf667a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "rah-’AH",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3856,7 +3883,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🐜",
    "glosses": {
     "en": {
      "lead": "small",
@@ -3883,7 +3910,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🌱",
    "glosses": {
     "en": {
      "lead": "land",
@@ -3899,7 +3926,7 @@
    "lemma_id": "4571d3e286fc9a81",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "heh-NOO-ah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3991,7 +4018,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "5️⃣",
    "glosses": {
     "en": {
      "lead": "five",
@@ -4007,7 +4034,7 @@
    "lemma_id": "57ff7bc14f4923b8",
    "origin": "sourced",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "REE-mah",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4106,7 +4133,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🚶",
    "glosses": {
     "en": {
      "lead": "go",
@@ -4122,7 +4149,7 @@
    "lemma_id": "4fbd57c8ed6df7bb",
    "origin": "ai_generated",
    "part_of_speech": "verb",
-   "respelling": null,
+   "respelling": "OH-hoh",
    "sources": [
     "ids"
    ],
@@ -4189,6 +4216,34 @@
    ]
   },
   {
+   "cefr_level": "A1",
+   "emoji": "🏷️",
+   "glosses": {
+    "en": {
+     "lead": "name",
+     "others": []
+    },
+    "es": {
+     "lead": "nombre",
+     "others": []
+    }
+   },
+   "id": "648ffff369a0bd6e",
+   "ipa": null,
+   "lemma_id": "e398287682e91c7c",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "respelling": "’ee-NGOH-ah",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "ʻiŋoa",
+   "topics": [
+    "communication"
+   ]
+  },
+  {
    "cefr_level": "A2",
    "emoji": null,
    "glosses": {
@@ -4220,7 +4275,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👩",
    "glosses": {
     "en": {
      "lead": "woman",
@@ -4236,7 +4291,7 @@
    "lemma_id": "174a7f3b02419739",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "VEE-’eh",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4412,6 +4467,39 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": "🗿",
+   "glosses": {
+    "en": {
+     "lead": "statue",
+     "others": [
+      "moai"
+     ]
+    },
+    "es": {
+     "lead": "estatua",
+     "others": [
+      "moái"
+     ]
+    }
+   },
+   "id": "6c8779d7e302f3f4",
+   "ipa": null,
+   "lemma_id": "37f74ec32218c625",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "respelling": "moh-AI",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "moai",
+   "topics": [
+    "culture",
+    "objects"
+   ]
+  },
+  {
+   "cefr_level": "A2",
    "emoji": null,
    "glosses": {
     "en": {
@@ -4430,7 +4518,7 @@
    "lemma_id": "508a36ff012db992",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "POH-kee",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4524,7 +4612,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🐜",
    "glosses": {
     "en": {
      "lead": "small",
@@ -4542,7 +4630,7 @@
    "lemma_id": "007df97a9207e9a2",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
-   "respelling": null,
+   "respelling": "EE-tee",
    "sources": [
     "wiktionary-en"
    ],
@@ -4611,7 +4699,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👨‍👧",
    "glosses": {
     "en": {
      "lead": "father",
@@ -4627,7 +4715,7 @@
    "lemma_id": "6b9249a42570ef44",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "mah-TOO-’ah TAH-neh",
    "sources": [
     "wiktionary-en"
    ],
@@ -4906,7 +4994,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🏝️",
    "glosses": {
     "en": {
      "lead": "island",
@@ -4926,7 +5014,7 @@
    "lemma_id": "639a922767df9d2e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "MOH-too",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4967,7 +5055,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🌙",
    "glosses": {
     "en": {
      "lead": "moon",
@@ -4983,7 +5071,7 @@
    "lemma_id": "e0b7a9186d201a3f",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "mah-HEE-nah",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5102,7 +5190,7 @@
    "lemma_id": "c9d69d00e4730f5f",
    "origin": "sourced",
    "part_of_speech": "pronoun",
-   "respelling": null,
+   "respelling": "KOH-eh",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5270,7 +5358,7 @@
    "lemma_id": "002099e573bf667a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "rah-’AH",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5681,7 +5769,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "9️⃣",
    "glosses": {
     "en": {
      "lead": "nine",
@@ -5697,7 +5785,7 @@
    "lemma_id": "9e1a70f91b3aa72b",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "EE-vah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5709,7 +5797,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👍",
    "glosses": {
     "en": {
      "lead": "yes",
@@ -5725,7 +5813,7 @@
    "lemma_id": "adb8ea498fbadad4",
    "origin": "ai_generated",
    "part_of_speech": "particle",
-   "respelling": null,
+   "respelling": "’eh-EH",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5781,7 +5869,7 @@
    "lemma_id": "4571d3e286fc9a81",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "heh-NOO-ah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5793,7 +5881,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👨‍👧",
    "glosses": {
     "en": {
      "lead": "father",
@@ -5960,7 +6048,34 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "❓",
+   "glosses": {
+    "en": {
+     "lead": "where",
+     "others": []
+    },
+    "es": {
+     "lead": "dónde",
+     "others": []
+    }
+   },
+   "id": "8f82093150752337",
+   "ipa": null,
+   "lemma_id": "134588e1fb0f0c50",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "respelling": "’ee-HEH",
+   "sources": [
+    "ids"
+   ],
+   "text": "ʻi hē",
+   "topics": [
+    "places"
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "emoji": "3️⃣",
    "glosses": {
     "en": {
      "lead": "three",
@@ -5976,7 +6091,7 @@
    "lemma_id": "9805cb88fffa5882",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "TOH-roo",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6045,7 +6160,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🥤",
    "glosses": {
     "en": {
      "lead": "drink",
@@ -6061,7 +6176,7 @@
    "lemma_id": "36d76cb82e083564",
    "origin": "ai_generated",
    "part_of_speech": "verb",
-   "respelling": null,
+   "respelling": "OO-noo",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6227,7 +6342,7 @@
    "lemma_id": "d2c5c4e1b7c62993",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "HAH",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6488,6 +6603,37 @@
    ]
   },
   {
+   "cefr_level": "A1",
+   "emoji": "💲",
+   "glosses": {
+    "en": {
+     "lead": "how much",
+     "others": [
+      "how many"
+     ]
+    },
+    "es": {
+     "lead": "cuánto",
+     "others": [
+      "cuántos"
+     ]
+    }
+   },
+   "id": "9b379875edbab286",
+   "ipa": null,
+   "lemma_id": "2d636a56fa5ab849",
+   "origin": "ai_generated",
+   "part_of_speech": "adverb",
+   "respelling": "eh HEE-ah",
+   "sources": [
+    "ids"
+   ],
+   "text": "e hia",
+   "topics": [
+    "numbers"
+   ]
+  },
+  {
    "cefr_level": "C2",
    "emoji": null,
    "glosses": {
@@ -6534,7 +6680,7 @@
    "lemma_id": "57ff7bc14f4923b8",
    "origin": "sourced",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "REE-mah",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -6659,7 +6805,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👩‍👧",
    "glosses": {
     "en": {
      "lead": "mother",
@@ -6686,7 +6832,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🔟",
    "glosses": {
     "en": {
      "lead": "ten",
@@ -6874,7 +7020,7 @@
    "lemma_id": "31c5de80c9c7a7e6",
    "origin": "sourced",
    "part_of_speech": "pronoun",
-   "respelling": null,
+   "respelling": "OW",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -6885,7 +7031,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "7️⃣",
    "glosses": {
     "en": {
      "lead": "seven",
@@ -6901,7 +7047,7 @@
    "lemma_id": "c125fe658629e36f",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "HEE-too",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7106,6 +7252,34 @@
    "topics": []
   },
   {
+   "cefr_level": "A1",
+   "emoji": "🍲",
+   "glosses": {
+    "en": {
+     "lead": "food",
+     "others": []
+    },
+    "es": {
+     "lead": "comida",
+     "others": []
+    }
+   },
+   "id": "ae4bd3cdd90c69c9",
+   "ipa": null,
+   "lemma_id": "ce4599457b30b828",
+   "origin": "ai_generated",
+   "part_of_speech": "verb",
+   "respelling": "KAI",
+   "sources": [
+    "ids",
+    "wiktionary-en"
+   ],
+   "text": "kai",
+   "topics": [
+    "food"
+   ]
+  },
+  {
    "cefr_level": "C1",
    "emoji": null,
    "glosses": {
@@ -7295,7 +7469,7 @@
    "lemma_id": "62c2087a1c1a1de9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
-   "respelling": null,
+   "respelling": "TOO-’oo",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7389,7 +7563,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "8️⃣",
    "glosses": {
     "en": {
      "lead": "eight",
@@ -7405,7 +7579,7 @@
    "lemma_id": "a4e28ba50cacc731",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "VAH-’oo",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7497,6 +7671,33 @@
    "text": "ʻau",
    "topics": [
     "body"
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "emoji": "🕳️",
+   "glosses": {
+    "en": {
+     "lead": "cave",
+     "others": []
+    },
+    "es": {
+     "lead": "cueva",
+     "others": []
+    }
+   },
+   "id": "baf106f15a6a1049",
+   "ipa": null,
+   "lemma_id": "24a40e7b514c3df5",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "respelling": "’AH-nah",
+   "sources": [
+    "ids"
+   ],
+   "text": "ʻana",
+   "topics": [
+    "nature"
    ]
   },
   {
@@ -7656,7 +7857,7 @@
    "lemma_id": "508a36ff012db992",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "POH-kee",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7694,7 +7895,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🐔",
    "glosses": {
     "en": {
      "lead": "chicken",
@@ -7712,7 +7913,7 @@
    "lemma_id": "b0e864c2a1901e4e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "MOH-ah",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7781,7 +7982,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🌊",
    "glosses": {
     "en": {
      "lead": "sea",
@@ -7797,7 +7998,7 @@
    "lemma_id": "c9f366b10d086d94",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "TAI",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7825,7 +8026,7 @@
    "lemma_id": "174a7f3b02419739",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "VEE-’eh",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7837,8 +8038,36 @@
    ]
   },
   {
+   "cefr_level": "A2",
+   "emoji": "🔥",
+   "glosses": {
+    "en": {
+     "lead": "earth oven",
+     "others": []
+    },
+    "es": {
+     "lead": "horno de tierra",
+     "others": [
+      "curanto"
+     ]
+    }
+   },
+   "id": "c3263cfb8bd063f9",
+   "ipa": null,
+   "lemma_id": "a78a8d7fb0bd2ea4",
+   "origin": "ai_generated",
+   "part_of_speech": "noun",
+   "respelling": "OO-moo",
+   "sources": [],
+   "text": "umu",
+   "topics": [
+    "culture",
+    "food"
+   ]
+  },
+  {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "2️⃣",
    "glosses": {
     "en": {
      "lead": "two",
@@ -7854,7 +8083,7 @@
    "lemma_id": "178346c5bcca71b8",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "ROO-ah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8115,7 +8344,7 @@
   },
   {
    "cefr_level": "C2",
-   "emoji": null,
+   "emoji": "✨",
    "glosses": {
     "en": {
      "lead": "creator god",
@@ -8136,7 +8365,7 @@
    "lemma_id": "6cf0d31cedf1d7b4",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
-   "respelling": null,
+   "respelling": "mah-keh-MAH-keh",
    "sources": [
     "wiktionary-en"
    ],
@@ -8215,7 +8444,7 @@
    "lemma_id": "ae9f1fbd71a18965",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
-   "respelling": null,
+   "respelling": "RAH-pah NOO-ee",
    "sources": [
     "wiktionary-en"
    ],
@@ -8256,7 +8485,7 @@
   },
   {
    "cefr_level": "C1",
-   "emoji": null,
+   "emoji": "🎉",
    "glosses": {
     "en": {
      "lead": "Tapati festival",
@@ -8276,7 +8505,7 @@
    "lemma_id": "484d3db29deb8dd6",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
-   "respelling": null,
+   "respelling": "tah-PAH-tee",
    "sources": [
     "wiktionary-en"
    ],
@@ -8592,7 +8821,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🙏",
    "glosses": {
     "en": {
      "lead": "thank you",
@@ -8610,7 +8839,7 @@
    "lemma_id": "aa67cd85bdfc5bbb",
    "origin": "ai_generated",
    "part_of_speech": "interjection",
-   "respelling": null,
+   "respelling": "MAH-oo-roo OO-roo",
    "sources": [
     "wiktionary-en"
    ],
@@ -8648,7 +8877,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👋",
    "glosses": {
     "en": {
      "lead": "come",
@@ -8664,7 +8893,7 @@
    "lemma_id": "62c2087a1c1a1de9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
-   "respelling": null,
+   "respelling": "TOO-’oo",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8676,7 +8905,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "💧",
    "glosses": {
     "en": {
      "lead": "water",
@@ -8692,7 +8921,7 @@
    "lemma_id": "a643e24a2e3109da",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "VAI",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8705,7 +8934,7 @@
   },
   {
    "cefr_level": "C1",
-   "emoji": null,
+   "emoji": "👩‍👧",
    "glosses": {
     "en": {
      "lead": "mother",
@@ -8815,7 +9044,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "👋",
    "glosses": {
     "en": {
      "lead": "goodbye",
@@ -8831,7 +9060,7 @@
    "lemma_id": "b8dad07629f1503e",
    "origin": "ai_generated",
    "part_of_speech": "interjection",
-   "respelling": null,
+   "respelling": "’ee-oh-RAH-nah",
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -8899,7 +9128,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "🗣️",
    "glosses": {
     "en": {
      "lead": "Rapa Nui language",
@@ -8915,7 +9144,7 @@
    "lemma_id": "ae9f1fbd71a18965",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
-   "respelling": null,
+   "respelling": "RAH-pah NOO-ee",
    "sources": [
     "wiktionary-en"
    ],
@@ -9297,7 +9526,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🏠",
    "glosses": {
     "en": {
      "lead": "house",
@@ -9315,7 +9544,7 @@
    "lemma_id": "e42e5d21a26532fb",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "HAH-reh",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9353,7 +9582,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "4️⃣",
    "glosses": {
     "en": {
      "lead": "four",
@@ -9369,7 +9598,7 @@
    "lemma_id": "d2c5c4e1b7c62993",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "HAH",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9527,7 +9756,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "1️⃣",
    "glosses": {
     "en": {
      "lead": "one",
@@ -9584,7 +9813,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "4️⃣",
    "glosses": {
     "en": {
      "lead": "four",
@@ -9662,7 +9891,7 @@
    "lemma_id": "4571d3e286fc9a81",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "heh-NOO-ah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9674,7 +9903,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🙂",
    "glosses": {
     "en": {
      "lead": "good",
@@ -9694,7 +9923,7 @@
    "lemma_id": "13dba8e95657156b",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
-   "respelling": null,
+   "respelling": "REE-vah",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9984,7 +10213,7 @@
   },
   {
    "cefr_level": "C1",
-   "emoji": null,
+   "emoji": "👨‍👧",
    "glosses": {
     "en": {
      "lead": "father",
@@ -10148,7 +10377,7 @@
   },
   {
    "cefr_level": "A1",
-   "emoji": null,
+   "emoji": "🔟",
    "glosses": {
     "en": {
      "lead": "ten",
@@ -10164,7 +10393,7 @@
    "lemma_id": "2a18ea857c3e06f8",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
-   "respelling": null,
+   "respelling": "HOH-’eh ’ah-HOO-roo",
    "sources": [
     "wiktionary-en"
    ],
@@ -10303,7 +10532,7 @@
    "lemma_id": "c9f366b10d086d94",
    "origin": "ai_generated",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "TAI",
    "sources": [
     "ids",
     "wiktionary-en"
@@ -10536,7 +10765,7 @@
   },
   {
    "cefr_level": "A2",
-   "emoji": null,
+   "emoji": "📍",
    "glosses": {
     "en": {
      "lead": "here",
@@ -10607,7 +10836,7 @@
    "lemma_id": "b0e864c2a1901e4e",
    "origin": "sourced",
    "part_of_speech": "noun",
-   "respelling": null,
+   "respelling": "MOH-ah",
    "sources": [
     "ids",
     "wiktionary-en",
@@ -10680,6 +10909,62 @@
  ],
  "conversations": [
   {
+   "cefr_level": "A2",
+   "id": "v__after_a_meal",
+   "origin": "ai_generated",
+   "title": "After a meal",
+   "turns": [
+    {
+     "sentence_id": "s__pe_he_te_kai",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__riva_riva_te_kai",
+     "speaker": "B"
+    },
+    {
+     "sentence_id": "s__mauru_uru",
+     "speaker": "A"
+    }
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "id": "v__asking_the_way",
+   "origin": "ai_generated",
+   "title": "Asking the way",
+   "turns": [
+    {
+     "sentence_id": "s__i_he_te_vai",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__inei",
+     "speaker": "B"
+    },
+    {
+     "sentence_id": "s__mauru_uru",
+     "speaker": "A"
+    }
+   ]
+  },
+  {
+   "cefr_level": "A2",
+   "id": "v__counting_moai",
+   "origin": "ai_generated",
+   "title": "Counting moai",
+   "turns": [
+    {
+     "sentence_id": "s__e_hia_moai",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__hitu",
+     "speaker": "B"
+    }
+   ]
+  },
+  {
    "cefr_level": "A1",
    "id": "v__greeting",
    "origin": "ai_generated",
@@ -10702,18 +10987,453 @@
      "speaker": "B"
     }
    ]
+  },
+  {
+   "cefr_level": null,
+   "id": "v__names",
+   "origin": "ai_generated",
+   "title": "Names",
+   "turns": [
+    {
+     "sentence_id": "s__iorana_ko_ai_toou_ingoa",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__ko_mia_tooku_ingoa_e_koe",
+     "speaker": "B"
+    },
+    {
+     "sentence_id": "s__ko_hotu_tooku_ingoa",
+     "speaker": "A"
+    }
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "id": "v__ordering",
+   "origin": "ai_generated",
+   "title": "Ordering",
+   "turns": [
+    {
+     "sentence_id": "s__iorana_rua_mauru_uru",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__ee",
+     "speaker": "B"
+    },
+    {
+     "sentence_id": "s__e_hia",
+     "speaker": "A"
+    }
+   ]
+  },
+  {
+   "cefr_level": "A1",
+   "id": "v__saying_hello",
+   "origin": "ai_generated",
+   "title": "Saying hello",
+   "turns": [
+    {
+     "sentence_id": "s__iorana_pe_he_koe",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__riva_riva_e_koe",
+     "speaker": "B"
+    },
+    {
+     "sentence_id": "s__riva_riva",
+     "speaker": "A"
+    },
+    {
+     "sentence_id": "s__iorana_bye",
+     "speaker": "B"
+    }
+   ]
   }
  ],
  "data_license": "CC BY-SA 4.0",
- "lessons": [],
+ "lessons": [
+  {
+   "covers": [],
+   "emoji": "👋",
+   "exchange": "v__saying_hello",
+   "id": "l__iorana",
+   "items": [
+    "3beca916b870861e",
+    "d789585f623d1895",
+    "s__iorana_pe_he_koe",
+    "e9d65df78d904cf1",
+    "s__riva_riva_e_koe"
+   ],
+   "kind": "lesson",
+   "number": 1,
+   "origin": "ai_generated",
+   "title": {
+    "en": "ʻIorana",
+    "es": "ʻIorana"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🙏",
+   "exchange": "v__greeting",
+   "id": "l__thanks_and_yes",
+   "items": [
+    "d2a86396bd1cc4c7",
+    "88eb2d56efe6ddd7",
+    "1ee7a8ee456f59ae",
+    "s__riva_riva_mauru_uru"
+   ],
+   "kind": "lesson",
+   "number": 2,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Thanks and yes",
+    "es": "Gracias y sí"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🛒",
+   "exchange": "v__ordering",
+   "id": "l__one_two_three",
+   "items": [
+    "0111736aafbbe2be",
+    "c3aca31a699bae4c",
+    "900474c226dcd1a1",
+    "9b379875edbab286",
+    "s__rua_mauru_uru",
+    "s__e_hia"
+   ],
+   "kind": "lesson",
+   "number": 3,
+   "origin": "ai_generated",
+   "title": {
+    "en": "One, two, three",
+    "es": "Uno, dos, tres"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🍽️",
+   "exchange": "v__after_a_meal",
+   "id": "l__at_the_table",
+   "items": [
+    "30daab3908ec154d",
+    "ae4bd3cdd90c69c9",
+    "91da89f3ef275c52",
+    "d491e509530d0bf2",
+    "227f2cfd1842b71c",
+    "c09b8e957eca7d28",
+    "s__riva_riva_te_kai"
+   ],
+   "kind": "lesson",
+   "number": 4,
+   "origin": "ai_generated",
+   "title": {
+    "en": "At the table",
+    "es": "En la mesa"
+   }
+  },
+  {
+   "covers": [
+    "l__iorana",
+    "l__thanks_and_yes",
+    "l__one_two_three",
+    "l__at_the_table"
+   ],
+   "emoji": "🔁",
+   "exchange": null,
+   "id": "l__review_1",
+   "items": [],
+   "kind": "review",
+   "number": 5,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Review",
+    "es": "Repaso"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🙋",
+   "exchange": "v__names",
+   "id": "l__who_i_am",
+   "items": [
+    "a7684a1b6f9b3d01",
+    "78ac55b22881c402",
+    "648ffff369a0bd6e",
+    "s__ko_ai_toou_ingoa",
+    "s__ko_mia_tooku_ingoa"
+   ],
+   "kind": "lesson",
+   "number": 6,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Who I am",
+    "es": "Quién soy"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🗿",
+   "exchange": null,
+   "id": "l__words_you_will_see",
+   "items": [
+    "6c8779d7e302f3f4",
+    "22b97239815d858a",
+    "4204488d57407a89",
+    "daa130e389827b64",
+    "ce09b650a5927e38",
+    "c9ec6bd38a92f3ac",
+    "1b7c5a58284c47b1",
+    "c3263cfb8bd063f9"
+   ],
+   "kind": "lesson",
+   "number": 7,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Words you will see",
+    "es": "Palabras que verás"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🌊",
+   "exchange": null,
+   "id": "l__sea_and_land",
+   "items": [
+    "c21ff30f76e5fffe",
+    "5d7b4e00206a6fbb",
+    "5afbde989b99670b",
+    "75b1a7865b94ec33",
+    "752d276cafb79a34",
+    "baf106f15a6a1049",
+    "55e669744356cb5b",
+    "6f7aa64c5b1da0fb"
+   ],
+   "kind": "lesson",
+   "number": 8,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Sea and land",
+    "es": "Mar y tierra"
+   }
+  },
+  {
+   "covers": [
+    "l__who_i_am",
+    "l__words_you_will_see",
+    "l__sea_and_land"
+   ],
+   "emoji": "🔁",
+   "exchange": null,
+   "id": "l__review_2",
+   "items": [],
+   "kind": "review",
+   "number": 9,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Review",
+    "es": "Repaso"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🔢",
+   "exchange": "v__counting_moai",
+   "id": "l__four_to_ten",
+   "items": [
+    "e35982bc55b1aa03",
+    "62a6cd587fd840d9",
+    "4aba56ffa02e5e2c",
+    "aa7559e39f09e1ac",
+    "b8b14a576abbb27d",
+    "88c4c76a960496d6",
+    "f4988b700dbac6ce"
+   ],
+   "kind": "lesson",
+   "number": 10,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Numbers four to ten",
+    "es": "Números del cuatro al diez"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "👪",
+   "exchange": null,
+   "id": "l__people",
+   "items": [
+    "4f60f7ac1c060e6a",
+    "65eb4ebcca827c37",
+    "1a527c88d2b1aa73",
+    "09bcd76aff4c5417",
+    "3cd20a07d7c83630",
+    "70fa6d3383290bc2"
+   ],
+   "kind": "lesson",
+   "number": 11,
+   "origin": "ai_generated",
+   "title": {
+    "en": "People",
+    "es": "Personas"
+   }
+  },
+  {
+   "covers": [],
+   "emoji": "🧭",
+   "exchange": "v__asking_the_way",
+   "id": "l__getting_around",
+   "items": [
+    "63ae0efe8cb8bbf2",
+    "d34380b045ea70d6",
+    "8f82093150752337",
+    "0c57daa4812f5067",
+    "008996704867bc58",
+    "e25be6136f7c12e5",
+    "s__i_he_te_vai"
+   ],
+   "kind": "lesson",
+   "number": 12,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Getting around",
+    "es": "Moverse"
+   }
+  },
+  {
+   "covers": [
+    "l__four_to_ten",
+    "l__people",
+    "l__getting_around"
+   ],
+   "emoji": "🔁",
+   "exchange": null,
+   "id": "l__review_3",
+   "items": [],
+   "kind": "review",
+   "number": 13,
+   "origin": "ai_generated",
+   "title": {
+    "en": "Review",
+    "es": "Repaso"
+   }
+  }
+ ],
  "sentences": [
+  {
+   "id": "s__e_hia",
+   "lemma_ids": [
+    "2d636a56fa5ab849"
+   ],
+   "origin": "ai_generated",
+   "respelling": "eh HEE-ah?",
+   "text": "E hia?",
+   "translations": {
+    "en": "How much is it?",
+    "es": "¿Cuánto es?"
+   },
+   "word_cards": {
+    "2d636a56fa5ab849": "9b379875edbab286"
+   }
+  },
+  {
+   "id": "s__e_hia_moai",
+   "lemma_ids": [
+    "2d636a56fa5ab849",
+    "37f74ec32218c625"
+   ],
+   "origin": "ai_generated",
+   "respelling": "eh HEE-ah moh-AI?",
+   "text": "E hia moai?",
+   "translations": {
+    "en": "How many moai?",
+    "es": "¿Cuántos moáis?"
+   },
+   "word_cards": {
+    "2d636a56fa5ab849": "9b379875edbab286",
+    "37f74ec32218c625": "6c8779d7e302f3f4"
+   }
+  },
+  {
+   "id": "s__ee",
+   "lemma_ids": [
+    "adb8ea498fbadad4"
+   ],
+   "origin": "ai_generated",
+   "respelling": "’eh-EH.",
+   "text": "ʻĒē.",
+   "translations": {
+    "en": "Yes.",
+    "es": "Sí."
+   },
+   "word_cards": {
+    "adb8ea498fbadad4": "88eb2d56efe6ddd7"
+   }
+  },
+  {
+   "id": "s__hitu",
+   "lemma_ids": [
+    "c125fe658629e36f"
+   ],
+   "origin": "ai_generated",
+   "respelling": "HEE-too.",
+   "text": "Hitu.",
+   "translations": {
+    "en": "Seven.",
+    "es": "Siete."
+   },
+   "word_cards": {
+    "c125fe658629e36f": "aa7559e39f09e1ac"
+   }
+  },
+  {
+   "id": "s__i_he_te_vai",
+   "lemma_ids": [
+    "134588e1fb0f0c50",
+    "5e5a558e46c5cd38",
+    "a643e24a2e3109da"
+   ],
+   "origin": "ai_generated",
+   "respelling": "’ee-HEH teh VAI?",
+   "text": "ʻI hē te vai?",
+   "translations": {
+    "en": "Where is the water?",
+    "es": "¿Dónde está el agua?"
+   },
+   "word_cards": {
+    "134588e1fb0f0c50": "8f82093150752337",
+    "5e5a558e46c5cd38": "f2db49daabcffd8d",
+    "a643e24a2e3109da": "d491e509530d0bf2"
+   }
+  },
+  {
+   "id": "s__inei",
+   "lemma_ids": [
+    "3d14a431bfcf1242"
+   ],
+   "origin": "ai_generated",
+   "respelling": "ee-NEH-ee.",
+   "text": "Inei.",
+   "translations": {
+    "en": "Here.",
+    "es": "Aquí."
+   },
+   "word_cards": {
+    "3d14a431bfcf1242": "0c57daa4812f5067"
+   }
+  },
   {
    "id": "s__iorana_bye",
    "lemma_ids": [
     "b8dad07629f1503e"
    ],
    "origin": "ai_generated",
-   "respelling": null,
+   "respelling": "’ee-oh-RAH-nah!",
    "text": "ʻIorana!",
    "translations": {
     "en": "Goodbye!",
@@ -10724,6 +11444,28 @@
    }
   },
   {
+   "id": "s__iorana_ko_ai_toou_ingoa",
+   "lemma_ids": [
+    "b8dad07629f1503e",
+    "b6101856b4db57b4",
+    "2d26c4015d0432b3",
+    "1c5ca006f249b970",
+    "e398287682e91c7c"
+   ],
+   "origin": "ai_generated",
+   "respelling": "’ee-oh-RAH-nah! koh AI toh-’OH-oo ’ee-NGOH-ah?",
+   "text": "ʻIorana! Ko ai toʻou ʻiŋoa?",
+   "translations": {
+    "en": "Hi! What is your name?",
+    "es": "¡Hola! ¿Cómo te llamas?"
+   },
+   "word_cards": {
+    "2d26c4015d0432b3": "bff754558d766644",
+    "b8dad07629f1503e": "3beca916b870861e",
+    "e398287682e91c7c": "648ffff369a0bd6e"
+   }
+  },
+  {
    "id": "s__iorana_pe_he_koe",
    "lemma_ids": [
     "b8dad07629f1503e",
@@ -10731,7 +11473,7 @@
     "c9d69d00e4730f5f"
    ],
    "origin": "ai_generated",
-   "respelling": null,
+   "respelling": "’ee-oh-RAH-nah! peh-HEH KOH-eh?",
    "text": "ʻIorana! Pe hē koe?",
    "translations": {
     "en": "Hi! How are you?",
@@ -10744,6 +11486,156 @@
    }
   },
   {
+   "id": "s__iorana_rua_mauru_uru",
+   "lemma_ids": [
+    "b8dad07629f1503e",
+    "178346c5bcca71b8",
+    "aa67cd85bdfc5bbb"
+   ],
+   "origin": "ai_generated",
+   "respelling": "’ee-oh-RAH-nah! ROO-ah, MAH-oo-roo OO-roo.",
+   "text": "ʻIorana! Rua, māuru-uru.",
+   "translations": {
+    "en": "Hello! Two, thanks.",
+    "es": "¡Hola! Dos, gracias."
+   },
+   "word_cards": {
+    "178346c5bcca71b8": "c3aca31a699bae4c",
+    "aa67cd85bdfc5bbb": "d2a86396bd1cc4c7",
+    "b8dad07629f1503e": "3beca916b870861e"
+   }
+  },
+  {
+   "id": "s__ko_ai_toou_ingoa",
+   "lemma_ids": [
+    "b6101856b4db57b4",
+    "2d26c4015d0432b3",
+    "1c5ca006f249b970",
+    "e398287682e91c7c"
+   ],
+   "origin": "ai_generated",
+   "respelling": "koh AI toh-’OH-oo ’ee-NGOH-ah?",
+   "text": "Ko ai toʻou ʻiŋoa?",
+   "translations": {
+    "en": "What is your name?",
+    "es": "¿Cómo te llamas?"
+   },
+   "word_cards": {
+    "2d26c4015d0432b3": "bff754558d766644",
+    "e398287682e91c7c": "648ffff369a0bd6e"
+   }
+  },
+  {
+   "id": "s__ko_hotu_tooku_ingoa",
+   "lemma_ids": [
+    "b6101856b4db57b4",
+    "276fabc11a2ce743",
+    "e398287682e91c7c"
+   ],
+   "origin": "ai_generated",
+   "respelling": "koh HOH-too toh-’OH-koo ’ee-NGOH-ah.",
+   "text": "Ko Hotu toʻoku ʻiŋoa.",
+   "translations": {
+    "en": "My name is Hotu.",
+    "es": "Me llamo Hotu."
+   },
+   "word_cards": {
+    "e398287682e91c7c": "648ffff369a0bd6e"
+   }
+  },
+  {
+   "id": "s__ko_mia_tooku_ingoa",
+   "lemma_ids": [
+    "b6101856b4db57b4",
+    "276fabc11a2ce743",
+    "e398287682e91c7c"
+   ],
+   "origin": "ai_generated",
+   "respelling": "koh MEE-ah toh-’OH-koo ’ee-NGOH-ah.",
+   "text": "Ko Mia toʻoku ʻiŋoa.",
+   "translations": {
+    "en": "My name is Mia.",
+    "es": "Me llamo Mia."
+   },
+   "word_cards": {
+    "e398287682e91c7c": "648ffff369a0bd6e"
+   }
+  },
+  {
+   "id": "s__ko_mia_tooku_ingoa_e_koe",
+   "lemma_ids": [
+    "b6101856b4db57b4",
+    "276fabc11a2ce743",
+    "e398287682e91c7c",
+    "808dd794f7a8f6f6",
+    "c9d69d00e4730f5f"
+   ],
+   "origin": "ai_generated",
+   "respelling": "koh MEE-ah toh-’OH-koo ’ee-NGOH-ah. ’eh KOH-eh?",
+   "text": "Ko Mia toʻoku ʻiŋoa. ʻE koe?",
+   "translations": {
+    "en": "My name is Mia. And you?",
+    "es": "Me llamo Mia. ¿Y tú?"
+   },
+   "word_cards": {
+    "808dd794f7a8f6f6": "c477555fc08a7a10",
+    "c9d69d00e4730f5f": "78ac55b22881c402",
+    "e398287682e91c7c": "648ffff369a0bd6e"
+   }
+  },
+  {
+   "id": "s__mauru_uru",
+   "lemma_ids": [
+    "aa67cd85bdfc5bbb"
+   ],
+   "origin": "ai_generated",
+   "respelling": "MAH-oo-roo OO-roo!",
+   "text": "Māuru-uru!",
+   "translations": {
+    "en": "Thanks!",
+    "es": "¡Gracias!"
+   },
+   "word_cards": {
+    "aa67cd85bdfc5bbb": "d2a86396bd1cc4c7"
+   }
+  },
+  {
+   "id": "s__pe_he_te_kai",
+   "lemma_ids": [
+    "63023f6856d7e7fd",
+    "5e5a558e46c5cd38",
+    "ce4599457b30b828"
+   ],
+   "origin": "ai_generated",
+   "respelling": "peh-HEH teh KAI?",
+   "text": "Pe hē te kai?",
+   "translations": {
+    "en": "How is the food?",
+    "es": "¿Qué tal la comida?"
+   },
+   "word_cards": {
+    "5e5a558e46c5cd38": "f2db49daabcffd8d",
+    "63023f6856d7e7fd": "4ed6357f2c52d8f7",
+    "ce4599457b30b828": "30daab3908ec154d"
+   }
+  },
+  {
+   "id": "s__riva_riva",
+   "lemma_ids": [
+    "13dba8e95657156b"
+   ],
+   "origin": "ai_generated",
+   "respelling": "REE-vah REE-vah.",
+   "text": "Riva riva.",
+   "translations": {
+    "en": "Fine.",
+    "es": "Bien."
+   },
+   "word_cards": {
+    "13dba8e95657156b": "e9d65df78d904cf1"
+   }
+  },
+  {
    "id": "s__riva_riva_e_koe",
    "lemma_ids": [
     "13dba8e95657156b",
@@ -10751,7 +11643,7 @@
     "c9d69d00e4730f5f"
    ],
    "origin": "ai_generated",
-   "respelling": null,
+   "respelling": "REE-vah REE-vah, ’eh KOH-eh?",
    "text": "Riva riva, ʻe koe?",
    "translations": {
     "en": "Fine, and you?",
@@ -10770,7 +11662,7 @@
     "aa67cd85bdfc5bbb"
    ],
    "origin": "ai_generated",
-   "respelling": null,
+   "respelling": "REE-vah REE-vah, MAH-oo-roo OO-roo.",
    "text": "Riva riva, māuru-uru.",
    "translations": {
     "en": "Fine, thanks.",
@@ -10778,6 +11670,44 @@
    },
    "word_cards": {
     "13dba8e95657156b": "e9d65df78d904cf1",
+    "aa67cd85bdfc5bbb": "d2a86396bd1cc4c7"
+   }
+  },
+  {
+   "id": "s__riva_riva_te_kai",
+   "lemma_ids": [
+    "13dba8e95657156b",
+    "5e5a558e46c5cd38",
+    "ce4599457b30b828"
+   ],
+   "origin": "ai_generated",
+   "respelling": "REE-vah REE-vah teh KAI!",
+   "text": "Riva riva te kai!",
+   "translations": {
+    "en": "The food is good!",
+    "es": "¡La comida está rica!"
+   },
+   "word_cards": {
+    "13dba8e95657156b": "e9d65df78d904cf1",
+    "5e5a558e46c5cd38": "f2db49daabcffd8d",
+    "ce4599457b30b828": "30daab3908ec154d"
+   }
+  },
+  {
+   "id": "s__rua_mauru_uru",
+   "lemma_ids": [
+    "178346c5bcca71b8",
+    "aa67cd85bdfc5bbb"
+   ],
+   "origin": "ai_generated",
+   "respelling": "ROO-ah, MAH-oo-roo OO-roo.",
+   "text": "Rua, māuru-uru.",
+   "translations": {
+    "en": "Two, thanks.",
+    "es": "Dos, gracias."
+   },
+   "word_cards": {
+    "178346c5bcca71b8": "c3aca31a699bae4c",
     "aa67cd85bdfc5bbb": "d2a86396bd1cc4c7"
    }
   }

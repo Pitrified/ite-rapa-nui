@@ -96,9 +96,18 @@ def topic_box(page: Page, topic: str) -> Locator:
     return page.locator(f'input[name="topic"][value="{topic}"]')
 
 
-def open_word_from_conversation(page: Page) -> None:
-    """Go to the conversation, show three lines, and open the first word's card."""
+GREETING = "Greeting"  # a conversation of four lines, the one the drill tests use
+
+
+def open_greeting(page: Page) -> None:
+    """Open the Conversation tab and pick the greeting from the picker."""
     page.locator('.tab[data-view="conversation"]').click()
+    page.locator("#conv-picker button", has_text=GREETING).click()
+
+
+def open_word_from_conversation(page: Page) -> None:
+    """Go to the greeting, show four lines, and open the first word's card."""
+    open_greeting(page)
     for _ in range(3):
         page.locator("#conv-next").click()
     page.locator("#view-conversation .words button").first.click()
@@ -596,8 +605,8 @@ def test_card_shows_level_and_topics_on_the_answer(page: Page) -> None:
 
 def test_conversation_shows_its_level_next_to_the_title(page: Page) -> None:
     """The conversation title carries the level of the conversation."""
-    conv = built_data()["conversations"][0]
-    page.locator('.tab[data-view="conversation"]').click()
-    expect(page.locator("#conv-picker")).to_have_text(
+    conv = next(c for c in built_data()["conversations"] if c["title"] == GREETING)
+    open_greeting(page)
+    expect(page.locator("#conv-picker button[aria-pressed='true']")).to_have_text(
         f"{conv['title']} · {conv['cefr_level']}"
     )

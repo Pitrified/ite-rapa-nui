@@ -1,0 +1,127 @@
+{
+ "accept": {
+  "lemmas": [
+   "e398287682e91c7c"
+  ],
+  "senses": [
+   "648ffff369a0bd6e"
+  ],
+  "concepts": [
+   "c__name-language-unit__65af9b147543",
+   "c__statue__e2a85b3a8f54"
+  ],
+  "glosses_of_concepts": [
+   "c__name-language-unit__65af9b147543",
+   "c__statue__e2a85b3a8f54"
+  ]
+ },
+ "reject": {
+  "lemmas": [
+   "cd33fa36986b9349"
+  ],
+  "senses": [
+   "fdcc3db005b78f17"
+  ]
+ },
+ "lemma_respellings": {
+  "b8dad07629f1503e": "’ee-oh-RAH-nah",
+  "13dba8e95657156b": "REE-vah",
+  "aa67cd85bdfc5bbb": "MAH-oo-roo OO-roo",
+  "adb8ea498fbadad4": "’eh-EH",
+  "5fa70bcc91217193": "TAH-hee",
+  "178346c5bcca71b8": "ROO-ah",
+  "9805cb88fffa5882": "TOH-roo",
+  "ce4599457b30b828": "KAI",
+  "36d76cb82e083564": "OO-noo",
+  "a643e24a2e3109da": "VAI",
+  "8f978090694fe416": "EE-kah",
+  "b0e864c2a1901e4e": "MOH-ah",
+  "31c5de80c9c7a7e6": "OW",
+  "c9d69d00e4730f5f": "KOH-eh",
+  "e398287682e91c7c": "’ee-NGOH-ah",
+  "895a001f7a364ff7": "AH-hoo",
+  "ae9f1fbd71a18965": "RAH-pah NOO-ee",
+  "484d3db29deb8dd6": "tah-PAH-tee",
+  "6cf0d31cedf1d7b4": "mah-keh-MAH-keh",
+  "18ad56341757aa58": "tah-NGAH-tah MAH-noo",
+  "c9f366b10d086d94": "TAI",
+  "4571d3e286fc9a81": "heh-NOO-ah",
+  "002099e573bf667a": "rah-’AH",
+  "e0b7a9186d201a3f": "mah-HEE-nah",
+  "639a922767df9d2e": "MOH-too",
+  "5d467fe135c1eb23": "NOO-ee",
+  "007df97a9207e9a2": "EE-tee",
+  "d2c5c4e1b7c62993": "HAH",
+  "57ff7bc14f4923b8": "REE-mah",
+  "5c7616a9eb3f5cb0": "OH-noh",
+  "c125fe658629e36f": "HEE-too",
+  "a4e28ba50cacc731": "VAH-’oo",
+  "9e1a70f91b3aa72b": "EE-vah",
+  "2a18ea857c3e06f8": "HOH-’eh ’ah-HOO-roo",
+  "7abea5aaf7c175b6": "tah-NGAH-tah",
+  "174a7f3b02419739": "VEE-’eh",
+  "508a36ff012db992": "POH-kee",
+  "70af48eaac3072d7": "HOH-ah",
+  "02e6da0e0a0a428c": "mah-TOO-’ah vah-HEE-neh",
+  "6b9249a42570ef44": "mah-TOO-’ah TAH-neh",
+  "4fbd57c8ed6df7bb": "OH-hoh",
+  "62c2087a1c1a1de9": "TOO-’oo",
+  "3d14a431bfcf1242": "ee-NEH-ee",
+  "695e7d14f7c93a3e": "AH-rah",
+  "e42e5d21a26532fb": "HAH-reh"
+ },
+ "concept_emoji": {
+  "c__hello__800f337e6172": "👋",
+  "c__adieu__f6f8e7802569": "👋",
+  "c__good-desirable-qualities__c6936c05c9bd": "🙂",
+  "c__thank-you__98d5d6721b19": "🙏",
+  "c__yes__bd8e673cb0cf": "👍",
+  "c__one-noun-quantity__a8dea3f2f13c": "1️⃣",
+  "c__two-noun-quantity__7bf64a521e4f": "2️⃣",
+  "c__three-noun-quantity__3da1c6a65207": "3️⃣",
+  "c__eat-solid-food__d3d8e14b0d13": "🍴",
+  "c__drink-take-liquids__11f928c7e1e8": "🥤",
+  "c__water-liquid-solvent__89cef0cc5466": "💧",
+  "c__fish-noun-animal__b37f20cf9ab6": "🐟",
+  "c__chicken-noun-animal__53a41e51a8b6": "🐔",
+  "c__name-language-unit__65af9b147543": "🏷️",
+  "c__statue__e2a85b3a8f54": "🗿",
+  "c__ahu__1dcdbf48b7bf": "🪨",
+  "c__easter-island__5bae8bc974e7": "🏝️",
+  "c__rapa-nui-language__b67acc703242": "🗣️",
+  "c__tapati__92151540513f": "🎉",
+  "c__makemake__a36fd8e247a6": "✨",
+  "c__birdman__e95ac5ad5ca9": "🐦",
+  "c__sea-noun-object__ae4ad74d73df": "🌊",
+  "c__land-solid-part__fb89b78ce0fb": "🌱",
+  "c__sun-solar-system__ef3dda6ee0a5": "☀️",
+  "c__moon-natural-satellite-earth__1600f5bb070e": "🌙",
+  "c__island-noun-object__7288b73279bf": "🏝️",
+  "c__large-above-average__b72e70609940": "🐘",
+  "c__small-below-average__ebba082350d0": "🐜",
+  "c__four-noun-quantity__72a2e776a47d": "4️⃣",
+  "c__five-noun-quantity__3c062f02a275": "5️⃣",
+  "c__six-noun-quantity__9620887a58a0": "6️⃣",
+  "c__seven-noun-quantity__4f89f47e7eb7": "7️⃣",
+  "c__eight-noun-quantity__60ccf904cc36": "8️⃣",
+  "c__nine-noun-quantity__cd18f2d31285": "9️⃣",
+  "c__ten-noun-quantity__59b583307faa": "🔟",
+  "c__person-noun-tops__4e851f9f0a59": "🧑",
+  "c__woman-adult-female__8098b6d3c089": "👩",
+  "c__child-young-person__d1e2a002ae43": "🧒",
+  "c__friend-affection__c3a5193f4ecb": "🤝",
+  "c__mother-given-birth__ab80d0e8cc8e": "👩‍👧",
+  "c__father-male-parent__d43ff2c88d48": "👨‍👧",
+  "c__travel-change-location__89fd7e88f5bf": "🚶",
+  "c__come-move-toward__cbf959b7403f": "👋",
+  "c__here-this-place__44b9ab9fdb49": "📍",
+  "c__road-noun-artifact__755faf961c96": "🛣️",
+  "c__house-living-quarters__e08dbea5a94f": "🏠"
+ },
+ "sentence_respellings": {
+  "s__iorana_pe_he_koe": "’ee-oh-RAH-nah! peh-HEH KOH-eh?",
+  "s__riva_riva_e_koe": "REE-vah REE-vah, ’eh KOH-eh?",
+  "s__riva_riva_mauru_uru": "REE-vah REE-vah, MAH-oo-roo OO-roo.",
+  "s__iorana_bye": "’ee-oh-RAH-nah!"
+ }
+}
