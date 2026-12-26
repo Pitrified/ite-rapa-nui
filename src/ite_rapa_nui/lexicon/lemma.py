@@ -69,6 +69,9 @@ class Lemma(ProvenanceRow):
         examples: Example sentences with a translation.
         variants: The source spellings the standard form came from.
         ipa: The pronunciation in IPA.
+        respelling: A pronunciation for English readers, such as ``ee-oh-RAH-na``.
+            Always written by a model, so the page labels it AI generated
+            whatever the row's origin.
     """
 
     text: str = Field(min_length=1)
@@ -79,6 +82,7 @@ class Lemma(ProvenanceRow):
     examples: list[LemmaExample] = Field(default_factory=list)
     variants: list[Variant] = Field(default_factory=list)
     ipa: str | None = None
+    respelling: str | None = Field(default=None, min_length=1)
 
     @field_validator("topics")
     @classmethod

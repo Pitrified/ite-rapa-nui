@@ -18,6 +18,7 @@ from ite_rapa_nui.lexicon.conversation import Conversation
 from ite_rapa_nui.lexicon.errors import DataRowError
 from ite_rapa_nui.lexicon.gloss import Gloss
 from ite_rapa_nui.lexicon.lemma import Lemma
+from ite_rapa_nui.lexicon.lesson import Lesson
 from ite_rapa_nui.lexicon.provenance import LexiconRow
 from ite_rapa_nui.lexicon.sense import Sense
 from ite_rapa_nui.lexicon.sentence import Sentence
@@ -65,6 +66,7 @@ class Lexicon:
     glosses: Table[Gloss]
     sentences: Table[Sentence]
     conversations: Table[Conversation]
+    lessons: Table[Lesson]
 
     def tables(self) -> list[Table]:
         """Return every table, in dependency order."""
@@ -76,6 +78,7 @@ class Lexicon:
             self.glosses,
             self.sentences,
             self.conversations,
+            self.lessons,
         ]
 
     def row_errors(self) -> list[DataRowError]:
@@ -149,4 +152,5 @@ def load_lexicon(data_fol: Path | None = None) -> Lexicon:
         glosses=load_table(data_fol / "glosses.jsonl", Gloss),
         sentences=load_table(data_fol / "sentences.jsonl", Sentence),
         conversations=load_table(data_fol / "conversations.jsonl", Conversation),
+        lessons=load_table(data_fol / "lessons.jsonl", Lesson),
     )

@@ -40,6 +40,7 @@ class Concept(ProvenanceRow):
         lexfile: Coarse WordNet class, for example ``noun.artifact``.
         examples: Per-language example sentences of the meaning.
         topics: Learner topics of the meaning, from the topic vocabulary.
+        emoji: A picture for the meaning, shown on a lesson card.
     """
 
     source_key: str | None = None
@@ -49,6 +50,7 @@ class Concept(ProvenanceRow):
     lexfile: str | None = None
     examples: dict[str, list[str]] = Field(default_factory=dict)
     topics: list[str] = Field(default_factory=list)
+    emoji: str | None = Field(default=None, min_length=1)
 
     @field_validator("id")
     @classmethod

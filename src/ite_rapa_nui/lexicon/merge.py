@@ -3,7 +3,8 @@
 A batch is a JSON file holding new rows per table::
 
     {"batch": "...", "rows": {"concepts": [...], "lemmas": [...],
-     "senses": [...], "glosses": [...]}, "notes": [...]}
+     "senses": [...], "glosses": [...], "sentences": [...],
+     "conversations": [...], "lessons": [...]}, "notes": [...]}
 
 Every row is validated through its model first.
 A row whose id is already in its table is skipped when it is the same row,
@@ -27,18 +28,24 @@ from pydantic import ValidationError
 
 from ite_rapa_nui.lexicon.check import check_lexicon
 from ite_rapa_nui.lexicon.concept import Concept
+from ite_rapa_nui.lexicon.conversation import Conversation
 from ite_rapa_nui.lexicon.errors import DataError
 from ite_rapa_nui.lexicon.gloss import Gloss
 from ite_rapa_nui.lexicon.lemma import Lemma
+from ite_rapa_nui.lexicon.lesson import Lesson
 from ite_rapa_nui.lexicon.load import default_data_fol
 from ite_rapa_nui.lexicon.load import load_lexicon
 from ite_rapa_nui.lexicon.sense import Sense
+from ite_rapa_nui.lexicon.sentence import Sentence
 
 MERGED_TABLES: dict[str, type[BaseModel]] = {
     "concepts": Concept,
     "lemmas": Lemma,
     "senses": Sense,
     "glosses": Gloss,
+    "sentences": Sentence,
+    "conversations": Conversation,
+    "lessons": Lesson,
 }
 """The tables a batch may add to, in dependency order."""
 

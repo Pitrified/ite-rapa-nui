@@ -3,6 +3,7 @@
  "cards": [
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "road",
@@ -18,6 +19,7 @@
    "lemma_id": "695e7d14f7c93a3e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -29,6 +31,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "one",
@@ -44,6 +47,7 @@
    "lemma_id": "5fa70bcc91217193",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -55,6 +59,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "you (plural)",
@@ -74,6 +79,7 @@
    "lemma_id": "2233ae676ca5b896",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -82,6 +88,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "claw",
@@ -97,6 +104,7 @@
    "lemma_id": "d4abb9527ebff8af",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -108,6 +116,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "girl",
@@ -123,6 +132,7 @@
    "lemma_id": "e9d02375e42257a7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -133,6 +143,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "warrior",
@@ -148,6 +159,7 @@
    "lemma_id": "48dfeac9ce8acdbe",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -158,6 +170,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "year",
@@ -173,6 +186,7 @@
    "lemma_id": "dbcc20b4bd69eb5d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -183,6 +197,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "grab",
@@ -202,6 +217,7 @@
    "lemma_id": "2f52c03417da97a5",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -211,6 +227,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "annals",
@@ -226,6 +243,7 @@
    "lemma_id": "b8a2e6f1e9dd70ad",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -237,6 +255,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rainbow",
@@ -252,6 +271,7 @@
    "lemma_id": "dfbc38a09c3a11c0",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -263,6 +283,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "friend",
@@ -278,6 +299,7 @@
    "lemma_id": "70af48eaac3072d7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -289,6 +311,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "refugee",
@@ -308,6 +331,7 @@
    "lemma_id": "771b008e6475b81a",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -318,6 +342,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "seed",
@@ -333,6 +358,7 @@
    "lemma_id": "2e194b9d4afaf8ad",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -344,6 +370,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fork",
@@ -359,6 +386,7 @@
    "lemma_id": "db2a2b09e2459efd",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -369,6 +397,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "salt on the skin",
@@ -384,6 +413,7 @@
    "lemma_id": "a125b1ad11292945",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -392,6 +422,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "here",
@@ -407,6 +438,7 @@
    "lemma_id": "3d14a431bfcf1242",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -415,6 +447,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "healthy",
@@ -430,6 +463,7 @@
    "lemma_id": "e07e4793a93d00b2",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -439,6 +473,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "die",
@@ -454,6 +489,7 @@
    "lemma_id": "cb2ecdae38fcc254",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -463,6 +499,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "notice",
@@ -478,6 +515,7 @@
    "lemma_id": "0601eacd0fa6e929",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -488,6 +526,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stay",
@@ -507,6 +546,7 @@
    "lemma_id": "c79b65fcfa9fe155",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -516,6 +556,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "foot",
@@ -531,6 +572,7 @@
    "lemma_id": "d644d5cda7354f85",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -542,6 +584,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "demolish",
@@ -559,6 +602,7 @@
    "lemma_id": "f55fd38ed827da9b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -568,6 +612,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "king",
@@ -583,6 +628,7 @@
    "lemma_id": "eb8bc63430362d33",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -594,6 +640,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dirty",
@@ -609,6 +656,7 @@
    "lemma_id": "622939776c1053c5",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -618,6 +666,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "listen",
@@ -633,6 +682,7 @@
    "lemma_id": "32e639aae63c89c2",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -644,6 +694,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "narrow",
@@ -659,6 +710,7 @@
    "lemma_id": "9ec3506e640f461e",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -667,6 +719,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "wooden statuette",
@@ -684,6 +737,7 @@
    "lemma_id": "d14d74cc8def4e65",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -694,6 +748,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "navel",
@@ -709,6 +764,7 @@
    "lemma_id": "859e3c90e827a1f2",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -721,6 +777,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "short",
@@ -736,6 +793,7 @@
    "lemma_id": "4abb2676ef8052cd",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -744,6 +802,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "kiss",
@@ -759,6 +818,7 @@
    "lemma_id": "15451a7335c856ef",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -768,6 +828,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "pull",
@@ -783,6 +844,7 @@
    "lemma_id": "5f6f09660db817e4",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -794,6 +856,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rib",
@@ -809,6 +872,7 @@
    "lemma_id": "3c189e5c3c9eb952",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -820,6 +884,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "five",
@@ -835,6 +900,7 @@
    "lemma_id": "5a1048b163665850",
    "origin": "sourced",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -847,6 +913,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "serve food",
@@ -862,6 +929,7 @@
    "lemma_id": "65dd3cd348cd1e87",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -872,6 +940,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "two",
@@ -887,6 +956,7 @@
    "lemma_id": "ff139b9779603ca0",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -898,6 +968,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "boy",
@@ -913,6 +984,7 @@
    "lemma_id": "72fde032078826fd",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -923,6 +995,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "grass",
@@ -938,6 +1011,7 @@
    "lemma_id": "0fb06cc8a15d750a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -948,6 +1022,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "child",
@@ -963,6 +1038,7 @@
    "lemma_id": "508a36ff012db992",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -975,6 +1051,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "birdman",
@@ -992,6 +1069,7 @@
    "lemma_id": "18ad56341757aa58",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1002,6 +1080,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "chew",
@@ -1019,6 +1098,7 @@
    "lemma_id": "e8745a7cb1ca6684",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1029,6 +1109,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "weave",
@@ -1044,6 +1125,7 @@
    "lemma_id": "651915f002419360",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1052,6 +1134,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fold",
@@ -1067,6 +1150,7 @@
    "lemma_id": "195d4d69859cc579",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1075,6 +1159,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fish",
@@ -1092,6 +1177,7 @@
    "lemma_id": "8f978090694fe416",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1103,6 +1189,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "laugh",
@@ -1120,6 +1207,7 @@
    "lemma_id": "28615b734ffb9d20",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1131,6 +1219,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stone platform",
@@ -1150,6 +1239,7 @@
    "lemma_id": "895a001f7a364ff7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1160,6 +1250,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "swim",
@@ -1175,6 +1266,7 @@
    "lemma_id": "a9cca6b086224c73",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1186,6 +1278,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "muddy",
@@ -1201,6 +1294,7 @@
    "lemma_id": "97b0655943a9081d",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1209,6 +1303,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "insect",
@@ -1224,6 +1319,7 @@
    "lemma_id": "26cd5d5d7be3b988",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -1236,6 +1332,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "on the right",
@@ -1251,6 +1348,7 @@
    "lemma_id": "cd2403d9aeffcb95",
    "origin": "ai_generated",
    "part_of_speech": "adverb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1260,6 +1358,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mist",
@@ -1277,6 +1376,7 @@
    "lemma_id": "1ae6628a39dcfe57",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1287,6 +1387,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "teach",
@@ -1302,6 +1403,7 @@
    "lemma_id": "a081f0b50725661a",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1312,6 +1414,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "language",
@@ -1329,6 +1432,7 @@
    "lemma_id": "25994a7a911583b7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -1341,6 +1445,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "blood",
@@ -1356,6 +1461,7 @@
    "lemma_id": "3cd1c52742600769",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1367,6 +1473,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "chief",
@@ -1382,6 +1489,7 @@
    "lemma_id": "665680a0e0aba3f7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -1394,6 +1502,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "basalt house",
@@ -1411,6 +1520,7 @@
    "lemma_id": "eff6ba3a07809f99",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1421,6 +1531,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "cat",
@@ -1436,6 +1547,7 @@
    "lemma_id": "e1d39bb387d0fa73",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -1448,6 +1560,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "liquor",
@@ -1465,6 +1578,7 @@
    "lemma_id": "29214e87ec41031f",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1476,6 +1590,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "cut",
@@ -1491,6 +1606,7 @@
    "lemma_id": "b7df1177bc4da514",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1500,6 +1616,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rough side of obsidian",
@@ -1515,6 +1632,7 @@
    "lemma_id": "249745141b9a9869",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1525,6 +1643,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "red",
@@ -1542,6 +1661,7 @@
    "lemma_id": "de8891fec80fff63",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1550,6 +1670,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "armpit",
@@ -1565,6 +1686,7 @@
    "lemma_id": "686c0ec1987a0694",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1576,6 +1698,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dive",
@@ -1591,6 +1714,7 @@
    "lemma_id": "c1e76639d480f08a",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1601,6 +1725,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sacred",
@@ -1616,6 +1741,7 @@
    "lemma_id": "6bfd4c316fff8726",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1627,6 +1753,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "front",
@@ -1644,6 +1771,7 @@
    "lemma_id": "3dad3793186227fe",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1654,6 +1782,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "chicken coop",
@@ -1669,6 +1798,7 @@
    "lemma_id": "0c7ded27c1e7b4e8",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1679,6 +1809,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "eat",
@@ -1694,6 +1825,7 @@
    "lemma_id": "ce4599457b30b828",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1705,6 +1837,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "plant",
@@ -1722,6 +1855,7 @@
    "lemma_id": "39bc44df55722444",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1733,6 +1867,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "next",
@@ -1752,6 +1887,7 @@
    "lemma_id": "b609528769e6d6ce",
    "origin": "ai_generated",
    "part_of_speech": "determiner",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1762,6 +1898,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "correct",
@@ -1777,6 +1914,7 @@
    "lemma_id": "cc5ea8eccecc1956",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1786,6 +1924,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "torch",
@@ -1801,6 +1940,7 @@
    "lemma_id": "ea001ec27d0639b1",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1811,6 +1951,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "go diving",
@@ -1826,6 +1967,7 @@
    "lemma_id": "e7eb2a5806bf2619",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -1836,6 +1978,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "he, she",
@@ -1851,6 +1994,7 @@
    "lemma_id": "9dc82ec0516b9f34",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1860,6 +2004,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "neck",
@@ -1875,6 +2020,7 @@
    "lemma_id": "811dbbeaca6f082e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1886,6 +2032,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "skin",
@@ -1901,6 +2048,7 @@
    "lemma_id": "91637bfabeaab08b",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -1913,6 +2061,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fly",
@@ -1928,6 +2077,7 @@
    "lemma_id": "a6eaf6805d7c41b3",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1939,6 +2089,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "we two (you and I)",
@@ -1954,6 +2105,7 @@
    "lemma_id": "6e3b8d58caf72976",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1963,6 +2115,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "emaciated",
@@ -1980,6 +2133,7 @@
    "lemma_id": "3c189e5c3c9eb952",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -1989,6 +2143,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "glass",
@@ -2004,6 +2159,7 @@
    "lemma_id": "68fa66eb5c01ba80",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2014,6 +2170,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tapa cloth",
@@ -2029,6 +2186,7 @@
    "lemma_id": "3abd2c221a9b238d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2039,6 +2197,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "astronomers' stone house",
@@ -2054,6 +2213,7 @@
    "lemma_id": "db9c75c8ca9286d9",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2064,6 +2224,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hello",
@@ -2081,6 +2242,7 @@
    "lemma_id": "b8dad07629f1503e",
    "origin": "ai_generated",
    "part_of_speech": "interjection",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -2092,6 +2254,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dry",
@@ -2107,6 +2270,7 @@
    "lemma_id": "9466dd7009fbb21c",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2116,6 +2280,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mother",
@@ -2131,6 +2296,7 @@
    "lemma_id": "02e6da0e0a0a428c",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2141,6 +2307,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fruit",
@@ -2158,6 +2325,7 @@
    "lemma_id": "d7dee6a0e5b39ca4",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -2169,6 +2337,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ear",
@@ -2184,6 +2353,7 @@
    "lemma_id": "f36ef2f93ff18410",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -2196,6 +2366,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "message",
@@ -2211,6 +2382,7 @@
    "lemma_id": "0601eacd0fa6e929",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2221,6 +2393,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "liver",
@@ -2236,6 +2409,7 @@
    "lemma_id": "7984093ebf12b17e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2247,6 +2421,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "round stone house",
@@ -2262,6 +2437,7 @@
    "lemma_id": "372d064f86755105",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2272,6 +2448,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "far",
@@ -2287,6 +2464,7 @@
    "lemma_id": "bbc9023a37fea288",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2296,6 +2474,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "root",
@@ -2311,6 +2490,7 @@
    "lemma_id": "e1f8da354639a486",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2322,6 +2502,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "messenger",
@@ -2337,6 +2518,7 @@
    "lemma_id": "86ee5ecfb2f359e3",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2347,6 +2529,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stomach",
@@ -2362,6 +2545,7 @@
    "lemma_id": "6ce373d6d5d34512",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2373,6 +2557,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "blow",
@@ -2388,6 +2573,7 @@
    "lemma_id": "d754fbb1fc3c6ff1",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2399,6 +2585,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "Easter Island",
@@ -2416,6 +2603,7 @@
    "lemma_id": "ae9f1fbd71a18965",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2427,6 +2615,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "marrow",
@@ -2444,6 +2633,7 @@
    "lemma_id": "e4e4e11ec540785f",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2454,6 +2644,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "of",
@@ -2469,6 +2660,7 @@
    "lemma_id": "e6ef3c345ba9f6a0",
    "origin": "ai_generated",
    "part_of_speech": "particle",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2477,6 +2669,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "toromiro tree",
@@ -2492,6 +2685,7 @@
    "lemma_id": "a9dbc17d45f8d5d7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2502,6 +2696,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "intestines",
@@ -2517,6 +2712,7 @@
    "lemma_id": "eba72ee591df00c0",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -2529,6 +2725,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "chair",
@@ -2544,6 +2741,7 @@
    "lemma_id": "8165544eda69a88e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2554,6 +2752,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "night",
@@ -2569,6 +2768,7 @@
    "lemma_id": "1531e3b7ff3f6ff0",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2580,6 +2780,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "daughter",
@@ -2595,6 +2796,7 @@
    "lemma_id": "872fbf4230488784",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2606,6 +2808,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fishing line",
@@ -2621,6 +2824,7 @@
    "lemma_id": "b53aaee80579242a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2631,6 +2835,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stool",
@@ -2646,6 +2851,7 @@
    "lemma_id": "dce144bec4b6b9cc",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2657,6 +2863,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dwell",
@@ -2676,6 +2883,7 @@
    "lemma_id": "c79b65fcfa9fe155",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2685,6 +2893,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "live",
@@ -2700,6 +2909,7 @@
    "lemma_id": "e07e4793a93d00b2",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2709,6 +2919,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mouth",
@@ -2724,6 +2935,7 @@
    "lemma_id": "18e60eee920f2f7f",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -2736,6 +2948,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "new",
@@ -2751,6 +2964,7 @@
    "lemma_id": "4d49dbaa12c861ec",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2759,6 +2973,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "six",
@@ -2774,6 +2989,7 @@
    "lemma_id": "5c7616a9eb3f5cb0",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2785,6 +3001,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "squeeze",
@@ -2800,6 +3017,7 @@
    "lemma_id": "0909b381f27b767c",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2808,6 +3026,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sit",
@@ -2825,6 +3044,7 @@
    "lemma_id": "c79b65fcfa9fe155",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2834,6 +3054,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ugly",
@@ -2849,6 +3070,7 @@
    "lemma_id": "e0e7a50e8d5f9572",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2858,6 +3080,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "testicle",
@@ -2873,6 +3096,7 @@
    "lemma_id": "d7dee6a0e5b39ca4",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -2884,6 +3108,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "what",
@@ -2899,6 +3124,7 @@
    "lemma_id": "59393c5c995f5ade",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2907,6 +3133,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "they",
@@ -2922,6 +3149,7 @@
    "lemma_id": "c8fb1b6d1d79dc8c",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2930,6 +3158,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "lobster",
@@ -2945,6 +3174,7 @@
    "lemma_id": "22b0f532254d36f4",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -2955,6 +3185,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "coconut",
@@ -2970,6 +3201,7 @@
    "lemma_id": "7ec1dba4773088f5",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -2981,6 +3213,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "how",
@@ -2996,6 +3229,7 @@
    "lemma_id": "63023f6856d7e7fd",
    "origin": "ai_generated",
    "part_of_speech": "adverb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3005,6 +3239,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "person",
@@ -3024,6 +3259,7 @@
    "lemma_id": "7abea5aaf7c175b6",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -3036,6 +3272,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "spear",
@@ -3051,6 +3288,7 @@
    "lemma_id": "4ba15657b2b58309",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3061,6 +3299,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "look",
@@ -3076,6 +3315,7 @@
    "lemma_id": "3bef138f8f03e6ee",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3087,6 +3327,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "near",
@@ -3102,6 +3343,7 @@
    "lemma_id": "800a61e5621738d5",
    "origin": "ai_generated",
    "part_of_speech": "preposition",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3111,6 +3353,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rich",
@@ -3126,6 +3369,7 @@
    "lemma_id": "ba475f749a734b02",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3135,6 +3379,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "body",
@@ -3150,6 +3395,7 @@
    "lemma_id": "3c81d4960249d10a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3161,6 +3407,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "octopus",
@@ -3176,6 +3423,7 @@
    "lemma_id": "97f92d5624229ac6",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -3187,6 +3435,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "recite",
@@ -3207,6 +3456,7 @@
    "lemma_id": "48dc3c98a95a3b8a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3217,6 +3467,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "path",
@@ -3232,6 +3483,7 @@
    "lemma_id": "695e7d14f7c93a3e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3243,6 +3495,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hear",
@@ -3258,6 +3511,7 @@
    "lemma_id": "32e639aae63c89c2",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3269,6 +3523,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "big",
@@ -3288,6 +3543,7 @@
    "lemma_id": "5d467fe135c1eb23",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3296,6 +3552,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "leg",
@@ -3311,6 +3568,7 @@
    "lemma_id": "2fec464882dfe8e3",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3321,6 +3579,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "arrive",
@@ -3336,6 +3595,7 @@
    "lemma_id": "62c2087a1c1a1de9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3347,6 +3607,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "spongy",
@@ -3366,6 +3627,7 @@
    "lemma_id": "035b9eebf8097965",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3374,6 +3636,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "shoe",
@@ -3389,6 +3652,7 @@
    "lemma_id": "0231adfc0a7642c4",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3400,6 +3664,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "canoe",
@@ -3415,6 +3680,7 @@
    "lemma_id": "14290b6219f994ab",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3426,6 +3692,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "snail tool",
@@ -3443,6 +3710,7 @@
    "lemma_id": "e4768e4e39d6d441",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3453,6 +3721,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "throw",
@@ -3470,6 +3739,7 @@
    "lemma_id": "d7ca3accb9a4784b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3479,6 +3749,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sun",
@@ -3494,6 +3765,7 @@
    "lemma_id": "002099e573bf667a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3505,6 +3777,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mushroom",
@@ -3520,6 +3793,7 @@
    "lemma_id": "8c2fe00b877d6de5",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3531,6 +3805,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "near",
@@ -3546,6 +3821,7 @@
    "lemma_id": "a9b5eb7e3425839e",
    "origin": "ai_generated",
    "part_of_speech": "preposition",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3555,6 +3831,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "thick",
@@ -3570,6 +3847,7 @@
    "lemma_id": "f3b16da4faa0dbc2",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3578,6 +3856,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "small",
@@ -3595,6 +3874,7 @@
    "lemma_id": "9ec3506e640f461e",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3603,6 +3883,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "land",
@@ -3618,6 +3899,7 @@
    "lemma_id": "4571d3e286fc9a81",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3629,6 +3911,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "roof a house",
@@ -3646,6 +3929,7 @@
    "lemma_id": "5325ddd60676cf20",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3654,6 +3938,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "earlobe",
@@ -3669,6 +3954,7 @@
    "lemma_id": "452fe1487c58e518",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3680,6 +3966,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "narrow",
@@ -3695,6 +3982,7 @@
    "lemma_id": "7795d15fe3cad5d6",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3703,6 +3991,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "five",
@@ -3718,6 +4007,7 @@
    "lemma_id": "57ff7bc14f4923b8",
    "origin": "sourced",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -3730,6 +4020,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "see",
@@ -3745,6 +4036,7 @@
    "lemma_id": "385e99ad13709a02",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3756,6 +4048,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "son",
@@ -3771,6 +4064,7 @@
    "lemma_id": "d58ebb4cc6c0df4d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3782,6 +4076,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "affection",
@@ -3799,6 +4094,7 @@
    "lemma_id": "7984093ebf12b17e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3810,6 +4106,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "go",
@@ -3825,6 +4122,7 @@
    "lemma_id": "4fbd57c8ed6df7bb",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids"
    ],
@@ -3835,6 +4133,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "respect",
@@ -3850,6 +4149,7 @@
    "lemma_id": "6bfd4c316fff8726",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3861,6 +4161,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dog",
@@ -3876,6 +4177,7 @@
    "lemma_id": "e21055e535f4f8cc",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -3888,6 +4190,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "below",
@@ -3907,6 +4210,7 @@
    "lemma_id": "8e3a70c4fe664e78",
    "origin": "ai_generated",
    "part_of_speech": "preposition",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -3916,6 +4220,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "woman",
@@ -3931,6 +4236,7 @@
    "lemma_id": "174a7f3b02419739",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -3943,6 +4249,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "lake",
@@ -3958,6 +4265,7 @@
    "lemma_id": "42171d61cdeae129",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3968,6 +4276,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "Milky Way",
@@ -3983,6 +4292,7 @@
    "lemma_id": "9ce23f51c3c1d379",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -3994,6 +4304,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "burbark",
@@ -4009,6 +4320,7 @@
    "lemma_id": "8dee600830c4a0db",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4019,6 +4331,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "black",
@@ -4034,6 +4347,7 @@
    "lemma_id": "09794b12e7e1b00d",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4043,6 +4357,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tired",
@@ -4058,6 +4373,7 @@
    "lemma_id": "cb0f58c424fc03d4",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4067,6 +4383,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "flute",
@@ -4082,6 +4399,7 @@
    "lemma_id": "d754fbb1fc3c6ff1",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4094,6 +4412,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "offspring",
@@ -4111,6 +4430,7 @@
    "lemma_id": "508a36ff012db992",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4123,6 +4443,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tendon",
@@ -4138,6 +4459,7 @@
    "lemma_id": "bacbab27e782de43",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4148,6 +4470,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "first",
@@ -4163,6 +4486,7 @@
    "lemma_id": "1a732c8a21b9253a",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4172,6 +4496,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "egg",
@@ -4187,6 +4512,7 @@
    "lemma_id": "788e1dd524543e7f",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4198,6 +4524,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "small",
@@ -4215,6 +4542,7 @@
    "lemma_id": "007df97a9207e9a2",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4223,6 +4551,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bark",
@@ -4238,6 +4567,7 @@
    "lemma_id": "91637bfabeaab08b",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4250,6 +4580,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "boat",
@@ -4267,6 +4598,7 @@
    "lemma_id": "d526e91be1ede0ab",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4279,6 +4611,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "father",
@@ -4294,6 +4627,7 @@
    "lemma_id": "6b9249a42570ef44",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4304,6 +4638,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "we (including you)",
@@ -4319,6 +4654,7 @@
    "lemma_id": "270aec00b402a04a",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4328,6 +4664,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "multicolored",
@@ -4345,6 +4682,7 @@
    "lemma_id": "1fe1601d04d0b9a8",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4353,6 +4691,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ally",
@@ -4368,6 +4707,7 @@
    "lemma_id": "07bbf51a22aee679",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4378,6 +4718,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "party",
@@ -4393,6 +4734,7 @@
    "lemma_id": "fa7ab5d97ebd267e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4404,6 +4746,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "yellow",
@@ -4419,6 +4762,7 @@
    "lemma_id": "7c85b7d2c30f252d",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4428,6 +4772,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "kill",
@@ -4443,6 +4788,7 @@
    "lemma_id": "aa55033bfd0a5d72",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4452,6 +4798,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "parent",
@@ -4469,6 +4816,7 @@
    "lemma_id": "51d1fb9c574024af",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4479,6 +4827,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "this",
@@ -4494,6 +4843,7 @@
    "lemma_id": "cfb114b2eab8252f",
    "origin": "ai_generated",
    "part_of_speech": "adverb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4502,6 +4852,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sew",
@@ -4517,6 +4868,7 @@
    "lemma_id": "911a3e81f4bba97f",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4525,6 +4877,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "eye tattoo",
@@ -4542,6 +4895,7 @@
    "lemma_id": "00278837c6733fa4",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4552,6 +4906,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "island",
@@ -4571,6 +4926,7 @@
    "lemma_id": "639a922767df9d2e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4583,6 +4939,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hat",
@@ -4598,6 +4955,7 @@
    "lemma_id": "c0e0e4f71ce3e264",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4609,6 +4967,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "moon",
@@ -4624,6 +4983,7 @@
    "lemma_id": "e0b7a9186d201a3f",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4636,6 +4996,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "animal",
@@ -4651,6 +5012,7 @@
    "lemma_id": "26cd5d5d7be3b988",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4663,6 +5025,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tomorrow",
@@ -4678,6 +5041,7 @@
    "lemma_id": "b8092d82422eaeed",
    "origin": "ai_generated",
    "part_of_speech": "adverb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4689,6 +5053,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sand",
@@ -4704,6 +5069,7 @@
    "lemma_id": "f0125ff647a38852",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4715,6 +5081,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "you",
@@ -4735,6 +5102,7 @@
    "lemma_id": "c9d69d00e4730f5f",
    "origin": "sourced",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4745,6 +5113,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "disappear",
@@ -4760,6 +5129,7 @@
    "lemma_id": "a542e2af7b8a3838",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4769,6 +5139,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "slide downhill",
@@ -4786,6 +5157,7 @@
    "lemma_id": "5c3a17fb17bd3002",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4797,6 +5169,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "son",
@@ -4812,6 +5185,7 @@
    "lemma_id": "d7dee6a0e5b39ca4",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -4824,6 +5198,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "taboo",
@@ -4839,6 +5214,7 @@
    "lemma_id": "933f6e46d09194f4",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4850,6 +5226,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "coconut palm",
@@ -4865,6 +5242,7 @@
    "lemma_id": "7ec1dba4773088f5",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4876,6 +5254,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "day",
@@ -4891,6 +5270,7 @@
    "lemma_id": "002099e573bf667a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4902,6 +5282,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fear",
@@ -4919,6 +5300,7 @@
    "lemma_id": "da42b3c469744925",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4930,6 +5312,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "carry",
@@ -4947,6 +5330,7 @@
    "lemma_id": "d298c269744d488b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -4956,6 +5340,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sooty tern",
@@ -4971,6 +5356,7 @@
    "lemma_id": "bf35a981ce453b67",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -4981,6 +5367,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "horse",
@@ -4996,6 +5383,7 @@
    "lemma_id": "e371291270118d17",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5008,6 +5396,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hold",
@@ -5025,6 +5414,7 @@
    "lemma_id": "d298c269744d488b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5034,6 +5424,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "earwig",
@@ -5049,6 +5440,7 @@
    "lemma_id": "9fec00e4e1b8ddda",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5059,6 +5451,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "husband",
@@ -5076,6 +5469,7 @@
    "lemma_id": "7749df3a4bb5070c",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5087,6 +5481,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "leather",
@@ -5102,6 +5497,7 @@
    "lemma_id": "91637bfabeaab08b",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5114,6 +5510,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "lie down",
@@ -5131,6 +5528,7 @@
    "lemma_id": "a9be22982ee7a3b3",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5142,6 +5540,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "speech",
@@ -5157,6 +5556,7 @@
    "lemma_id": "16ab4223b8d6e1c5",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5167,6 +5567,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "cold",
@@ -5182,6 +5583,7 @@
    "lemma_id": "21c744ece162a0ef",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5191,6 +5593,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "choose",
@@ -5208,6 +5611,7 @@
    "lemma_id": "32a8fefbed0e37cd",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5219,6 +5623,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "flower",
@@ -5234,6 +5639,7 @@
    "lemma_id": "403de6e976661e9d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5244,6 +5650,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "war record",
@@ -5263,6 +5670,7 @@
    "lemma_id": "17fd03f4333d941a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5273,6 +5681,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "nine",
@@ -5288,6 +5697,7 @@
    "lemma_id": "9e1a70f91b3aa72b",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5299,6 +5709,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "yes",
@@ -5314,6 +5725,7 @@
    "lemma_id": "adb8ea498fbadad4",
    "origin": "ai_generated",
    "part_of_speech": "particle",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5325,6 +5737,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "walk",
@@ -5340,6 +5753,7 @@
    "lemma_id": "d68e8e9de50a375e",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5351,6 +5765,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "country",
@@ -5366,6 +5781,7 @@
    "lemma_id": "4571d3e286fc9a81",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5377,6 +5793,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "father",
@@ -5392,6 +5809,7 @@
    "lemma_id": "3101376a275e7d2c",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5402,6 +5820,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "only",
@@ -5421,6 +5840,7 @@
    "lemma_id": "a857fb8443f08d81",
    "origin": "ai_generated",
    "part_of_speech": "particle",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5429,6 +5849,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "outrigger",
@@ -5444,6 +5865,7 @@
    "lemma_id": "ae3f1cdc98c95d0c",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5455,6 +5877,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "salt",
@@ -5470,6 +5893,7 @@
    "lemma_id": "c1f50c4057b6b75f",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5482,6 +5906,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "muscle",
@@ -5497,6 +5922,7 @@
    "lemma_id": "bacbab27e782de43",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5507,6 +5933,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "float",
@@ -5522,6 +5949,7 @@
    "lemma_id": "771b008e6475b81a",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5532,6 +5960,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "three",
@@ -5547,6 +5976,7 @@
    "lemma_id": "9805cb88fffa5882",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5558,6 +5988,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "king",
@@ -5573,6 +6004,7 @@
    "lemma_id": "665680a0e0aba3f7",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5585,6 +6017,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "leg",
@@ -5600,6 +6033,7 @@
    "lemma_id": "d644d5cda7354f85",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5611,6 +6045,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "drink",
@@ -5626,6 +6061,7 @@
    "lemma_id": "36d76cb82e083564",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5637,6 +6073,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "burn",
@@ -5652,6 +6089,7 @@
    "lemma_id": "ccd925e04a8ebde3",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5661,6 +6099,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "green",
@@ -5676,6 +6115,7 @@
    "lemma_id": "504f77e009decd4f",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5685,6 +6125,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bait fish",
@@ -5700,6 +6141,7 @@
    "lemma_id": "f36ff902e934be8f",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5710,6 +6152,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sleep",
@@ -5725,6 +6168,7 @@
    "lemma_id": "a9be22982ee7a3b3",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5736,6 +6180,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mana (divine power)",
@@ -5755,6 +6200,7 @@
    "lemma_id": "fc4adc9ad789f534",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5765,6 +6211,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "breathe",
@@ -5780,6 +6227,7 @@
    "lemma_id": "d2c5c4e1b7c62993",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5791,6 +6239,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bad",
@@ -5806,6 +6255,7 @@
    "lemma_id": "b49e03fbf224abe2",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -5814,6 +6264,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bottom",
@@ -5829,6 +6280,7 @@
    "lemma_id": "8e3a70c4fe664e78",
    "origin": "ai_generated",
    "part_of_speech": "preposition",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5840,6 +6292,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "enter",
@@ -5855,6 +6308,7 @@
    "lemma_id": "be13e50271217c6f",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5866,6 +6320,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tail",
@@ -5881,6 +6336,7 @@
    "lemma_id": "144d76178dd98c71",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5892,6 +6348,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "nose",
@@ -5907,6 +6364,7 @@
    "lemma_id": "f1d9dacf03b4145e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5918,6 +6376,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "we two (not you)",
@@ -5933,6 +6392,7 @@
    "lemma_id": "99b6ae42375b8498",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5942,6 +6402,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "guts",
@@ -5961,6 +6422,7 @@
    "lemma_id": "eba72ee591df00c0",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -5973,6 +6435,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "long",
@@ -5988,6 +6451,7 @@
    "lemma_id": "bbc9023a37fea288",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -5997,6 +6461,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rain",
@@ -6012,6 +6477,7 @@
    "lemma_id": "0202207dc1351886",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6023,6 +6489,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rongorongo expert",
@@ -6038,6 +6505,7 @@
    "lemma_id": "4d12220f61aaa449",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6048,6 +6516,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hand",
@@ -6065,6 +6534,7 @@
    "lemma_id": "57ff7bc14f4923b8",
    "origin": "sourced",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -6077,6 +6547,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fog",
@@ -6092,6 +6563,7 @@
    "lemma_id": "97dd4085b63609ee",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6103,6 +6575,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "eye",
@@ -6118,6 +6591,7 @@
    "lemma_id": "f970ff2e9cb190f4",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -6130,6 +6604,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "meat",
@@ -6145,6 +6620,7 @@
    "lemma_id": "18da054a40953873",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6156,6 +6632,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dust",
@@ -6171,6 +6648,7 @@
    "lemma_id": "a125b1ad11292945",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6181,6 +6659,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mother",
@@ -6196,6 +6675,7 @@
    "lemma_id": "272a1fac68605aff",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6206,6 +6686,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ten",
@@ -6221,6 +6702,7 @@
    "lemma_id": "ab5d986ad0e10f2f",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6232,6 +6714,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rope",
@@ -6249,6 +6732,7 @@
    "lemma_id": "1d7296464bf32094",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6260,6 +6744,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "penis",
@@ -6275,6 +6760,7 @@
    "lemma_id": "26c1e46480a185dd",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6286,6 +6772,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "idea",
@@ -6303,6 +6790,7 @@
    "lemma_id": "67de56d7959182ef",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6314,6 +6802,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "saddle",
@@ -6329,6 +6818,7 @@
    "lemma_id": "b65bede5bfc83ee2",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6339,6 +6829,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "loincloth",
@@ -6354,6 +6845,7 @@
    "lemma_id": "872ca6d549d3ffbf",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6364,6 +6856,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "I",
@@ -6381,6 +6874,7 @@
    "lemma_id": "31c5de80c9c7a7e6",
    "origin": "sourced",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -6391,6 +6885,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "seven",
@@ -6406,6 +6901,7 @@
    "lemma_id": "c125fe658629e36f",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6417,6 +6913,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rongorongo lines",
@@ -6434,6 +6931,7 @@
    "lemma_id": "49ba0023eb58f527",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6444,6 +6942,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "taro",
@@ -6459,6 +6958,7 @@
    "lemma_id": "b477464d56cc44d8",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6469,6 +6969,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rongorongo",
@@ -6486,6 +6987,7 @@
    "lemma_id": "48dc3c98a95a3b8a",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6496,6 +6998,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "star",
@@ -6511,6 +7014,7 @@
    "lemma_id": "4a7e963108761f64",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6522,6 +7026,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "see",
@@ -6537,6 +7042,7 @@
    "lemma_id": "3bef138f8f03e6ee",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6548,6 +7054,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "encircle",
@@ -6565,6 +7072,7 @@
    "lemma_id": "8bab4642d9a2f620",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6573,6 +7081,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "straight",
@@ -6588,6 +7097,7 @@
    "lemma_id": "cc5ea8eccecc1956",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6597,6 +7107,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "moai topknot",
@@ -6616,6 +7127,7 @@
    "lemma_id": "7475249e37fa2148",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6626,6 +7138,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "key",
@@ -6641,6 +7154,7 @@
    "lemma_id": "e682b623a5730621",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6652,6 +7166,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ceremonial plaza",
@@ -6669,6 +7184,7 @@
    "lemma_id": "7fdbd9d58f320ff2",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6679,6 +7195,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bite",
@@ -6694,6 +7211,7 @@
    "lemma_id": "8a2ccd760d666d9f",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6703,6 +7221,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "boy",
@@ -6718,6 +7237,7 @@
    "lemma_id": "d58ebb4cc6c0df4d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6729,6 +7249,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "feather",
@@ -6744,6 +7265,7 @@
    "lemma_id": "e52ca13afc41ffb7",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6755,6 +7277,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stand",
@@ -6772,6 +7295,7 @@
    "lemma_id": "62c2087a1c1a1de9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6781,6 +7305,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sharp",
@@ -6796,6 +7321,7 @@
    "lemma_id": "61afc4c3f257af6c",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6805,6 +7331,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "pectoral ornament",
@@ -6822,6 +7349,7 @@
    "lemma_id": "b7d43f09afd4ea07",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6832,6 +7360,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hair",
@@ -6849,6 +7378,7 @@
    "lemma_id": "393e08d5ced313f5",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6859,6 +7389,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "eight",
@@ -6874,6 +7405,7 @@
    "lemma_id": "a4e28ba50cacc731",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6885,6 +7417,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stone pavement",
@@ -6900,6 +7433,7 @@
    "lemma_id": "fdbf3b06a0299244",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -6910,6 +7444,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rotten",
@@ -6925,6 +7460,7 @@
    "lemma_id": "a53b163081b6ebc4",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6934,6 +7470,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "gall",
@@ -6951,6 +7488,7 @@
    "lemma_id": "ddc35be2b68e22f7",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -6963,6 +7501,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "smile",
@@ -6978,6 +7517,7 @@
    "lemma_id": "28615b734ffb9d20",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -6989,6 +7529,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "red",
@@ -7006,6 +7547,7 @@
    "lemma_id": "43fa6ee876ff2836",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7014,6 +7556,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "remember",
@@ -7029,6 +7572,7 @@
    "lemma_id": "67de56d7959182ef",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7040,6 +7584,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "hundred",
@@ -7057,6 +7602,7 @@
    "lemma_id": "4ea9ddbdc29cfe43",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7067,6 +7613,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "joke",
@@ -7082,6 +7629,7 @@
    "lemma_id": "ca8f68c134353ca1",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7092,6 +7640,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "baby",
@@ -7107,6 +7656,7 @@
    "lemma_id": "508a36ff012db992",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7119,6 +7669,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "who",
@@ -7134,6 +7685,7 @@
    "lemma_id": "2d26c4015d0432b3",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7142,6 +7694,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "chicken",
@@ -7159,6 +7712,7 @@
    "lemma_id": "b0e864c2a1901e4e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7171,6 +7725,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "snore",
@@ -7186,6 +7741,7 @@
    "lemma_id": "fa7ab5d97ebd267e",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7197,6 +7753,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "girl",
@@ -7212,6 +7769,7 @@
    "lemma_id": "872fbf4230488784",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7223,6 +7781,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sea",
@@ -7238,6 +7797,7 @@
    "lemma_id": "c9f366b10d086d94",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7249,6 +7809,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "wife",
@@ -7264,6 +7825,7 @@
    "lemma_id": "174a7f3b02419739",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7276,6 +7838,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "two",
@@ -7291,6 +7854,7 @@
    "lemma_id": "178346c5bcca71b8",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7302,6 +7866,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "and",
@@ -7317,6 +7882,7 @@
    "lemma_id": "808dd794f7a8f6f6",
    "origin": "ai_generated",
    "part_of_speech": "conjunction",
+   "respelling": null,
    "sources": [
     "ids"
    ],
@@ -7325,6 +7891,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "count",
@@ -7340,6 +7907,7 @@
    "lemma_id": "1706dd6991e37fb2",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7351,6 +7919,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "on the left",
@@ -7366,6 +7935,7 @@
    "lemma_id": "ada555017ace0c8c",
    "origin": "ai_generated",
    "part_of_speech": "adverb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7375,6 +7945,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "that (near you)",
@@ -7390,6 +7961,7 @@
    "lemma_id": "b609528769e6d6ce",
    "origin": "ai_generated",
    "part_of_speech": "determiner",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7398,6 +7970,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "head",
@@ -7413,6 +7986,7 @@
    "lemma_id": "778e6de7e7719ba7",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7425,6 +7999,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bone",
@@ -7440,6 +8015,7 @@
    "lemma_id": "7e9b7c99867dd307",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7451,6 +8027,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "worm",
@@ -7466,6 +8043,7 @@
    "lemma_id": "1e125b500a27a320",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -7477,6 +8055,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tongue",
@@ -7492,6 +8071,7 @@
    "lemma_id": "25994a7a911583b7",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7504,6 +8084,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "order",
@@ -7523,6 +8104,7 @@
    "lemma_id": "0601eacd0fa6e929",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7533,6 +8115,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "creator god",
@@ -7553,6 +8136,7 @@
    "lemma_id": "6cf0d31cedf1d7b4",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7563,6 +8147,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "lettuce",
@@ -7578,6 +8163,7 @@
    "lemma_id": "a5bd5b723c38d3ba",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7588,6 +8174,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dig",
@@ -7603,6 +8190,7 @@
    "lemma_id": "c79b6b01b2cb9907",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7611,6 +8199,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "Rapa Nui people",
@@ -7626,6 +8215,7 @@
    "lemma_id": "ae9f1fbd71a18965",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7636,6 +8226,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "jump",
@@ -7653,6 +8244,7 @@
    "lemma_id": "a6eaf6805d7c41b3",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7664,6 +8256,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "Tapati festival",
@@ -7683,6 +8276,7 @@
    "lemma_id": "484d3db29deb8dd6",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7693,6 +8287,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "smoke",
@@ -7708,6 +8303,7 @@
    "lemma_id": "ddc35be2b68e22f7",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7720,6 +8316,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "death",
@@ -7735,6 +8332,7 @@
    "lemma_id": "8fb9a69b6a848406",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7745,6 +8343,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "power",
@@ -7760,6 +8359,7 @@
    "lemma_id": "fc4adc9ad789f534",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7768,6 +8368,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "red",
@@ -7785,6 +8386,7 @@
    "lemma_id": "e0d92d9f0f61090a",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7794,6 +8396,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ash",
@@ -7809,6 +8412,7 @@
    "lemma_id": "fadfadece7af6256",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7819,6 +8423,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "white",
@@ -7834,6 +8439,7 @@
    "lemma_id": "ab57432bc06097a6",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7843,6 +8449,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "carve",
@@ -7858,6 +8465,7 @@
    "lemma_id": "b7df1177bc4da514",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7869,6 +8477,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "old",
@@ -7884,6 +8493,7 @@
    "lemma_id": "fc966c0b9b8158cc",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -7892,6 +8502,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fingernail",
@@ -7909,6 +8520,7 @@
    "lemma_id": "d4abb9527ebff8af",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -7920,6 +8532,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bird",
@@ -7937,6 +8550,7 @@
    "lemma_id": "26cd5d5d7be3b988",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7949,6 +8563,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "say",
@@ -7964,6 +8579,7 @@
    "lemma_id": "0c0620ca9845778b",
    "origin": "sourced",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -7976,6 +8592,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "thank you",
@@ -7993,6 +8610,7 @@
    "lemma_id": "aa67cd85bdfc5bbb",
    "origin": "ai_generated",
    "part_of_speech": "interjection",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8003,6 +8621,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "leaf",
@@ -8018,6 +8637,7 @@
    "lemma_id": "4ea9ddbdc29cfe43",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8028,6 +8648,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "come",
@@ -8043,6 +8664,7 @@
    "lemma_id": "62c2087a1c1a1de9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8054,6 +8676,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "water",
@@ -8069,6 +8692,7 @@
    "lemma_id": "a643e24a2e3109da",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8081,6 +8705,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "mother",
@@ -8096,6 +8721,7 @@
    "lemma_id": "5ba42ba52f9e2974",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8106,6 +8732,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "haul away",
@@ -8125,6 +8752,7 @@
    "lemma_id": "1bd22395a5996954",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8133,6 +8761,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "year",
@@ -8148,6 +8777,7 @@
    "lemma_id": "10820a8abf307079",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8159,6 +8789,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "bad",
@@ -8174,6 +8805,7 @@
    "lemma_id": "e0e7a50e8d5f9572",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8183,6 +8815,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "goodbye",
@@ -8198,6 +8831,7 @@
    "lemma_id": "b8dad07629f1503e",
    "origin": "ai_generated",
    "part_of_speech": "interjection",
+   "respelling": null,
    "sources": [
     "wiktionary-en",
     "wiktionary-es"
@@ -8209,6 +8843,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dead",
@@ -8224,6 +8859,7 @@
    "lemma_id": "cb2ecdae38fcc254",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8233,6 +8869,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fingernail",
@@ -8250,6 +8887,7 @@
    "lemma_id": "e65d9572f3a463c4",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8261,6 +8899,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "Rapa Nui language",
@@ -8276,6 +8915,7 @@
    "lemma_id": "ae9f1fbd71a18965",
    "origin": "ai_generated",
    "part_of_speech": "proper noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8287,6 +8927,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "kindle",
@@ -8302,6 +8943,7 @@
    "lemma_id": "bdff34d853ab28c9",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8310,6 +8952,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "turtle",
@@ -8325,6 +8968,7 @@
    "lemma_id": "4a830ec1b0438c43",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8337,6 +8981,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "that (over there)",
@@ -8352,6 +8997,7 @@
    "lemma_id": "2f3c15dd980ed97e",
    "origin": "ai_generated",
    "part_of_speech": "determiner",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8360,6 +9006,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "turn",
@@ -8377,6 +9024,7 @@
    "lemma_id": "e682b623a5730621",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8388,6 +9036,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "current",
@@ -8405,6 +9054,7 @@
    "lemma_id": "ddc35be2b68e22f7",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8417,6 +9067,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "wood",
@@ -8434,6 +9085,7 @@
    "lemma_id": "d526e91be1ede0ab",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8446,6 +9098,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ask",
@@ -8461,6 +9114,7 @@
    "lemma_id": "75f156bb30fefcbc",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8472,6 +9126,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "cut",
@@ -8487,6 +9142,7 @@
    "lemma_id": "f4fc89f80777d83f",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8496,6 +9152,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tease",
@@ -8513,6 +9170,7 @@
    "lemma_id": "ca8f68c134353ca1",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8523,6 +9181,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "think",
@@ -8538,6 +9197,7 @@
    "lemma_id": "67de56d7959182ef",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8549,6 +9209,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "time",
@@ -8568,6 +9229,7 @@
    "lemma_id": "dbcc20b4bd69eb5d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8578,6 +9240,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "boundary",
@@ -8595,6 +9258,7 @@
    "lemma_id": "b720e4d3dc1a3194",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8605,6 +9269,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sacred",
@@ -8620,6 +9285,7 @@
    "lemma_id": "933f6e46d09194f4",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8631,6 +9297,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "house",
@@ -8648,6 +9315,7 @@
    "lemma_id": "e42e5d21a26532fb",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8660,6 +9328,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "reddish",
@@ -8675,6 +9344,7 @@
    "lemma_id": "3a8f6c784e955b31",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -8683,6 +9353,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "four",
@@ -8698,6 +9369,7 @@
    "lemma_id": "d2c5c4e1b7c62993",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8709,6 +9381,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "very big",
@@ -8728,6 +9401,7 @@
    "lemma_id": "409ff982a09b1c48",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8737,6 +9411,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "afraid",
@@ -8752,6 +9427,7 @@
    "lemma_id": "da42b3c469744925",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8763,6 +9439,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fall",
@@ -8780,6 +9457,7 @@
    "lemma_id": "f55fd38ed827da9b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8791,6 +9469,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "watch",
@@ -8808,6 +9487,7 @@
    "lemma_id": "3bef138f8f03e6ee",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8819,6 +9499,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "smell",
@@ -8834,6 +9515,7 @@
    "lemma_id": "15451a7335c856ef",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8845,6 +9527,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "one",
@@ -8860,6 +9543,7 @@
    "lemma_id": "10808d9e9e5f965f",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8871,6 +9555,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "louse",
@@ -8886,6 +9571,7 @@
    "lemma_id": "1168edc52a797e90",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -8898,6 +9584,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "four",
@@ -8913,6 +9600,7 @@
    "lemma_id": "40415864e82f7e45",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8924,6 +9612,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "stone",
@@ -8941,6 +9630,7 @@
    "lemma_id": "e978192f2a269e45",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8952,6 +9642,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ground",
@@ -8971,6 +9662,7 @@
    "lemma_id": "4571d3e286fc9a81",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -8982,6 +9674,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "good",
@@ -9001,6 +9694,7 @@
    "lemma_id": "13dba8e95657156b",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9010,6 +9704,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tree",
@@ -9025,6 +9720,7 @@
    "lemma_id": "d526e91be1ede0ab",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9037,6 +9733,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "wind",
@@ -9052,6 +9749,7 @@
    "lemma_id": "94fd1c29c8076658",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9063,6 +9761,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "gizzard",
@@ -9078,6 +9777,7 @@
    "lemma_id": "a86b519d98045cef",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9088,6 +9788,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "knee",
@@ -9103,6 +9804,7 @@
    "lemma_id": "c677d6b7c2bc6df6",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9114,6 +9816,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tattoo",
@@ -9129,6 +9832,7 @@
    "lemma_id": "a9603e19f41e2fa5",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9140,6 +9844,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "harpoon",
@@ -9155,6 +9860,7 @@
    "lemma_id": "4b09efcd7e11c810",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9165,6 +9871,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "cloud",
@@ -9180,6 +9887,7 @@
    "lemma_id": "b54b1af32751cda8",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9192,6 +9900,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "but",
@@ -9207,6 +9916,7 @@
    "lemma_id": "ce7fca844a41bc3a",
    "origin": "ai_generated",
    "part_of_speech": "conjunction",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9215,6 +9925,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "string",
@@ -9232,6 +9943,7 @@
    "lemma_id": "692b9f1c4c350770",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9243,6 +9955,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "fire",
@@ -9258,6 +9971,7 @@
    "lemma_id": "85a412866079fb47",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9270,6 +9984,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "father",
@@ -9285,6 +10000,7 @@
    "lemma_id": "bf7185e63366773b",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9295,6 +10011,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dance",
@@ -9310,6 +10027,7 @@
    "lemma_id": "49616ffb2478972b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9321,6 +10039,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "we (not you)",
@@ -9336,6 +10055,7 @@
    "lemma_id": "248f9e9c4708033f",
    "origin": "ai_generated",
    "part_of_speech": "pronoun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9345,6 +10065,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "the",
@@ -9360,6 +10081,7 @@
    "lemma_id": "5e5a558e46c5cd38",
    "origin": "ai_generated",
    "part_of_speech": "determiner",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9368,6 +10090,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "boat",
@@ -9385,6 +10108,7 @@
    "lemma_id": "14290b6219f994ab",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9397,6 +10121,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "frigatebird",
@@ -9412,6 +10137,7 @@
    "lemma_id": "22453c536a59567d",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9422,6 +10148,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "ten",
@@ -9437,6 +10164,7 @@
    "lemma_id": "2a18ea857c3e06f8",
    "origin": "ai_generated",
    "part_of_speech": "numeral",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9447,6 +10175,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "gnaw",
@@ -9462,6 +10191,7 @@
    "lemma_id": "ae046fa4e3172280",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9470,6 +10200,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "spider",
@@ -9485,6 +10216,7 @@
    "lemma_id": "4a830ec1b0438c43",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9497,6 +10229,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tooth",
@@ -9514,6 +10247,7 @@
    "lemma_id": "35d10cee61569021",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9526,6 +10260,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "scratch",
@@ -9541,6 +10276,7 @@
    "lemma_id": "81fe055d37fe838e",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9551,6 +10287,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "tide",
@@ -9566,6 +10303,7 @@
    "lemma_id": "c9f366b10d086d94",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9577,6 +10315,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "lose",
@@ -9592,6 +10331,7 @@
    "lemma_id": "a542e2af7b8a3838",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9601,6 +10341,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "take",
@@ -9618,6 +10359,7 @@
    "lemma_id": "d298c269744d488b",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9627,6 +10369,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dark grey",
@@ -9644,6 +10387,7 @@
    "lemma_id": "21e4bcc4911cfaee",
    "origin": "ai_generated",
    "part_of_speech": "adjective",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9652,6 +10396,7 @@
   },
   {
    "cefr_level": "B2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "whistle",
@@ -9667,6 +10412,7 @@
    "lemma_id": "d754fbb1fc3c6ff1",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9678,6 +10424,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "refugee record",
@@ -9693,6 +10440,7 @@
    "lemma_id": "6d0779a426c249ab",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9703,6 +10451,7 @@
   },
   {
    "cefr_level": "C2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rongorongo",
@@ -9720,6 +10469,7 @@
    "lemma_id": "47ad5c1a49715826",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9730,6 +10480,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "center",
@@ -9745,6 +10496,7 @@
    "lemma_id": "859e3c90e827a1f2",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9757,6 +10509,7 @@
   },
   {
    "cefr_level": "C1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "dance paddle",
@@ -9772,6 +10525,7 @@
    "lemma_id": "f71b2c643f9f420b",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9782,6 +10536,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "here",
@@ -9797,6 +10552,7 @@
    "lemma_id": "cfb114b2eab8252f",
    "origin": "ai_generated",
    "part_of_speech": "adverb",
+   "respelling": null,
    "sources": [
     "wiktionary-en"
    ],
@@ -9805,6 +10561,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "flow",
@@ -9822,6 +10579,7 @@
    "lemma_id": "15327a4723672055",
    "origin": "ai_generated",
    "part_of_speech": "verb",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9833,6 +10591,7 @@
   },
   {
    "cefr_level": "B1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "rooster",
@@ -9848,6 +10607,7 @@
    "lemma_id": "b0e864c2a1901e4e",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9860,6 +10620,7 @@
   },
   {
    "cefr_level": "A1",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "sky",
@@ -9875,6 +10636,7 @@
    "lemma_id": "b54b1af32751cda8",
    "origin": "sourced",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en",
@@ -9887,6 +10649,7 @@
   },
   {
    "cefr_level": "A2",
+   "emoji": null,
    "glosses": {
     "en": {
      "lead": "belly",
@@ -9904,6 +10667,7 @@
    "lemma_id": "6ce373d6d5d34512",
    "origin": "ai_generated",
    "part_of_speech": "noun",
+   "respelling": null,
    "sources": [
     "ids",
     "wiktionary-en"
@@ -9941,6 +10705,7 @@
   }
  ],
  "data_license": "CC BY-SA 4.0",
+ "lessons": [],
  "sentences": [
   {
    "id": "s__iorana_bye",
@@ -9948,6 +10713,7 @@
     "b8dad07629f1503e"
    ],
    "origin": "ai_generated",
+   "respelling": null,
    "text": "ʻIorana!",
    "translations": {
     "en": "Goodbye!",
@@ -9965,6 +10731,7 @@
     "c9d69d00e4730f5f"
    ],
    "origin": "ai_generated",
+   "respelling": null,
    "text": "ʻIorana! Pe hē koe?",
    "translations": {
     "en": "Hi! How are you?",
@@ -9984,6 +10751,7 @@
     "c9d69d00e4730f5f"
    ],
    "origin": "ai_generated",
+   "respelling": null,
    "text": "Riva riva, ʻe koe?",
    "translations": {
     "en": "Fine, and you?",
@@ -10002,6 +10770,7 @@
     "aa67cd85bdfc5bbb"
    ],
    "origin": "ai_generated",
+   "respelling": null,
    "text": "Riva riva, māuru-uru.",
    "translations": {
     "en": "Fine, thanks.",

@@ -74,12 +74,79 @@ def test_merge_appends_new_rows(data_fol: Path) -> None:
     """New rows go after the existing ones, which keep their text."""
     before = snapshot(data_fol)
     report = merge_batch(water_batch(), data_fol)
-    assert report.added == {"concepts": 1, "lemmas": 1, "senses": 1, "glosses": 1}
+    assert report.added == {
+        "concepts": 1,
+        "lemmas": 1,
+        "senses": 1,
+        "glosses": 1,
+        "sentences": 0,
+        "conversations": 0,
+        "lessons": 0,
+    }
     after = snapshot(data_fol)
     for name in ("concepts.jsonl", "lemmas.jsonl", "senses.jsonl", "glosses.jsonl"):
         assert after[name].startswith(before[name])
         assert len(after[name].splitlines()) == len(before[name].splitlines()) + 1
     assert after["sources.jsonl"] == before["sources.jsonl"]
+
+
+def test_merge_adds_sentences_conversations_and_lessons(data_fol: Path) -> None:
+    """A batch carries the new tables; a lesson may point at its own batch rows."""
+    batch = water_batch()
+    batch["rows"]["sentences"] = [
+        {
+            "id": "s__vai",
+            "text": "Vai",
+            "translations": {"en": "water", "es": "agua"},
+            "lemma_ids": [VAI_LEMMA],
+            **SOURCED,
+        },
+    ]
+    batch["rows"]["conversations"] = [
+        {
+            "id": "v__vai",
+            "title": "Water",
+            "turns": [{"speaker": "A", "sentence_id": "s__vai"}],
+            **SOURCED,
+        },
+    ]
+    batch["rows"]["lessons"] = [
+        {
+            "id": "l__water",
+            "number": 2,
+            "kind": "lesson",
+            "title": {"en": "Water", "es": "Agua"},
+            "items": [sense_id(VAI_LEMMA, WATER_CONCEPT), "s__vai"],
+            "exchange": "v__vai",
+            **SOURCED,
+        },
+    ]
+    report = merge_batch(batch, data_fol)
+    assert report.added["sentences"] == 1
+    assert report.added["conversations"] == 1
+    assert report.added["lessons"] == 1
+    assert (data_fol / "lessons.jsonl").read_text("utf-8").count(
+        "\n"
+    ) == 2  # greeting + water
+
+
+def test_lesson_numbered_with_a_gap_fails_the_check(data_fol: Path) -> None:
+    """The merged lessons go through the data checker; nothing is written."""
+    before = snapshot(data_fol)
+    batch = water_batch()
+    batch["rows"]["lessons"] = [
+        {
+            "id": "l__water",
+            "number": 3,
+            "kind": "lesson",
+            "title": {"en": "Water", "es": "Agua"},
+            "items": [sense_id(VAI_LEMMA, WATER_CONCEPT)],
+            **SOURCED,
+        },
+    ]
+    with pytest.raises(MergeCheckError, match="gap"):
+        merge_batch(batch, data_fol)
+    assert snapshot(data_fol) == before
 
 
 def test_merge_twice_adds_nothing(data_fol: Path) -> None:
@@ -124,7 +191,7 @@ def test_check_failure_writes_nothing(data_fol: Path) -> None:
 
 
 def test_unknown_table_is_refused(data_fol: Path) -> None:
-    """A batch may only add concepts, lemmas, senses and glosses."""
+    """A batch may only add the tables of ``MERGED_TABLES``, not sources."""
     with pytest.raises(UnknownBatchTableError):
         merge_batch({"rows": {"sources": []}}, data_fol)
 

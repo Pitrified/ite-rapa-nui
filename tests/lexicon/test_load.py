@@ -13,7 +13,7 @@ from ite_rapa_nui.lexicon.source import Source
 def test_missing_files_are_empty_tables(tmp_path: Path) -> None:
     """A folder with no files loads as seven empty tables."""
     lexicon = load_lexicon(tmp_path)
-    assert [len(table.rows) for table in lexicon.tables()] == [0] * 7
+    assert [len(table.rows) for table in lexicon.tables()] == [0] * 8
     assert lexicon.row_errors() == []
 
 
@@ -28,6 +28,7 @@ def test_valid_rows_load(rows: dict, write_data: Callable) -> None:
         "glosses",
         "sentences",
         "conversations",
+        "lessons",
     ]
     assert len(lexicon.glosses.rows) == 2
     assert lexicon.glosses.lines == [1, 2]

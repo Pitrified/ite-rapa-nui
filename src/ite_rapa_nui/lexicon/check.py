@@ -18,6 +18,8 @@ from ite_rapa_nui.lexicon.ids import gloss_id
 from ite_rapa_nui.lexicon.ids import lemma_id
 from ite_rapa_nui.lexicon.ids import sense_id
 from ite_rapa_nui.lexicon.lemma import Lemma
+from ite_rapa_nui.lexicon.lesson import Lesson
+from ite_rapa_nui.lexicon.lesson import LessonKind
 from ite_rapa_nui.lexicon.load import Lexicon
 from ite_rapa_nui.lexicon.load import Table
 from ite_rapa_nui.lexicon.load import load_lexicon
@@ -26,6 +28,7 @@ from ite_rapa_nui.lexicon.provenance import ProvenanceRow
 from ite_rapa_nui.lexicon.provenance import Status
 
 MAX_ERRORS_SHOWN = 20
+LESSON_TITLE_LANGUAGES = ("en", "es")
 
 
 def _duplicate_ids(table: Table) -> list[DataError]:
@@ -117,11 +120,61 @@ def _lead_glosses(table: Table[Gloss]) -> list[DataError]:
     return errors
 
 
+def _lesson_titles(table: Table[Lesson]) -> list[DataError]:
+    """Report each lesson that lacks an English or a Spanish title."""
+    return [
+        DataRowError(table.path, line, row.id, f"no {language!r} title")
+        for row, line in zip(table.rows, table.lines, strict=True)
+        for language in LESSON_TITLE_LANGUAGES
+        if language not in row.title
+    ]
+
+
+def _lesson_numbers(table: Table[Lesson]) -> list[DataError]:
+    """Report a repeated number and a gap, so the numbers run 1, 2, 3 ...
+
+    A review may cover only lessons with a lower number.
+    Rejected rows are history and do not count.
+    """
+    errors: list[DataError] = []
+    live = [
+        (row, line)
+        for row, line in zip(table.rows, table.lines, strict=True)
+        if row.status is not Status.REJECTED
+    ]
+    live.sort(key=lambda pair: (pair[0].number, pair[1]))
+    number_of = {row.id: row.number for row, _ in live}
+    previous = 0
+    for row, line in live:
+        if row.number == previous:
+            reason = f"number {row.number} is used by an earlier lesson"
+            errors.append(DataReferenceError(table.path, line, row.id, reason))
+            continue
+        if row.number != previous + 1:
+            reason = f"number {row.number} leaves a gap, expected {previous + 1}"
+            errors.append(DataReferenceError(table.path, line, row.id, reason))
+        previous = row.number
+        if row.kind is not LessonKind.REVIEW:
+            continue
+        errors.extend(
+            DataReferenceError(
+                table.path,
+                line,
+                row.id,
+                f"review {row.number} covers {ref!r}, which is not an earlier lesson",
+            )
+            for ref in row.covers
+            if ref in number_of and number_of[ref] >= row.number
+        )
+    return errors
+
+
 def check_lexicon(lexicon: Lexicon) -> list[DataError]:
     """Run every check on a loaded lexicon.
 
     Returns the load errors first, then the checks on the rows that loaded:
-    unique ids, stored ids, references, and one lead gloss per concept and language.
+    unique ids, stored ids, references, one lead gloss per concept and language,
+    and the lessons: both titles, numbers 1, 2, 3 ..., reviews covering earlier lessons.
 
     Args:
         lexicon: The loaded tables.
@@ -146,6 +199,9 @@ def check_lexicon(lexicon: Lexicon) -> list[DataError]:
     concept_ids = {row.id for row in lexicon.concepts.rows}
     lemma_ids = {row.id for row in lexicon.lemmas.rows}
     sentence_ids = {row.id for row in lexicon.sentences.rows}
+    sense_ids = {row.id for row in lexicon.senses.rows}
+    conversation_ids = {row.id for row in lexicon.conversations.rows}
+    lesson_ids = {row.id for row in lexicon.lessons.rows}
 
     for table in lexicon.tables():
         if table is not lexicon.sources:
@@ -190,6 +246,27 @@ def check_lexicon(lexicon: Lexicon) -> list[DataError]:
             "sentence",
         ),
     )
+    errors.extend(
+        _references(
+            lexicon.lessons,
+            lambda r: r.items,
+            sense_ids | sentence_ids,
+            "sense or sentence",
+        ),
+    )
+    errors.extend(
+        _references(lexicon.lessons, lambda r: r.covers, lesson_ids, "lesson"),
+    )
+    errors.extend(
+        _references(
+            lexicon.lessons,
+            lambda r: [r.exchange] if r.exchange else [],
+            conversation_ids,
+            "conversation",
+        ),
+    )
+    errors.extend(_lesson_titles(lexicon.lessons))
+    errors.extend(_lesson_numbers(lexicon.lessons))
     errors.extend(_lead_glosses(lexicon.glosses))
     return errors
 

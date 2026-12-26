@@ -35,6 +35,7 @@ def test_valid_rows_pass(rows: dict, write_data: Callable) -> None:
         "glosses",
         "sentences",
         "conversations",
+        "lessons",
     ],
 )
 def test_duplicate_id(rows: dict, write_data: Callable, table: str) -> None:
@@ -86,6 +87,123 @@ def test_dangling_conversation_turn(rows: dict, write_data: Callable) -> None:
     assert isinstance(error, DataReferenceError)
     assert "unknown sentence 's__missing'" in error.reason
     assert error.row_id == "v__greeting"
+
+
+def _review(number: int, covers: list[str], row_id: str | None = None) -> dict:
+    """Return a sourced review row."""
+    return {
+        "id": row_id or f"l__review-{number}",
+        "number": number,
+        "kind": "review",
+        "title": {"en": "Review", "es": "Repaso"},
+        "covers": covers,
+        "origin": "sourced",
+        "sources": ["wikt"],
+    }
+
+
+@pytest.mark.parametrize(
+    ("changes", "what"),
+    [
+        ({"items": ["0000000000000000"]}, "unknown sense or sentence"),
+        ({"items": ["s__missing"]}, "unknown sense or sentence"),
+        ({"exchange": "v__missing"}, "unknown conversation"),
+    ],
+    ids=["item-sense", "item-sentence", "exchange"],
+)
+def test_dangling_lesson_reference(
+    rows: dict,
+    write_data: Callable,
+    changes: dict,
+    what: str,
+) -> None:
+    """A lesson item or exchange that no row has is reported."""
+    rows["lessons"][0].update(changes)
+    (error,) = _errors(rows, write_data)
+    assert isinstance(error, DataReferenceError)
+    assert what in error.reason
+    assert error.path.name == "lessons.jsonl"
+    assert error.row_id == "l__greeting"
+
+
+def test_dangling_cover(rows: dict, write_data: Callable) -> None:
+    """A review covering a lesson that does not exist is reported."""
+    rows["lessons"].append(_review(2, ["l__missing"]))
+    (error,) = _errors(rows, write_data)
+    assert "unknown lesson 'l__missing'" in error.reason
+
+
+def test_review_covers_earlier_lessons(rows: dict, write_data: Callable) -> None:
+    """A review may cover lessons with a lower number, not itself or a later one."""
+    rows["lessons"].append(_review(2, ["l__greeting"]))
+    assert _errors(rows, write_data) == []
+    rows["lessons"][1]["covers"] = ["l__greeting", "l__review-2"]
+    (error,) = _errors(rows, write_data)
+    assert "not an earlier lesson" in error.reason
+    assert error.row_id == "l__review-2"
+
+
+def test_review_covering_a_later_lesson(rows: dict, write_data: Callable) -> None:
+    """A review numbered before the lesson it covers is reported."""
+    rows["lessons"][0]["number"] = 2
+    rows["lessons"].append(_review(1, ["l__greeting"]))
+    (error,) = _errors(rows, write_data)
+    assert error.row_id == "l__review-1"
+    assert "not an earlier lesson" in error.reason
+
+
+def test_lesson_numbers_with_a_gap(rows: dict, write_data: Callable) -> None:
+    """Numbers 1 and 3 leave a gap, reported at the lesson with the later number."""
+    rows["lessons"].append(_review(3, ["l__greeting"]))
+    (error,) = _errors(rows, write_data)
+    assert isinstance(error, DataReferenceError)
+    assert "gap, expected 2" in error.reason
+    assert error.row_id == "l__review-3"
+    assert error.line == 2
+
+
+def test_lesson_numbers_must_start_at_one(rows: dict, write_data: Callable) -> None:
+    """A course whose first number is 2 has a gap at its first lesson."""
+    rows["lessons"][0]["number"] = 2
+    (error,) = _errors(rows, write_data)
+    assert "expected 1" in error.reason
+
+
+def test_lesson_number_repeated(rows: dict, write_data: Callable) -> None:
+    """A repeated number is reported at the later row, once."""
+    rows["lessons"].append(_review(1, ["l__greeting"]))
+    errors = [e for e in _errors(rows, write_data) if "number" in e.reason]
+    assert len(errors) == 1
+    assert "used by an earlier lesson" in errors[0].reason
+    assert errors[0].row_id == "l__review-1"
+
+
+def test_rejected_lesson_does_not_count_in_numbers(
+    rows: dict,
+    write_data: Callable,
+) -> None:
+    """A rejected lesson is history: its number may repeat."""
+    rows["lessons"].append(_review(1, ["l__greeting"]) | {"status": "rejected"})
+    assert _errors(rows, write_data) == []
+
+
+@pytest.mark.parametrize("missing", ["en", "es"])
+def test_lesson_needs_both_titles(
+    rows: dict,
+    write_data: Callable,
+    missing: str,
+) -> None:
+    """A lesson with only one of the two titles is reported."""
+    del rows["lessons"][0]["title"][missing]
+    (error,) = _errors(rows, write_data)
+    assert isinstance(error, DataRowError)
+    assert f"no {missing!r} title" in error.reason
+
+
+def test_no_lessons_file_is_fine(rows: dict, write_data: Callable) -> None:
+    """Data with no lessons table has no lesson error."""
+    del rows["lessons"]
+    assert _errors(rows, write_data) == []
 
 
 def test_unknown_source_id(rows: dict, write_data: Callable) -> None:
@@ -223,6 +341,7 @@ def test_main_ok(
     assert main(write_data(rows)) == 0
     out = capsys.readouterr().out
     assert "glosses: 2 rows" in out
+    assert "lessons: 1 rows" in out
     assert "OK: no errors" in out
 
 

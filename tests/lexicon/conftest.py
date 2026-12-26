@@ -35,7 +35,7 @@ def _generated() -> dict:
 
 
 def make_rows() -> Rows:
-    """Return a valid set of rows: a word, its concept, glosses, a conversation."""
+    """Return a valid set of rows: a word, its concept, glosses, a lesson."""
     return {
         "sources": [
             {"id": "wikt", "title": "Wiktionary", "license": "CC BY-SA 4.0"},
@@ -97,6 +97,18 @@ def make_rows() -> Rows:
                 "id": "v__greeting",
                 "title": "Greeting",
                 "turns": [{"speaker": "A", "sentence_id": "s__iorana"}],
+                **_generated(),
+            },
+        ],
+        "lessons": [
+            {
+                "id": "l__greeting",
+                "number": 1,
+                "kind": "lesson",
+                "title": {"en": "Greeting", "es": "Saludo"},
+                "emoji": "👋",
+                "items": [HARE_SENSE, "s__iorana"],
+                "exchange": "v__greeting",
                 **_generated(),
             },
         ],

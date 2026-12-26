@@ -33,12 +33,15 @@ class Sentence(ProvenanceRow):
         text: The sentence in the standard spelling.
         translations: ``{"en": ..., "es": ...}``.
         lemma_ids: The lemmas it uses, in order.
+        respelling: A pronunciation for English readers; always written by a
+            model, so the page labels it AI generated whatever the row's origin.
     """
 
     id: SentenceId
     text: str = Field(min_length=1)
     translations: dict[GlossLanguage, str] = Field(default_factory=dict)
     lemma_ids: list[str] = Field(default_factory=list)
+    respelling: str | None = Field(default=None, min_length=1)
 
     @field_validator("text")
     @classmethod

@@ -15,6 +15,7 @@ A missing file is an empty table.
 | `glosses.jsonl` | `Gloss` | a short English or Spanish answer for a concept, such as `house` or `casa` |
 | `sentences.jsonl` | `Sentence` | a Rapa Nui sentence with translations and the lemmas it uses |
 | `conversations.jsonl` | `Conversation` | an ordered dialogue, each turn a speaker and a sentence |
+| `lessons.jsonl` | `Lesson` | a step of the beginner lesson page: a lesson of items, or a review of earlier lessons |
 
 Unknown fields are an error, so a typo in a hand-written row is caught.
 
@@ -22,15 +23,29 @@ Unknown fields are an error, so a typo in a hand-written row is caught.
 
 - `Source`: `id`, `title`, `url`, `license`, `retrieved`, `notes`.
   The id `llm` is reserved.
-- `Concept`: `id`, `source_key`, `concepticon_id`, `definitions`, `definition_sources`, `lexfile`, `examples`, `topics`, provenance.
-- `Lemma`: `id`, `text`, `language` (always `rap`), `normalized`, `part_of_speech`, `topics` (always empty, see below), `examples` (each `sentence` and `translation`), `variants` (each a `form` and the `source` that spells it so), `ipa`, provenance.
+- `Concept`: `id`, `source_key`, `concepticon_id`, `definitions`, `definition_sources`, `lexfile`, `examples`, `topics`, `emoji`, provenance.
+  `emoji` is optional, a picture for the lesson card.
+- `Lemma`: `id`, `text`, `language` (always `rap`), `normalized`, `part_of_speech`, `topics` (always empty, see below), `examples` (each `sentence` and `translation`), `variants` (each a `form` and the `source` that spells it so), `ipa`, `respelling`, provenance.
   `normalized` is `text` with accents stripped and lowercased; it is filled when blank.
   The glottal stop (U+02BB) is kept, macrons are stripped.
 - `Sense`: `id`, `lemma_id`, `concept_id`, `is_best`, `form_note`, `cefr_level` (`A1` to `C2`), `cefr_is_estimated`, provenance.
 - `Gloss`: `id`, `concept_id`, `language` (`en` or `es`), `text`, `is_lead`, provenance.
   The flashcard shows the lead gloss; a concept has at most one lead per language.
-- `Sentence`: `id`, `text`, `translations` (`{"en": ..., "es": ...}`), `lemma_ids`, provenance.
+- `Sentence`: `id`, `text`, `translations` (`{"en": ..., "es": ...}`), `lemma_ids`, `respelling`, provenance.
 - `Conversation`: `id`, `title`, `turns` (each a `speaker` and a `sentence_id`), provenance.
+- `Lesson`: `id`, `number`, `kind`, `title` (`{"en": ..., "es": ...}`), `emoji`, `items`, `covers`, `exchange`, provenance.
+
+A lesson points at rows by id and copies nothing:
+`items` are sense ids and sentence ids in teaching order, `covers` are lesson ids, `exchange` is a conversation id.
+`kind` is `lesson` or `review`.
+A `lesson` has items and no `covers`; a `review` has `covers` (the lessons it mixes) and no items.
+Both titles are required; the model refuses a blank one.
+The lesson id is a readable slug starting `l__`, such as `l__greetings`.
+The lessons table may be empty or absent.
+
+`respelling` on a lemma or a sentence is a pronunciation written for English readers, such as `ee-oh-RAH-na`.
+It is always written by a model, so the page labels it AI generated whatever the `origin` of the row it sits on.
+It is optional and has no check beyond being non-blank; `ipa` is the sourced pronunciation.
 
 `part_of_speech` is one of `noun`, `verb`, `adjective`, `adverb`, `pronoun`, `numeral`, `particle`, `preposition`, `determiner`, `conjunction`, `interjection`, `proper noun`.
 
@@ -60,6 +75,7 @@ Ids are stored in the rows, and the checker recomputes them.
 | gloss | `sha1("{concept_id}::{language}::{NFC text}")[:16]` |
 | sentence | a readable slug starting `s__`, such as `s__iorana` |
 | conversation | a readable slug starting `v__`, such as `v__greeting` |
+| lesson | a readable slug starting `l__`, such as `l__greetings` |
 | source | a short slug, such as `wiktionary-en` |
 
 A concept stores its `source_key` (`ili::i35545`, `manual:moai`) so the checker can verify the hash half of its id.
@@ -104,6 +120,16 @@ lang-tools' levels are for English learners and are not copied.
 
 The build puts the level and the concept's topics on each card, and gives a conversation the highest level of its words (none when a word has no level).
 
+## The built JSON
+
+`make build` checks the data, then writes `web/data/lexicon.json` from the accepted rows: `sources`, `cards`, `sentences`, `conversations` and `lessons`.
+A card carries the lemma's `respelling` and the concept's `emoji`, `null` when absent; a sentence carries its `respelling`.
+`lessons` is sorted by number, each with `id`, `number`, `kind`, `title`, `emoji`, `items`, `covers`, `exchange` and `origin`.
+Lessons point at cards, sentences and conversations by id.
+An accepted lesson whose item, covered lesson or exchange was not built (a proposed or rejected row, or a sense with no accepted gloss) raises `LessonNotBuiltError`, a `LexiconBuildError`, and nothing is written:
+a lesson with a hole would mislead, so it is an error rather than a warning.
+Lessons that are not accepted are not built and are not checked for holes.
+
 ## Checks
 
 `make data-check` loads every table, prints the row count per table and the errors, and exits with 1 if there are any.
@@ -113,8 +139,11 @@ The same check runs as a test over the real `data/`, so `make check` fails on a 
 - Lemma and sentence text is in the standard spelling.
 - Ids are unique in their table.
 - The stored lemma, sense, gloss and concept ids match the recomputed ones.
-- Every reference resolves: sense to lemma and concept, gloss to concept, sentence to lemmas, conversation turn to sentence, and every source id (in `sources` and in lemma variants) to a source row.
+- Every reference resolves: sense to lemma and concept, gloss to concept, sentence to lemmas, conversation turn to sentence, lesson to its items, covers and exchange, and every source id (in `sources` and in lemma variants) to a source row.
 - A concept has at most one lead gloss per language, not counting rejected rows.
+- Every lesson item is a known sense or sentence, every `covers` id a known lesson and every `exchange` a known conversation.
+- A lesson has both an `en` and an `es` title.
+- Lesson numbers run 1, 2, 3 with no gap or repeat, rejected lessons not counting; a review covers only lessons with a lower number.
 
 Errors are `DataRowError` (a row wrong on its own) and `DataReferenceError` (a row wrong against others).
 Both carry `path`, `line` and `row_id`.
@@ -122,14 +151,15 @@ Both carry `path`, `line` and `row_id`.
 ## Adding rows
 
 Curated rows arrive as a batch file and go into `data/` through `scripts/add_rows.py <batch.json>` (`--dry-run` checks and writes nothing).
-A batch holds new rows for `concepts`, `lemmas`, `senses` and `glosses`:
+A batch holds new rows for `concepts`, `lemmas`, `senses`, `glosses`, `sentences`, `conversations` and `lessons`, in that dependency order:
 
 ```json
-{"batch": "<name>", "rows": {"concepts": [], "lemmas": [], "senses": [], "glosses": []}, "notes": []}
+{"batch": "<name>", "rows": {"concepts": [], "lemmas": [], "senses": [], "glosses": [], "sentences": [], "conversations": [], "lessons": []}, "notes": []}
 ```
 
 Every row is validated through its model.
-A row whose id is already in its table is skipped when it is the same row and refused when it differs, so a batch never overwrites earlier rows.
+A row whose id is already in its table is skipped when it is the same row and refused when it differs, so a batch never overwrites earlier rows;
+changing an existing row is a separate edit.
 New rows are appended; the merged tables pass the data checker in a scratch folder before `data/` is written, so a failing batch changes nothing.
 The code is `ite_rapa_nui.lexicon.merge`.
 
@@ -145,9 +175,9 @@ Divergences:
 - Provenance sits on the rows.
   lang-tools keeps it on curated input rows applied by a build; here there is no bulk source to rebuild from, so the rows are the input.
 - `part_of_speech` takes more labels than lang-tools' four, because particles and pronouns matter for Rapa Nui.
-- `variants` and `ipa` are added to the lemma, so the source spellings behind a standard form are kept.
-- `source_key` and `concepticon_id` are added to the concept; lang-tools hashes the key into the id and keeps no copy.
-- `glosses`, `sources`, `sentences` and `conversations` are tables lang-tools does not have.
+- `variants`, `ipa` and `respelling` are added to the lemma, so the source spellings behind a standard form are kept and a reader can pronounce it.
+- `source_key`, `concepticon_id` and `emoji` are added to the concept; lang-tools hashes the key into the id and keeps no copy.
+- `glosses`, `sources`, `sentences`, `conversations` and `lessons` are tables lang-tools does not have.
   In lang-tools a card answer is the lead lemma of another language on the same concept, and example sentences live on the lemma with one translation.
 - Frequency, commonness, lookalikes and relations are not modeled: no corpus exists for Rapa Nui.
 - CEFR levels and topics use lang-tools' fields and places; the levels are ite's own estimates, and the topic vocabulary adds `culture`.

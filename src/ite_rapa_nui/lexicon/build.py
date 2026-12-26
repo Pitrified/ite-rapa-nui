@@ -3,6 +3,8 @@
 Only ``accepted`` rows are built; ``proposed`` and ``rejected`` rows are left out.
 A card is a sense (a lemma on a concept), not a lemma:
 the glosses hang on the concept.
+A lesson points at cards, sentences and a conversation by id,
+and an accepted lesson whose target was not built stops the build.
 The build runs the data checker first and writes nothing when it reports errors.
 
 The output is deterministic: sorted keys, rows sorted by id, no ASCII escaping,
@@ -21,6 +23,7 @@ from loguru import logger as lg
 
 from ite_rapa_nui.lexicon.check import check_lexicon
 from ite_rapa_nui.lexicon.errors import DataError
+from ite_rapa_nui.lexicon.errors import DataReferenceError
 from ite_rapa_nui.lexicon.gloss import Gloss
 from ite_rapa_nui.lexicon.ids import LLM_SOURCE
 from ite_rapa_nui.lexicon.load import Lexicon
@@ -54,6 +57,26 @@ class LexiconBuildError(Exception):
         """
         self.errors = errors
         super().__init__(f"Data has {len(errors)} errors, nothing built")
+
+
+class LessonNotBuiltError(LexiconBuildError):
+    """Raised when an accepted lesson points at a row the build did not make.
+
+    The target is a proposed or rejected row, or a sense with no accepted gloss.
+    A lesson with a hole would mislead, so this stops the build.
+    """
+
+    def __init__(self, errors: list[DataError]) -> None:
+        """Build the message, naming the first lessons at fault.
+
+        Args:
+            errors: One error per missing target, each at its lesson.
+        """
+        super().__init__(errors)
+        shown = "; ".join(str(error) for error in errors[:5])
+        self.args = (
+            f"{len(errors)} lesson targets were not built, nothing built: {shown}",
+        )
 
 
 def project_version() -> str:
@@ -129,6 +152,8 @@ def _build_cards(lexicon: Lexicon) -> tuple[list[Json], dict[str, str]]:
                 "text": lemma.text,
                 "part_of_speech": lemma.part_of_speech,
                 "ipa": lemma.ipa,
+                "respelling": lemma.respelling,
+                "emoji": concepts[sense.concept_id].emoji,
                 "glosses": {lang: _gloss_entry(shown, lang) for lang in LANGUAGES},
                 "cefr_level": sense.cefr_level,
                 "topics": sorted(concepts[sense.concept_id].topics),
@@ -151,6 +176,7 @@ def _build_sentences(lexicon: Lexicon, link: dict[str, str]) -> list[Json]:
             "text": row.text,
             "translations": dict(row.translations),
             "lemma_ids": row.lemma_ids,
+            "respelling": row.respelling,
             "word_cards": {lid: link[lid] for lid in row.lemma_ids if lid in link},
             "origin": _origin([row]),
         }
@@ -212,6 +238,64 @@ def _build_conversations(
     return conversations
 
 
+def _build_lessons(
+    lexicon: Lexicon,
+    cards: list[Json],
+    sentences: list[Json],
+    conversations: list[Json],
+) -> list[Json]:
+    """Return the accepted lessons sorted by number.
+
+    Raises:
+        LessonNotBuiltError: If an item, a covered lesson or an exchange of an
+            accepted lesson was not built.
+    """
+    table = lexicon.lessons
+    accepted = [
+        (row, line)
+        for row, line in zip(table.rows, table.lines, strict=True)
+        if row.status is Status.ACCEPTED
+    ]
+    built_items = {str(row["id"]) for row in [*cards, *sentences]}
+    built_lessons = {row.id for row, _ in accepted}
+    built_conversations = {str(row["id"]) for row in conversations}
+    errors: list[DataError] = []
+    for row, line in accepted:
+        targets = [
+            ("item", row.items, built_items),
+            ("covered lesson", row.covers, built_lessons),
+            ("exchange", [row.exchange] if row.exchange else [], built_conversations),
+        ]
+        errors.extend(
+            DataReferenceError(
+                table.path,
+                line,
+                row.id,
+                f"{what} {ref!r} was not built",
+            )
+            for what, refs, built in targets
+            for ref in refs
+            if ref not in built
+        )
+    if errors:
+        raise LessonNotBuiltError(errors)
+    accepted.sort(key=lambda pair: pair[0].number)
+    return [
+        {
+            "id": row.id,
+            "number": row.number,
+            "kind": row.kind.value,
+            "title": dict(row.title),
+            "emoji": row.emoji,
+            "items": row.items,
+            "covers": row.covers,
+            "exchange": row.exchange,
+            "origin": _origin([row]),
+        }
+        for row, _ in accepted
+    ]
+
+
 def build_lexicon(lexicon: Lexicon) -> Json:
     """Return the page data built from the accepted rows of a lexicon.
 
@@ -222,10 +306,18 @@ def build_lexicon(lexicon: Lexicon) -> Json:
 
     Returns:
         A dict with ``app_version``, ``data_license``, ``sources``, ``cards``,
-        ``sentences`` and ``conversations``.
+        ``sentences``, ``conversations`` and ``lessons``.
+
+    Raises:
+        LessonNotBuiltError: If an accepted lesson points at a row not built.
     """
     cards, link = _build_cards(lexicon)
     sentences = _build_sentences(lexicon, link)
+    conversations = _build_conversations(
+        lexicon,
+        sentences,
+        {str(card["id"]): card["cefr_level"] for card in cards},  # type: ignore[misc]
+    )
     sources = [
         {"id": row.id, "title": row.title, "url": row.url, "license": row.license}
         for row in sorted(lexicon.sources.rows, key=lambda row: row.id)
@@ -236,11 +328,8 @@ def build_lexicon(lexicon: Lexicon) -> Json:
         "sources": sources,
         "cards": cards,
         "sentences": sentences,
-        "conversations": _build_conversations(
-            lexicon,
-            sentences,
-            {str(card["id"]): card["cefr_level"] for card in cards},  # type: ignore[misc]
-        ),
+        "conversations": conversations,
+        "lessons": _build_lessons(lexicon, cards, sentences, conversations),
     }
 
 
@@ -261,6 +350,8 @@ def build(data_fol: Path | None = None, out_path: Path | None = None) -> Path:
 
     Raises:
         LexiconBuildError: If the checker reports errors; nothing is written.
+        LessonNotBuiltError: If an accepted lesson points at a row not built
+            (a ``LexiconBuildError``); nothing is written.
     """
     data_fol = default_data_fol() if data_fol is None else data_fol
     out_path = default_out_path() if out_path is None else out_path
@@ -268,8 +359,9 @@ def build(data_fol: Path | None = None, out_path: Path | None = None) -> Path:
     errors = check_lexicon(lexicon)
     if errors:
         raise LexiconBuildError(errors)
+    text = dump_lexicon(build_lexicon(lexicon))
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(dump_lexicon(build_lexicon(lexicon)), encoding="utf-8")
+    out_path.write_text(text, encoding="utf-8")
     return out_path
 
 
@@ -296,7 +388,8 @@ def main(data_fol: Path | None = None, out_path: Path | None = None) -> int:
     sys.stdout.write(
         f"Wrote {path}: {len(data['cards'])} cards, "
         f"{len(data['sentences'])} sentences, "
-        f"{len(data['conversations'])} conversations\n",
+        f"{len(data['conversations'])} conversations, "
+        f"{len(data['lessons'])} lessons\n",
     )
     return 0
 

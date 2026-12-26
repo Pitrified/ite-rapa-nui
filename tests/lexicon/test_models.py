@@ -9,6 +9,13 @@ from ite_rapa_nui.lexicon.concept import Concept
 from ite_rapa_nui.lexicon.conversation import Conversation
 from ite_rapa_nui.lexicon.gloss import Gloss
 from ite_rapa_nui.lexicon.lemma import Lemma
+from ite_rapa_nui.lexicon.lesson import BlankTitleError
+from ite_rapa_nui.lexicon.lesson import Lesson
+from ite_rapa_nui.lexicon.lesson import LessonKind
+from ite_rapa_nui.lexicon.lesson import LessonWithCoversError
+from ite_rapa_nui.lexicon.lesson import LessonWithoutItemsError
+from ite_rapa_nui.lexicon.lesson import ReviewWithItemsError
+from ite_rapa_nui.lexicon.lesson import ReviewWithoutCoversError
 from ite_rapa_nui.lexicon.provenance import Origin
 from ite_rapa_nui.lexicon.provenance import Status
 from ite_rapa_nui.lexicon.sense import Sense
@@ -163,6 +170,111 @@ def test_conversation_valid_and_invalid(rows: dict) -> None:
     rows["conversations"][0]["id"] = "greeting"
     with pytest.raises(ValidationError):
         Conversation.model_validate(rows["conversations"][0])
+
+
+def test_respelling_and_emoji_are_optional(rows: dict) -> None:
+    """Rows without the new fields load with None; a blank value fails."""
+    assert Lemma.model_validate(rows["lemmas"][0]).respelling is None
+    assert Sentence.model_validate(rows["sentences"][0]).respelling is None
+    assert Concept.model_validate(rows["concepts"][0]).emoji is None
+    rows["lemmas"][0]["respelling"] = "HAH-reh"
+    rows["sentences"][0]["respelling"] = "ee-oh-RAH-na"
+    rows["concepts"][0]["emoji"] = "🏠"
+    assert Lemma.model_validate(rows["lemmas"][0]).respelling == "HAH-reh"
+    assert Sentence.model_validate(rows["sentences"][0]).respelling == "ee-oh-RAH-na"
+    assert Concept.model_validate(rows["concepts"][0]).emoji == "🏠"
+    rows["lemmas"][0]["respelling"] = ""
+    with pytest.raises(ValidationError):
+        Lemma.model_validate(rows["lemmas"][0])
+
+
+def _raised_error(exc: ValidationError) -> object:
+    """Return the exception a validator raised, from the first error detail."""
+    return exc.errors()[0].get("ctx", {}).get("error")
+
+
+def _review(rows: dict) -> dict:
+    """Return the fixture lesson turned into a review of itself."""
+    return {
+        **rows["lessons"][0],
+        "id": "l__review",
+        "number": 2,
+        "kind": "review",
+        "items": [],
+        "covers": ["l__greeting"],
+        "exchange": None,
+    }
+
+
+def test_lesson_and_review_valid(rows: dict) -> None:
+    """A lesson with items and a review with covers parse."""
+    lesson = Lesson.model_validate(rows["lessons"][0])
+    assert lesson.kind is LessonKind.LESSON
+    assert lesson.title == {"en": "Greeting", "es": "Saludo"}
+    assert lesson.covers == []
+    review = Lesson.model_validate(_review(rows))
+    assert review.kind is LessonKind.REVIEW
+    assert review.items == []
+    assert review.exchange is None
+
+
+@pytest.mark.parametrize(
+    ("field", "value"),
+    [
+        ("id", "greeting"),
+        ("number", 0),
+        ("kind", "game"),
+        ("title", {"fr": "Salut"}),
+        ("emoji", ""),
+        ("surprise", 1),
+    ],
+    ids=["id-prefix", "number", "kind", "language", "blank-emoji", "unknown-field"],
+)
+def test_lesson_invalid_field(rows: dict, field: str, value: object) -> None:
+    """A lesson with a bad id, number, kind, title language or extra field fails."""
+    rows["lessons"][0][field] = value
+    with pytest.raises(ValidationError):
+        Lesson.model_validate(rows["lessons"][0])
+
+
+def test_lesson_blank_title(rows: dict) -> None:
+    """A blank title fails with its named error."""
+    rows["lessons"][0]["title"] = {"en": "Greeting", "es": " "}
+    with pytest.raises(ValidationError, match="Title in 'es' is blank") as raised:
+        Lesson.model_validate(rows["lessons"][0])
+    assert isinstance(_raised_error(raised.value), BlankTitleError)
+
+
+@pytest.mark.parametrize(
+    ("changes", "error"),
+    [
+        ({"items": []}, LessonWithoutItemsError),
+        ({"covers": ["l__other"]}, LessonWithCoversError),
+    ],
+    ids=["no-items", "covers"],
+)
+def test_lesson_kind_rules(rows: dict, changes: dict, error: type) -> None:
+    """A lesson needs items and has no covers."""
+    rows["lessons"][0].update(changes)
+    with pytest.raises(ValidationError) as raised:
+        Lesson.model_validate(rows["lessons"][0])
+    assert isinstance(_raised_error(raised.value), error)
+
+
+@pytest.mark.parametrize(
+    ("changes", "error"),
+    [
+        ({"items": ["s__iorana"]}, ReviewWithItemsError),
+        ({"covers": []}, ReviewWithoutCoversError),
+    ],
+    ids=["items", "no-covers"],
+)
+def test_review_kind_rules(rows: dict, changes: dict, error: type) -> None:
+    """A review has covers and no items."""
+    review = _review(rows) | changes
+    with pytest.raises(ValidationError) as raised:
+        Lesson.model_validate(review)
+    assert isinstance(_raised_error(raised.value), error)
 
 
 @pytest.mark.parametrize(

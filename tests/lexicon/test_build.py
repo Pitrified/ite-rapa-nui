@@ -8,6 +8,7 @@ import re
 
 import pytest
 
+from ite_rapa_nui.lexicon.build import LessonNotBuiltError
 from ite_rapa_nui.lexicon.build import LexiconBuildError
 from ite_rapa_nui.lexicon.build import build
 from ite_rapa_nui.lexicon.build import build_lexicon
@@ -98,7 +99,7 @@ def _add_unbuilt(rows: Rows) -> Rows:
 
 
 def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
-    """The fixture set builds one card, one sentence linked to it, one conversation."""
+    """The fixture set builds a card, a sentence, a conversation and a lesson."""
     data = build_lexicon(load_lexicon(write_data(accepted)))
     assert data["data_license"] == "CC BY-SA 4.0"
     assert data["app_version"] == project_version()
@@ -112,6 +113,8 @@ def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
             "text": "hare",
             "part_of_speech": "verb",
             "ipa": None,
+            "respelling": None,
+            "emoji": None,
             "glosses": {
                 "en": {"lead": "house", "others": []},
                 "es": {"lead": "casa", "others": []},
@@ -128,6 +131,7 @@ def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
             "text": "ʻIorana",
             "translations": {"en": "hello", "es": "hola"},
             "lemma_ids": [HARE_LEMMA],
+            "respelling": None,
             "word_cards": {HARE_LEMMA: HARE_SENSE},
             "origin": "ai_generated",
         },
@@ -139,6 +143,19 @@ def test_shape(accepted: Rows, write_data: Callable[[Rows], Path]) -> None:
             "turns": [{"speaker": "A", "sentence_id": "s__iorana"}],
             "origin": "ai_generated",
             "cefr_level": None,
+        },
+    ]
+    assert data["lessons"] == [
+        {
+            "id": "l__greeting",
+            "number": 1,
+            "kind": "lesson",
+            "title": {"en": "Greeting", "es": "Saludo"},
+            "emoji": "👋",
+            "items": [HARE_SENSE, "s__iorana"],
+            "covers": [],
+            "exchange": "v__greeting",
+            "origin": "ai_generated",
         },
     ]
 
@@ -184,6 +201,7 @@ def test_concept_without_accepted_gloss_has_no_card(
 ) -> None:
     """A sense whose concept has no accepted gloss builds no card."""
     rows = accepted
+    rows["lessons"][0]["status"] = "proposed"
     for gloss in rows["glosses"]:
         gloss["status"] = "proposed"
     data = build_lexicon(load_lexicon(write_data(rows)))
@@ -237,10 +255,150 @@ def test_conversation_with_unbuilt_sentence_is_left_out(
 ) -> None:
     """A conversation is left out when one of its sentences is not accepted."""
     rows = accepted
+    rows["lessons"][0]["status"] = "proposed"
     rows["sentences"][0]["status"] = "proposed"
     data = build_lexicon(load_lexicon(write_data(rows)))
     assert data["sentences"] == []
     assert data["conversations"] == []
+
+
+def _review(number: int, covers: list[str], status: str = "accepted") -> dict:
+    """Return a review lesson row."""
+    return {
+        "id": f"l__review-{number}",
+        "number": number,
+        "kind": "review",
+        "title": {"en": "Review", "es": "Repaso"},
+        "covers": covers,
+        "status": status,
+        **SOURCED,
+    }
+
+
+def test_lessons_are_sorted_by_number(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+) -> None:
+    """Lessons come out by number, a review with its covers and no items."""
+    accepted["lessons"].insert(0, _review(2, ["l__greeting"]))
+    data = build_lexicon(load_lexicon(write_data(accepted)))
+    lessons = data["lessons"]
+    assert [lesson["id"] for lesson in lessons] == ["l__greeting", "l__review-2"]  # type: ignore[index]
+    assert lessons[1]["covers"] == ["l__greeting"]  # type: ignore[index]
+    assert lessons[1]["items"] == []  # type: ignore[index]
+    assert lessons[1]["exchange"] is None  # type: ignore[index]
+    assert lessons[1]["origin"] == "sourced"  # type: ignore[index]
+
+
+def test_non_accepted_lessons_are_left_out(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+) -> None:
+    """A proposed lesson is not built, so its unbuilt items are not an error."""
+    accepted["lessons"][0]["status"] = "proposed"
+    accepted["glosses"][0]["status"] = "proposed"
+    accepted["glosses"][1]["status"] = "proposed"
+    data = build_lexicon(load_lexicon(write_data(accepted)))
+    assert data["lessons"] == []
+
+
+def test_no_lessons_table_builds_an_empty_list(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+) -> None:
+    """Without lessons the build still works and has an empty list."""
+    del accepted["lessons"]
+    data = build_lexicon(load_lexicon(write_data(accepted)))
+    assert data["lessons"] == []
+
+
+def _assert_hole(rows: Rows, write_data: Callable[[Rows], Path], target: str) -> None:
+    """Assert the build of the rows stops on a lesson hole naming the target."""
+    with pytest.raises(LessonNotBuiltError, match=target) as raised:
+        build_lexicon(load_lexicon(write_data(rows)))
+    assert isinstance(raised.value, LexiconBuildError)
+    assert any(target in str(error) for error in raised.value.errors)
+
+
+@pytest.mark.parametrize(
+    ("table", "status", "target"),
+    [
+        ("sentences", "proposed", "s__iorana"),
+        ("conversations", "rejected", "v__greeting"),
+    ],
+)
+def test_lesson_item_or_exchange_not_built(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+    table: str,
+    status: str,
+    target: str,
+) -> None:
+    """An accepted lesson whose sentence or conversation is not built fails."""
+    accepted[table][0]["status"] = status
+    _assert_hole(accepted, write_data, target)
+
+
+def test_lesson_sense_without_gloss_is_a_hole(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+) -> None:
+    """A sense with no accepted gloss builds no card, so a lesson item on it fails."""
+    for gloss in accepted["glosses"]:
+        gloss["status"] = "proposed"
+    _assert_hole(accepted, write_data, HARE_SENSE)
+
+
+def test_lesson_covering_an_unbuilt_lesson_is_a_hole(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+) -> None:
+    """A review covering a proposed lesson stops the build."""
+    accepted["lessons"][0]["status"] = "proposed"
+    accepted["lessons"].append(_review(2, ["l__greeting"]))
+    _assert_hole(accepted, write_data, "l__greeting")
+
+
+def test_lesson_build_error_writes_nothing(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+    tmp_path: Path,
+) -> None:
+    """``build`` raises on a lesson hole and leaves no file or folder."""
+    accepted["sentences"][0]["status"] = "proposed"
+    out = tmp_path / "out" / "lexicon.json"
+    with pytest.raises(LessonNotBuiltError):
+        build(write_data(accepted), out)
+    assert not out.parent.exists()
+
+
+def test_main_reports_a_lesson_hole(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+    tmp_path: Path,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    """The entry point returns 1 and names the lesson and its missing target."""
+    accepted["sentences"][0]["status"] = "proposed"
+    assert main(write_data(accepted), tmp_path / "lexicon.json") == 1
+    out = capsys.readouterr().out
+    assert "l__greeting" in out
+    assert "s__iorana" in out
+
+
+def test_respelling_and_emoji_reach_cards_and_sentences(
+    accepted: Rows,
+    write_data: Callable[[Rows], Path],
+) -> None:
+    """A lemma's respelling, a concept's emoji and a sentence's respelling are built."""
+    accepted["lemmas"][0]["respelling"] = "HAH-reh"
+    accepted["concepts"][0]["emoji"] = "🏠"
+    accepted["sentences"][0]["respelling"] = "ee-oh-RAH-na"
+    data = build_lexicon(load_lexicon(write_data(accepted)))
+    card = data["cards"][0]  # type: ignore[index]
+    assert card["respelling"] == "HAH-reh"
+    assert card["emoji"] == "🏠"
+    assert data["sentences"][0]["respelling"] == "ee-oh-RAH-na"  # type: ignore[index]
 
 
 def test_build_writes_deterministic_json(
@@ -283,7 +441,7 @@ def test_main_codes(
     rows = accepted
     out = tmp_path / "lexicon.json"
     assert main(write_data(rows), out) == 0
-    assert "1 cards, 1 sentences, 1 conversations" in capsys.readouterr().out
+    assert "1 cards, 1 sentences, 1 conversations, 1 lessons" in capsys.readouterr().out
 
     rows["senses"][0]["lemma_id"] = "0000000000000000"
     assert main(write_data(rows), out) == 1
