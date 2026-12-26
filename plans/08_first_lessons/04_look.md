@@ -44,3 +44,26 @@ Detailed on 2026-12-26 from the phase 3 screenshots at 390x844 and the user's ph
 - The user has seen it on a phone, in light and dark, and approved it.
 
 ## What the implementation found
+
+Built by a subagent from this sub-plan (`d2a91a5`); reviewed from the diff and the screenshots, `make check` 304 passed, page tests unchanged.
+
+Palette and contrast (WCAG ratio, light / dark; need 4.5 for text, 3 for borders):
+
+| Pair | Light | Dark |
+| ---- | ----- | ---- |
+| text on bg (#f1e8d6 / #1b1e20) | 12.98 | 14.39 |
+| text on surface (#fffcf5 / #272b2e) | 15.42 | 12.26 |
+| muted on bg | 6.52 | 8.05 |
+| muted on surface | 7.74 | 6.86 |
+| accent (#0a5463 / #6cc3e0) on bg | 7.01 | 8.39 |
+| accent on surface | 8.33 | 7.15 |
+| accent-text on accent | 8.53 | 8.40 |
+| ai on ai-bg | 6.71 | 9.41 |
+| good on surface | 7.43 | 8.46 |
+| bad on surface | 7.19 | 7.23 |
+| border on surface (3:1) | 4.06 | 3.20 |
+| border on bg (3:1) | 3.41 | 3.76 |
+
+- The four-line exchange of lesson 1 fits 390x844 with no scroll; the Finish button sits in the bottom bar.
+- The "Conversation" step line above the exchange went: it repeated the instruction, and the screen needed the room.
+- The action bar hides itself with `:has()` when it has no button; a browser without `:has()` would show an empty bar.
