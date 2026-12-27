@@ -20,6 +20,7 @@ Analysis and decisions in [`00_start.md`](00_start.md).
 | 4  | Look: palette, type, layout            | [`04_look.md`](04_look.md)                                         | done    |
 | 5  | Release 0.5.0                          | [`05_release.md`](05_release.md)                                   | done    |
 | 6  | Speaker check, as 0.5.x                | [`06_speaker_check.md`](06_speaker_check.md)                       | draft   |
+| 7  | Language picker in the header, 0.5.1   | [`07_language_picker.md`](07_language_picker.md)                   | in progress |
 
 Phase 1 stops for the user's review of the syllabus; phase 3 stops for a try on a phone; phase 4 for the user's read of the look.
 
@@ -46,3 +47,5 @@ Append-only. Newest at the bottom.
 - 2026-12-26 : phase 4 built (`d2a91a5`): sand and basalt palette at AA in both themes, chat-bubble exchange with one AI mark per line, bottom action bar, progress bar, compact lesson header, larger Rapa Nui type; the lesson 1 exchange fits a 390x844 screen. Waiting for the user's look on a phone, light and dark.
 - 2026-12-26 : phase 4 done: the user approved the look on a phone. Phase 5 started: version 0.5.0 in `pyproject.toml`, `uv.lock`, the build and the docs example; `make check` 304 passed. The merge and the push wait for the user.
 - 2026-12-26 : phase 5 done: 0.5.0 live at `6d616b1`; CI and Pages green; live check in both languages passed (path, lesson 1 at full score, drill at `words/`, no console error). Phase 6 waits for the user's sitting with a speaker.
+- 2026-12-27 : main fast-forwarded to `f7eaa0c` by the user's request. Phase 7 planned at the user's request before sending the site to a speaker: a flag drop-down language picker in the header of every view, built from one language list, as 0.5.1 ahead of phase 6; raised Q16 to Q18 (flags, the Settings radios, the drill).
+- 2026-12-27 : folded in `00_start.md` Q16 to Q18 as recommended (🇬🇧 and 🇪🇸; the Settings radios go, the hint moves to About; the drill left out). Phase 7 review: `onLanguage` redraws no lesson today, `renderEnd` records the run when drawn, and an answered question redrawn would count twice; the sub-plan now says how the redraw handles both.

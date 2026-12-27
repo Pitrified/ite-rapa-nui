@@ -196,3 +196,23 @@ Raised while writing the sub-plans:
   - b. Hold the release until the check is folded in.
   - Recommended: a, because the page is useful to visitors before the check, and the AI mark already tells them what is unconfirmed.
   - ANS: a: release first, then check.
+
+Raised while planning phase 7, the language picker the user asked for on 2026-12-27 before sending the site to a speaker:
+
+- Q16: Which flag for each language?
+  A flag stands for a country; the language name sits beside it in every option, so the flag is a quick cue rather than the label.
+  - a. 🇬🇧 English, 🇪🇸 Español: the flags most sites use for the two languages.
+  - b. 🇬🇧 English, 🇨🇱 Español: Chile, since Rapa Nui is part of Chile and most Spanish-speaking visitors come from there.
+  - c. 🇺🇸 English, 🇨🇱 Español.
+  - Recommended: a, because it is what readers expect from a language menu; b is a reasonable local choice if you prefer it.
+  - ANS: as recommended, a.
+- Q17: The language radio buttons in the Settings view, once the header has the picker.
+  - a. Remove them: the header picker is the one control; the hint "the meanings are shown in this language too" moves to the About view.
+  - b. Keep them beside the picker, two controls for one setting kept in step.
+  - Recommended: a, because two controls for one setting is more code and more to test for nothing a visitor needs.
+  - ANS: as recommended, a.
+- Q18: The drill at `web/words/` has an English-only interface and its own gloss-language setting.
+  - a. Leave it out: it is unlinked, and a picker there would need its interface translated first.
+  - b. Add the picker there too, changing only its gloss languages.
+  - Recommended: a, because "every page" a visitor can reach is the lesson page, and the drill's serving is still open (Q1).
+  - ANS: as recommended, a.
