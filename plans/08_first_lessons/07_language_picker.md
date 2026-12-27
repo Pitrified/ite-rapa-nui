@@ -74,3 +74,10 @@ Context: [`00_start.md`](00_start.md) Q16 to Q18, the language settings of [`03_
 - After the user's push: 0.5.1 live and checked as in phase 5.
 
 ## What the implementation found
+
+- The plan's layout put the picker beside the nav; the Spanish nav plus the picker is wider than a 390 px screen, so on the landing the picker took a row of its own.
+  It now sits at the right of the title on every view (`.header-top`), which is also the most visible place.
+- `onLanguage` now also redraws the path, since the picker can change the language while the path is shown.
+- A redrawn question that was not yet answered is a fresh exercise: the choices are shuffled again, and a half-built order or match starts over.
+  A redrawn answered one is locked with the right choice marked; order and match show their starting layout, disabled, rather than the solved one. Score and feedback are right in both cases.
+- Built in `fd3fdce`; 314 tests pass. Waiting for the user's look on a phone before the 0.5.1 release.
