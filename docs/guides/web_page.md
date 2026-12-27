@@ -6,6 +6,9 @@ It holds two pages, which share one data file, `web/data/lexicon.json`, built fr
 - the lesson page, `web/index.html`, the landing: a path of short lessons for a visitor, in English or Spanish;
 - the word drill, `web/words/`, the flashcards over every card, working but not linked from the landing.
 
+Both use `web/icon.svg` as the tab icon: the red reimiro of the Rapa Nui flag on a white square.
+It is the Wikimedia Commons file "Flag of Rapa Nui, Chile.svg" (public domain), cropped to the reimiro, its red set to `#e3342f` as on the flags flown on the island, and its numbers rounded to one decimal (5 KB).
+
 ## Build the data
 
 ```bash

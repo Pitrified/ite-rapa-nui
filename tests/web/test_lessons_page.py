@@ -558,3 +558,14 @@ def test_about_lists_the_sources(page: Page) -> None:
     sources = built_data()["sources"]
     expect(page.locator("#about-sources li")).to_have_count(len(sources))
     expect(page.locator("#about-sources")).to_contain_text(sources[0]["license"])
+
+
+def test_both_pages_link_the_icon(page: Page, base_url: str) -> None:
+    """The lesson page and the drill link web/icon.svg, and it is served as SVG."""
+    for path in ["", "words/"]:
+        page.goto(base_url + path)
+        href = page.evaluate("document.querySelector('link[rel=icon]').href")
+        assert href == base_url + "icon.svg"
+        response = page.request.get(href)
+        assert response.status == 200
+        assert response.headers["content-type"] == "image/svg+xml"

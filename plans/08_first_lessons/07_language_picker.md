@@ -26,7 +26,8 @@ Context: [`00_start.md`](00_start.md) Q16 to Q18, the language settings of [`03_
 2. One list is the only place a language is declared: code, flag, own name.
    The select's options are built from it; adding a language is that list entry plus its `web/i18n/<code>.json`.
 3. Changing the select saves the setting and swaps the interface and the meanings at once, as the radio buttons do now, and the choice survives a reload.
-4. The header stays one row high enough on a 390 px wide phone, and inside a lesson it does not push the stage down.
+4. A tab icon for both pages, asked by the user on 2026-12-27: the reimiro of the Rapa Nui flag, as there is no flag emoji for it.
+5. The header stays one row high enough on a 390 px wide phone, and inside a lesson it does not push the stage down.
 
 ## Plan
 
@@ -81,3 +82,5 @@ Context: [`00_start.md`](00_start.md) Q16 to Q18, the language settings of [`03_
 - A redrawn question that was not yet answered is a fresh exercise: the choices are shuffled again, and a half-built order or match starts over.
   A redrawn answered one is locked with the right choice marked; order and match show their starting layout, disabled, rather than the solved one. Score and feedback are right in both cases.
 - Built in `fd3fdce`; 314 tests pass. Waiting for the user's look on a phone before the 0.5.1 release.
+- The tab icon: a drawn reimiro of our own did not come close, so at the user's word the icon is the public-domain Commons file "Flag of Rapa Nui, Chile.svg", cropped to a square around the reimiro, red `#e3342f` as on the flags in photos, numbers rounded to one decimal: 8.4 KB down to 5 KB.
+  The source packs numbers with no separator (`1.2.5`), so rounding first broke the shape until each number got a space before it.
