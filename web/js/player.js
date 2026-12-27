@@ -89,9 +89,36 @@ function feedbackKey(isRight, retry) {
   return retry ? "feedback.wrongLast" : "feedback.wrong";
 }
 
+// The feedback line and the Continue button of an answered screen.
+function showFeedback({ isRight, retry }) {
+  const feedback = byId("lesson-feedback");
+  feedback.textContent = t(feedbackKey(isRight, retry));
+  feedback.className = `feedback ${isRight ? "is-right" : "is-wrong"}`;
+  const button = byId("lesson-next");
+  button.textContent = t("lesson.continue");
+  button.hidden = false;
+  return button;
+}
+
+// A redrawn answered question is a fresh exercise: lock it and mark the right choice, as the answer did.
+function lockStage() {
+  const stage = byId("lesson-stage");
+  for (const button of stage.querySelectorAll("button")) {
+    button.disabled = true;
+  }
+  for (const right of stage.querySelectorAll("[data-right='true']")) {
+    right.classList.add("is-right");
+  }
+}
+
 // A wrong answer brings the question back once, at the end; only first tries count in the score.
+// The first answer of a screen is the only one: a later call, as from a redrawn exercise, is ignored.
 function onAnswer(question, isRight) {
+  if (run.answered) {
+    return;
+  }
   const retry = run.retried.has(question);
+  run.answered = { isRight, retry };
   if (isRight && !retry) {
     run.right += 1;
   }
@@ -101,13 +128,7 @@ function onAnswer(question, isRight) {
     byId("lesson-step").textContent = questionStep();
     showProgress();
   }
-  const feedback = byId("lesson-feedback");
-  feedback.textContent = t(feedbackKey(isRight, retry));
-  feedback.className = `feedback ${isRight ? "is-right" : "is-wrong"}`;
-  const button = byId("lesson-next");
-  button.textContent = t("lesson.continue");
-  button.hidden = false;
-  button.focus();
+  showFeedback(run.answered).focus();
 }
 
 // ---------- exchange ----------
@@ -144,7 +165,6 @@ function renderExchange() {
 
 function renderEnd() {
   const total = run.total;
-  recordRun(run.lesson.id, run.right, total);
   const stage = screen("end");
   const next = nextLesson(run.lesson);
   const links = [el("a", { class: "button", href: "#/" }, t("end.backToPath"))];
@@ -184,11 +204,16 @@ function enterPart(index) {
     enterPart(index + 1);
     return;
   }
+  if (name === "end") {
+    // here and not in renderEnd, which a redraw runs again
+    recordRun(run.lesson.id, run.right, run.total);
+  }
   PARTS[name].render();
 }
 
 function onNext() {
   const name = run.parts[run.part];
+  run.answered = null;
   run.position += 1;
   if (run.position < PARTS[name].length()) {
     PARTS[name].render();
@@ -211,10 +236,29 @@ export function startRun(lesson) {
     position: 0,
     right: 0,
     retried: new Set(),
+    answered: null, // {isRight, retry} once the question on screen is answered
   };
-  byId("lesson-label").textContent = lessonLabel(lesson);
-  byId("lesson-title").textContent = lessonTitle(lesson);
+  setTitle();
   enterPart(0);
+}
+
+function setTitle() {
+  byId("lesson-label").textContent = lessonLabel(run.lesson);
+  byId("lesson-title").textContent = lessonTitle(run.lesson);
+}
+
+// Draw the screen on show again, after a language change: the same step, with no new record or score.
+// An answered question comes back locked, with its feedback and the Continue button.
+export function redrawRun() {
+  if (run === null) {
+    return;
+  }
+  setTitle();
+  PARTS[run.parts[run.part]].render();
+  if (run.answered) {
+    lockStage();
+    showFeedback(run.answered);
+  }
 }
 
 export function wirePlayer() {

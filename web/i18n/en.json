@@ -55,8 +55,6 @@
   "settings.title": "Settings",
   "settings.language": "Language",
   "settings.languageHint": "The meanings are shown in this language too.",
-  "language.en": "English",
-  "language.es": "Español",
   "settings.theme": "Theme",
   "theme.system": "System",
   "theme.light": "Light",

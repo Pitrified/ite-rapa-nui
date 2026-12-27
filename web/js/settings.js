@@ -3,11 +3,22 @@
 
 const SETTINGS_KEY = "ite-rapa-nui:lessons-settings:v1";
 
-export const LANGUAGES = ["en", "es"];
+// The one list of interface languages: add one here and as i18n/<code>.json.
+// `name` is the language's own name, so a reader finds it whatever the page language is.
+export const LANGUAGES = [
+  { code: "en", flag: "🇬🇧", name: "English" },
+  { code: "es", flag: "🇪🇸", name: "Español" },
+];
 export const THEMES = ["system", "light", "dark"];
 
+function isLanguage(code) {
+  return LANGUAGES.some((language) => language.code === code);
+}
+
 function browserLanguage() {
-  return (navigator.language ?? "").toLowerCase().startsWith("es") ? "es" : "en";
+  const preferred = (navigator.language ?? "").toLowerCase();
+  const match = LANGUAGES.find((language) => preferred.startsWith(language.code));
+  return match ? match.code : LANGUAGES[0].code;
 }
 
 // Each field falls back to its default when missing or unknown.
@@ -22,7 +33,7 @@ export function readSettings() {
     stored = {};
   }
   return {
-    language: LANGUAGES.includes(stored.language) ? stored.language : browserLanguage(),
+    language: isLanguage(stored.language) ? stored.language : browserLanguage(),
     theme: THEMES.includes(stored.theme) ? stored.theme : "system",
   };
 }

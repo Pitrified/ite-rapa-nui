@@ -73,12 +73,13 @@ Its code is ES modules in `web/js/`, loaded by `<script type="module" src="js/ma
 | `i18n.js` | The strings: `loadLanguage`, `t`, `plural`, `applyStrings`. |
 | `data.js` | Loads `data/lexicon.json`, indexes it by id, `meaning(item, lang)`, the replies of each line. |
 | `progress.js` | The lesson progress in `localStorage`. |
-| `settings.js` | The settings in `localStorage`, `applyTheme`. |
-| `settings-view.js` | The Settings controls, kept in step with the stored settings. |
+| `settings.js` | The settings in `localStorage`, `LANGUAGES` (code, flag, own name), `applyTheme`. |
+| `language-picker.js` | The header language picker: fills its options from `LANGUAGES`, saves the choice and reports it. |
+| `settings-view.js` | The Settings controls (theme, reset), kept in step with the stored settings. |
 | `path.js` | The path view, and the label and title of a lesson. |
 | `questions.js` | Builds the practice queue of a lesson or review, with the wrong choices. |
 | `exercises.js` | The five exercise types, one function each. |
-| `player.js` | One run: meet, practice, exchange, end. |
+| `player.js` | One run: meet, practice, exchange, end, and `redrawRun` for a language change. |
 | `present.js` | The AI marks, the respelling and the notes on ʻ and ŋ. |
 | `about.js` | The sources in About and the footer version line. |
 | `dom.js` | `el`, `rap`, `byId`, `shuffled`. |
@@ -105,9 +106,15 @@ Nothing is locked.
 - Exchange: the lesson's closing conversation, one line per tap, each with its respelling and translation, as chat bubbles (the first speaker's on the left, the other's on the right).
   Each new line scrolls into view.
   Lessons without an exchange skip it.
-- End: the score, saved to progress, with "Back to the path" and "Next lesson".
+- End: the score, saved to progress when the part is entered, with "Back to the path" and "Next lesson".
 
 A review has no meet and no exchange.
+
+A language change in the middle of a run redraws the screen in place through `redrawRun()` in `player.js`, called from `onLanguage` in `main.js`: same part, same step, with the label, title, meanings and buttons in the new language.
+The run keeps the answer of the question on screen (`run.answered`, cleared when the run moves on).
+A redrawn answered question comes back locked, with the right choice marked, its feedback and the Continue button, and any answer to it is ignored, so the score is not counted twice.
+A question not yet answered is redrawn fresh, so the choices are shuffled again and a half-built order or match is lost.
+The record of the run is written when the end part is entered, not when it is drawn, so a redraw of the end screen does not record again.
 
 ### The questions
 
@@ -144,6 +151,8 @@ System fonts only, no web font.
 Rapa Nui text is set one step larger than the meaning and the translation, which stay at the body size.
 
 On a lesson, `main.js` sets `data-view="lesson"` on `<body>`: the tagline hides and the header shrinks so the stage starts higher.
+On every view the language picker sits at the right of the title, on the header's top line (`.header-top`), with the tagline and the nav below.
+The picker is a native `<select>` styled as the buttons are (2 px accent border, 0.5 rem radius, 2.75 rem high).
 The feedback line and the next, continue and finish button sit in an action bar fixed to the bottom of the viewport, with room left under the content; the bar is hidden when there is no button.
 A thin `<progress>` bar under the title shows "question n of N" for the practice part, and grows its N when a wrong answer queues a question again.
 The longest exchange (four lines) fits a 390x844 phone screen without scrolling.
@@ -156,7 +165,8 @@ In `index.html` an element carries its key as `data-i18n` (its text) or `data-i1
 A key missing in Spanish falls back to English, then to the key, with a console warning.
 
 To add a string: add the key to both files, then use it as `data-i18n` in `index.html` or with `t()` in the code.
-To add a language: add its file, its code to `LANGUAGES` in `web/js/settings.js` and a radio button in Settings.
+To add a language: add `web/i18n/<code>.json` and one entry `{code, flag, name}` to `LANGUAGES` in `web/js/settings.js`, with `name` in the language itself; the picker, the stored setting and the browser default all read that list.
+The meanings come from the glosses in `data/`, so the data needs glosses in that language too (English and Spanish only today).
 
 ### Storage
 
@@ -167,11 +177,12 @@ To add a language: add its file, its code to `LANGUAGES` in `web/js/settings.js`
   An unknown value falls back to the default of its field.
 
 Both keys are apart from the drill's, so the two pages keep their own progress and settings.
-Settings has the language, the theme (as the drill's: `data-theme` on `<html>`, set before the first paint by an inline script in the `<head>`) and "Reset my progress", which asks first.
+The language is chosen in the header picker, on every view, and stored there.
+Settings has the theme (as the drill's: `data-theme` on `<html>`, set before the first paint by an inline script in the `<head>`) and "Reset my progress", which asks first.
 
 ### About
 
-What the page is, what the AI mark means, a note on pronunciation, the sources and their licenses from the data, the data and code licenses.
+What the page is, a line saying the meanings follow the interface language, what the AI mark means, a note on pronunciation, the sources and their licenses from the data, the data and code licenses.
 The footer shows the version line, as the drill does.
 
 ## The word drill
@@ -247,7 +258,7 @@ The font stack is `system-ui`, Noto Sans, then the platform defaults; check that
 
 The page tests serve `web/` on a free local port and drive it in headless Chromium through Playwright, as part of `make check`; the server and browser fixtures are in `tests/web/conftest.py`.
 
-- `tests/web/test_lessons_page.py`: the path order and labels, the queue size of lesson 1, a full run of lesson 1 (full score, done after a reload), a wrong answer coming back at the end, all five exercise types, a review, the hash routes, Spanish (strings, meanings, no respelling, kept after a reload, picked from the browser language), the theme, reset, broken stored progress, the footer and About, and no console error in a lesson and a review in both languages.
+- `tests/web/test_lessons_page.py`: the path order and labels, the queue size of lesson 1, a full run of lesson 1 (full score, done after a reload), a wrong answer coming back at the end, all five exercise types, a review, the hash routes, the language picker (on every view, its options from the list, Spanish: strings, meanings, no respelling, kept after a reload, picked from the browser language; a change mid-meet and on an answered question keeps the step, the feedback and the score, and the end screen records once), the theme, reset, broken stored progress, the footer and About, and no console error in a lesson and a review in both languages.
 - `tests/web/test_words_page.py`: the drill, at `words/`.
 
 Playwright is pinned in the `test` dependency group, and its browser build comes from the shared cache in `~/.cache/ms-playwright`.

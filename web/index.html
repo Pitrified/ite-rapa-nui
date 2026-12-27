@@ -18,7 +18,10 @@
   </head>
   <body>
     <header class="site-header">
-      <h1><a href="#/" class="home"><span lang="rap">ʻite</span></a></h1>
+      <div class="header-top">
+        <h1><a href="#/" class="home"><span lang="rap">ʻite</span></a></h1>
+        <select id="language-picker" class="language-picker" data-i18n-aria="settings.language" aria-label="Language"></select>
+      </div>
       <p class="tagline" data-i18n="header.tagline">Learn a little Rapa Nui</p>
       <nav class="nav" data-i18n-aria="nav.label" aria-label="Sections">
         <a href="#/" data-view="path" data-i18n="nav.path">Lessons</a>
@@ -54,12 +57,6 @@
       <section id="view-settings" aria-labelledby="settings-title" hidden>
         <h2 id="settings-title" data-i18n="settings.title">Settings</h2>
         <fieldset>
-          <legend data-i18n="settings.language">Language</legend>
-          <label><input type="radio" name="language" value="en" /> <span lang="en" data-i18n="language.en">English</span></label>
-          <label><input type="radio" name="language" value="es" /> <span lang="es" data-i18n="language.es">Español</span></label>
-          <p class="hint" data-i18n="settings.languageHint"></p>
-        </fieldset>
-        <fieldset>
           <legend data-i18n="settings.theme">Theme</legend>
           <label><input type="radio" name="theme" value="system" /> <span data-i18n="theme.system">System</span></label>
           <label><input type="radio" name="theme" value="light" /> <span data-i18n="theme.light">Light</span></label>
@@ -76,6 +73,7 @@
         <h2 id="about-title" data-i18n="about.title">About</h2>
         <p data-i18n="about.what"></p>
         <p data-i18n="about.progress"></p>
+        <p data-i18n="settings.languageHint"></p>
         <h3 data-i18n="about.aiTitle"></h3>
         <p data-i18n="about.ai"></p>
         <h3 data-i18n="about.pronunciationTitle"></h3>

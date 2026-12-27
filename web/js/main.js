@@ -5,8 +5,9 @@ import { loadBuild, renderAbout, renderVersion } from "./about.js";
 import { lessonById, loadData } from "./data.js";
 import { byId } from "./dom.js";
 import { applyStrings, loadLanguage, t } from "./i18n.js";
+import { wireLanguagePicker } from "./language-picker.js";
 import { renderPath } from "./path.js";
-import { startRun, wirePlayer } from "./player.js";
+import { redrawRun, startRun, wirePlayer } from "./player.js";
 import { renderSettingsView, wireSettingsView } from "./settings-view.js";
 import { applyTheme, readSettings } from "./settings.js";
 
@@ -49,13 +50,18 @@ function route() {
   }
 }
 
-// The language changed in Settings: swap every string and redraw what was drawn with the old ones.
+// The language changed in the header picker: swap every string and redraw what was drawn with the old ones.
+// A lesson in progress is redrawn at the same step, not restarted.
 async function onLanguage() {
   await loadLanguage(settings.language);
   applyStrings();
   renderAbout();
   renderVersion();
+  renderPath(byId("path"));
   renderSettingsView(settings);
+  if (document.body.dataset.view === "lesson") {
+    redrawRun();
+  }
 }
 
 async function start() {
@@ -76,7 +82,8 @@ async function start() {
   }
   status.hidden = true;
   wirePlayer();
-  wireSettingsView(settings, onLanguage);
+  wireLanguagePicker(settings, onLanguage);
+  wireSettingsView(settings);
   renderAbout();
   window.addEventListener("hashchange", route);
   route();

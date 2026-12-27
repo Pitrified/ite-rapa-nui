@@ -154,6 +154,18 @@ def skip_meet(page: Page) -> None:
     pytest.fail("no question after the meet part")
 
 
+def pick_language(page: Page, code: str) -> None:
+    """Choose a language in the header picker."""
+    page.locator("#language-picker").select_option(code)
+
+
+def end_score_numbers(page: Page) -> tuple[int, int]:
+    """Return (right, total) from the end screen, whatever the language."""
+    match = re.search(r"(\d+)\D+(\d+)", page.locator("#end-score").inner_text())
+    assert match is not None
+    return int(match.group(1)), int(match.group(2))
+
+
 def open_settings(page: Page) -> None:
     """Open Settings from the header."""
     page.locator(".nav a[data-view='settings']").click()
@@ -295,14 +307,15 @@ def test_unknown_lesson_route_shows_the_path(browser: Browser, base_url: str) ->
 
 
 def test_spanish_changes_the_interface_and_meanings(page: Page) -> None:
-    """Español swaps the strings and the meanings, and survives a reload."""
-    open_settings(page)
-    page.locator("input[name='language'][value='es']").check()
+    """Español in the picker swaps strings and meanings, and survives a reload."""
+    pick_language(page, "es")
     expect(page.locator(".nav a[data-view='path']")).to_have_text("Lecciones")
     assert page.evaluate("document.documentElement.lang") == "es"
+    expect(page.locator("#path .path-label").first).to_have_text("Lección 1")
     page.reload()
+    expect(page.locator("#language-picker")).to_have_value("es")
+    open_settings(page)
     expect(page.locator("#settings-title")).to_have_text("Ajustes")
-    expect(page.locator("input[name='language'][value='es']")).to_be_checked()
     page.locator(".nav a[data-view='path']").click()
     expect(page.locator("#path .path-label").first).to_have_text("Lección 1")
     expect(page.locator("#path .path-title").nth(1)).to_have_text("Gracias y sí")
@@ -311,6 +324,124 @@ def test_spanish_changes_the_interface_and_meanings(page: Page) -> None:
     # the respelling is for English readers only
     expect(page.locator("#lesson-stage .respelling")).to_have_count(0)
     expect(page.locator("#lesson-stage .badge").first).to_have_text("IA")
+
+
+@pytest.mark.parametrize(
+    "route",
+    ["#/", "#/lesson/l__people", "#/settings", "#/about"],
+    ids=["path", "lesson", "settings", "about"],
+)
+def test_language_picker_is_in_the_header_on_every_view(
+    browser: Browser, base_url: str, route: str
+) -> None:
+    """The picker shows in the header on the path, a lesson, Settings and About."""
+    tab = open_page(browser, base_url, route)
+    expect(tab.locator(".site-header #language-picker")).to_be_visible()
+    expect(tab.locator("#language-picker")).to_have_accessible_name("Language")
+    tab.context.close()
+
+
+def test_language_picker_options_come_from_the_list(page: Page) -> None:
+    """Two options in list order, each as flag and own name with its lang."""
+    options = page.locator("#language-picker option")
+    assert options.all_inner_texts() == ["🇬🇧 English", "🇪🇸 Español"]
+    assert [o.get_attribute("value") for o in options.all()] == ["en", "es"]
+    assert [o.get_attribute("lang") for o in options.all()] == ["en", "es"]
+    expect(page.locator("#language-picker")).to_have_value("en")
+    pick_language(page, "es")
+    expect(page.locator("#language-picker")).to_have_accessible_name("Idioma")
+    assert page.locator("#language-picker option").all_inner_texts() == [
+        "🇬🇧 English",
+        "🇪🇸 Español",
+    ]
+
+
+def test_language_hint_is_in_about_not_settings(page: Page) -> None:
+    """The settings view has no language control; About says the meanings follow it."""
+    open_settings(page)
+    expect(page.locator("#view-settings input[name='language']")).to_have_count(0)
+    page.locator(".nav a[data-view='about']").click()
+    expect(page.locator("#view-about")).to_contain_text(
+        "The meanings are shown in this language too."
+    )
+
+
+def test_language_change_mid_meet_keeps_the_step(page: Page) -> None:
+    """At meet step 2 the picker redraws that card in Spanish; the lesson goes on."""
+    data = built_data()
+    lesson = lesson_by_id(FIRST_LESSON)
+    card = next(c for c in data["cards"] if c["id"] == lesson["items"][1])
+    page.locator(f"[data-lesson='{FIRST_LESSON}']").click()
+    page.locator("#lesson-next").click()
+    expect(page.locator("#lesson-step")).to_have_text(re.compile(r"^New 2 of "))
+    expect(page.locator("#lesson-stage .meaning")).to_have_text(
+        card["glosses"]["en"]["lead"]
+    )
+    pick_language(page, "es")
+    expect(page.locator("#lesson-step")).to_have_text(re.compile(r"^Nuevo 2 de "))
+    expect(page.locator("#lesson-stage .meaning")).to_have_text(
+        card["glosses"]["es"]["lead"]
+    )
+    expect(page.locator("#lesson-title")).to_have_text(lesson["title"]["es"])
+    expect(page.locator("#lesson-next")).to_have_text("Siguiente")
+    assert stage_phase(page) == "meet"
+    run_to_end(page)
+    right, total = end_score_numbers(page)
+    assert right == total
+
+
+@pytest.mark.parametrize("first_try", ["right", "wrong"])
+def test_language_change_on_an_answered_question_keeps_the_feedback(
+    page: Page, first_try: str
+) -> None:
+    """An answered question stays answered after the switch, and counts once."""
+    page.locator(f"[data-lesson='{FIRST_LESSON}']").click()
+    skip_meet(page)
+    total = question_total(page)
+    if first_try == "right":
+        answer_right(page)
+        expected_class = "is-right"
+    else:
+        answer_wrong(page)
+        expected_class = "is-wrong"
+        total += 1
+    feedback = page.locator("#lesson-feedback")
+    expect(feedback).to_have_class(re.compile(expected_class))
+    english_feedback = feedback.inner_text()
+    pick_language(page, "es")
+    expect(page.locator("#lesson-step")).to_have_text(f"Pregunta 1 de {total}")
+    expect(feedback).to_have_class(re.compile(expected_class))
+    assert feedback.inner_text() != english_feedback
+    expect(page.locator("#lesson-next")).to_have_text("Continuar")
+    expect(page.locator("#lesson-stage button:enabled")).to_have_count(0)
+    page.locator("#lesson-next").click()
+    run_to_end(page)
+    right, end_total = end_score_numbers(page)
+    assert end_total == total - (first_try == "wrong")
+    assert right == end_total - (first_try == "wrong")
+    stored = page.evaluate(f"JSON.parse(localStorage.getItem('{PROGRESS_KEY}'))")
+    assert stored == {FIRST_LESSON: {"done": True, "best": right, "total": end_total}}
+
+
+def test_language_change_on_the_end_screen_records_once(page: Page) -> None:
+    """Switching on the end screen redraws the score and records once."""
+    page.evaluate(
+        f"""() => {{
+            window.writes = 0;
+            const setItem = Storage.prototype.setItem;
+            Storage.prototype.setItem = function (key, value) {{
+                if (key === '{PROGRESS_KEY}') window.writes += 1;
+                return setItem.call(this, key, value);
+            }};
+        }}"""
+    )
+    page.locator(f"[data-lesson='{FIRST_LESSON}']").click()
+    run_to_end(page)
+    assert page.evaluate("window.writes") == 1
+    pick_language(page, "es")
+    expect(page.locator("#end-score")).to_contain_text("Acertaste")
+    assert stage_phase(page) == "end"
+    assert page.evaluate("window.writes") == 1
 
 
 def test_english_meet_shows_the_respelling_with_its_mark(page: Page) -> None:

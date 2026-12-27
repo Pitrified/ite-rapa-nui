@@ -143,9 +143,33 @@ button:disabled {
 
 button:focus-visible,
 a:focus-visible,
-input:focus-visible {
+input:focus-visible,
+select:focus-visible {
   outline: 3px solid var(--text);
   outline-offset: 2px;
+}
+
+/* The title and the language picker share the top line of the header, on every view. */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.language-picker {
+  font: inherit;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.5rem;
+  border: 2px solid var(--accent);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.language-picker:empty {
+  display: none;
 }
 
 .nav {
